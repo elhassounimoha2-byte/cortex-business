@@ -1,0 +1,152 @@
+# Configuration de l'administration (Decap CMS)
+# >>> Remplacez elhassounimoha2-byte/cortex-business par votre dépôt GitHub (voir LISEZ-MOI.md)
+backend:
+  name: github
+  repo: elhassounimoha2-byte/cortex-business
+  branch: main
+
+locale: fr
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+site_url: https://le-cortex-business.netlify.app
+display_url: https://le-cortex-business.netlify.app
+
+collections:
+  # ---------------------------------------------------------------- FORMATIONS
+  - name: formations
+    label: "Formations"
+    files:
+      - name: formations
+        label: "Mes formations"
+        file: "data/formations.json"
+        fields:
+          - label: "Formations"
+            name: formations
+            widget: list
+            summary: "{{fields.titre}}"
+            hint: "Cliquez sur « Ajouter » pour créer une formation. Une formation décochée « Publier » reste invisible sur le site."
+            fields:
+              - { label: "Publier sur le site", name: publie, widget: boolean, default: false, hint: "Cochez quand la formation est prête ET que son lien d'achat est renseigné." }
+              - { label: "Titre", name: titre, widget: string }
+              - { label: "Date de mise en ligne", name: date, widget: datetime, date_format: "DD/MM/YYYY", time_format: false, format: "YYYY-MM-DD", required: false, hint: "Sert au tri « plus récentes »." }
+              - { label: "Catégorie", name: categorie, widget: string, hint: "Ex : Business. Les filtres du site sont créés automatiquement à partir des catégories saisies (écrivez-les toujours de la même façon)." }
+              - { label: "Niveau", name: niveau, widget: select, options: ["Tous niveaux", "Débutant", "Intermédiaire", "Avancé"], default: "Tous niveaux" }
+              - { label: "Accroche", name: accroche, widget: string, hint: "Une phrase courte affichée sur la carte et en haut de la fiche." }
+              - { label: "Résultat promis", name: resultat, widget: string, required: false, hint: "Ce que l'élève saura faire à la fin. Soyez réaliste." }
+              - { label: "Couleur de couverture générée", name: couleur, widget: select, options: [{ label: "Turquoise", value: or }, { label: "Rose", value: bordeaux }, { label: "Vert menthe", value: emeraude }, { label: "Bleu", value: saphir }, { label: "Violet", value: violet }], default: or, hint: "Utilisée seulement si vous n'envoyez pas d'image de couverture." }
+              - { label: "Image de couverture", name: couverture, widget: image, required: false, hint: "Format portrait 4:5 conseillé (ex. 800 × 1000 px). Laissez vide pour une couverture générée automatiquement." }
+              - { label: "Description détaillée", name: description, widget: markdown, required: false, buttons: [bold, italic, link, heading-two, heading-three, bulleted-list, numbered-list] }
+              - { label: "Objectifs pédagogiques", name: objectifs, widget: list, required: false, hint: "Un objectif par ligne (ce que l'élève saura faire)." }
+              - label: "Formats proposés"
+                name: formats
+                widget: list
+                required: false
+                summary: "{{fields.nom}}"
+                hint: "Ex : Vidéos — 12 vidéos ; PDF — guide de 40 pages ; Exercices ; Ressources. N'indiquez que ce que contient réellement la formation."
+                fields:
+                  - { label: "Format", name: nom, widget: string }
+                  - { label: "Détail", name: detail, widget: string, required: false }
+              - { label: "Durée affichée", name: duree, widget: string, required: false, hint: "Ex : 3 h 30. Uniquement si c'est exact." }
+              - label: "Programme (modules)"
+                name: modules
+                widget: list
+                required: false
+                summary: "{{fields.titre}}"
+                fields:
+                  - { label: "Titre du module", name: titre, widget: string }
+                  - { label: "Description", name: description, widget: text, required: false }
+                  - { label: "Leçons", name: lecons, widget: list, required: false, hint: "Une leçon par ligne." }
+              - label: "Aperçu : images"
+                name: apercu_images
+                widget: list
+                required: false
+                summary: "{{fields.legende}}"
+                hint: "Captures d'écran, pages du PDF, extraits…"
+                fields:
+                  - { label: "Image", name: image, widget: image }
+                  - { label: "Légende (décrit l'image)", name: legende, widget: string }
+              - { label: "Comparateur avant / après", name: comparateur, widget: select, default: "aucun", options: [{ label: "Aucun", value: "aucun" }, { label: "Budget Excel (avant/après tableur)", value: "budget" }, { label: "Profil réseaux sociaux (avant/après)", value: "profil" }], hint: "Affiche un curseur interactif sur la fiche. Exemples fictifs fournis." }
+              - { label: "Aperçu : vidéo", name: apercu_video, widget: string, required: false, hint: "Lien YouTube, Vimeo ou fichier .mp4 (https://…)." }
+              - { label: "Idéal si…", name: pour, widget: list, required: false }
+              - { label: "Pas pour vous si…", name: pas_pour, widget: list, required: false }
+              - { label: "Prix (€)", name: prix, widget: number, value_type: float, min: 0, default: 0, hint: "0 = affiché « Gratuit »." }
+              - { label: "Ancien prix barré (€)", name: prix_barre, widget: number, value_type: float, min: 0, default: 0, required: false, hint: "Seulement un prix réellement pratiqué auparavant. Laissez 0 sinon." }
+              - { label: "Fin de la promotion", name: fin_promo, widget: datetime, date_format: "DD/MM/YYYY", time_format: false, format: "YYYY-MM-DD", required: false, hint: "Après cette date, le prix barré disparaît automatiquement. N'oubliez pas de changer le prix dans Gumroad." }
+              - { label: "Pastille", name: badge, widget: string, required: false, hint: "Ex : Nouveau. N'utilisez pas « Best-seller » sans ventes réelles." }
+              - { label: "Lien d'achat Gumroad", name: lien_achat, widget: string, required: false, pattern: ["^https://.+", "Le lien doit commencer par https://"], hint: "Tant que ce champ est vide, le bouton affiche « Bientôt disponible »." }
+              - { label: "Texte du bouton d'achat", name: texte_bouton, widget: string, default: "Acheter" }
+
+  # ---------------------------------------------------------------- AVIS
+  - name: avis
+    label: "Avis clients"
+    files:
+      - name: avis
+        label: "Avis publiés"
+        file: "data/avis.json"
+        fields:
+          - label: "Avis"
+            name: avis
+            widget: list
+            summary: "{{fields.nom}} — {{fields.formation}}"
+            hint: "Les avis déposés par les visiteurs arrivent par e-mail / dans Netlify (Forms). Recopiez ici ceux que vous validez."
+            fields:
+              - { label: "Titre exact de la formation", name: formation, widget: string, hint: "À recopier à l'identique du titre de la formation." }
+              - { label: "Prénom", name: nom, widget: string }
+              - { label: "Note (1 à 5)", name: note, widget: number, value_type: int, min: 1, max: 5 }
+              - { label: "Texte de l'avis", name: texte, widget: text }
+              - { label: "Date", name: date, widget: datetime, date_format: "DD/MM/YYYY", time_format: false, format: "YYYY-MM-DD", required: false }
+
+  # ---------------------------------------------------------------- SITE
+  - name: site
+    label: "Site"
+    files:
+      - name: infos
+        label: "Informations générales"
+        file: "data/site.json"
+        fields:
+          - { label: "Nom de la marque", name: marque, widget: string, required: false, hint: "Laissez vide tant que le nom n'est pas décidé : le site s'affiche sans nom." }
+          - { label: "Statistiques : jeton Cloudflare Web Analytics", name: analytics_token, widget: string, required: false, hint: "Facultatif, gratuit. Voir LISEZ-MOI.md (32 caractères)." }
+          - { label: "Sur-titre de l'accueil", name: hero_surtitre, widget: string, required: false }
+          - { label: "Titre de l'accueil", name: hero_titre, widget: text, hint: "Une ligne = un retour à la ligne. Entourez un mot d'étoiles pour le mettre en dégradé turquoise-violet : *école*." }
+          - { label: "Texte d'introduction", name: hero_texte, widget: text }
+          - { label: "Message quand il n'y a pas encore de formation", name: vide_texte, widget: text }
+          - { label: "Texte du pied de page", name: pied_texte, widget: string, required: false }
+          - { label: "E-mail de contact", name: email_contact, widget: string, required: false, hint: "Affiché sur la page Contact." }
+          - { label: "Texte complémentaire (page Contact)", name: contact_texte, widget: markdown, required: false }
+          - label: "Nos 3 points forts"
+            name: piliers
+            widget: list
+            required: false
+            max: 3
+            summary: "{{fields.titre}}"
+            fields:
+              - { label: "Titre", name: titre, widget: string }
+              - { label: "Texte", name: texte, widget: text }
+          - { label: "Page À propos : titre", name: a_propos_titre, widget: string }
+          - { label: "Page À propos : texte", name: a_propos_texte, widget: markdown, hint: "Présentez-vous avec des faits vrais. Laisser vide masque la section sur l'accueil." }
+          - { label: "Page À propos : photo", name: a_propos_photo, widget: image, required: false }
+          - { label: "Page À propos : description de la photo", name: a_propos_photo_alt, widget: string, required: false }
+          - { label: "Garantie / remboursement", name: garantie, widget: string, required: false, hint: "Laissez vide si vous n'en proposez pas. N'écrivez que ce que vous honorez réellement (et reportez-le dans les conditions de vente)." }
+          - label: "Réseaux sociaux"
+            name: reseaux
+            widget: list
+            required: false
+            summary: "{{fields.nom}}"
+            fields:
+              - { label: "Nom", name: nom, widget: string }
+              - { label: "Lien (https://…)", name: url, widget: string }
+          - label: "Questions fréquentes"
+            name: faq
+            widget: list
+            required: false
+            summary: "{{fields.question}}"
+            fields:
+              - { label: "Question", name: question, widget: string }
+              - { label: "Réponse", name: reponse, widget: text }
+      - name: legal
+        label: "Pages légales"
+        file: "data/legal.json"
+        fields:
+          - { label: "Conditions générales de vente", name: cgv, widget: markdown, hint: "Les passages [À COMPLÉTER …] sont surlignés sur le site : remplacez-les, puis faites relire le tout." }
+          - { label: "Mentions légales", name: mentions, widget: markdown }
+          - { label: "Politique de confidentialité", name: confidentialite, widget: markdown }
