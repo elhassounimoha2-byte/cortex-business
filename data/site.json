@@ -1,0 +1,66 @@
+{
+  "marque": "Le Cortex Business",
+  "hero_surtitre": "Formations pratiques",
+  "hero_titre": "Entraînez votre *cortex*.\nApprenez ce qui *sert*.",
+  "hero_texte": "Des formations numériques directes, sans blabla : un sujet, une méthode, des exercices. Pour passer de « je ne sais pas » à « je sais faire ».",
+  "vide_texte": "De nouvelles formations arrivent bientôt. Écrivez-nous pour être informé de leur sortie.",
+  "pied_texte": "Des formations pratiques pour apprendre vite et passer à l’action.",
+  "email_contact": "elhassounimoha2@gmail.com",
+  "contact_texte": "",
+  "piliers": [
+    {
+      "titre": "Direct",
+      "texte": "Pas de blabla : chaque formation va à l’essentiel, avec des exemples à appliquer."
+    },
+    {
+      "titre": "Méthodique",
+      "texte": "Une progression claire, des exercices et des projets : vous savez toujours où vous allez."
+    },
+    {
+      "titre": "Autonome",
+      "texte": "Un paiement unique, un contenu qui reste à vous. Pas d’abonnement."
+    }
+  ],
+  "a_propos_titre": "Apprendre *utile*, pas *beaucoup*",
+  "a_propos_texte": "Le Cortex Business propose des formations numériques pour acquérir des compétences qui servent : au travail, en indépendant, dans ses études ou ses projets.\n\n## Pourquoi « Cortex » ?\nLe cortex est la partie du cerveau qui apprend, planifie et décide. C’est exactement ce qu’on veut muscler ici : comprendre vite, puis passer à l’action.\n\n## Notre méthode\nUn sujet, un guide **clair, progressif et pratique**, des exercices pour s’entraîner, des projets pour appliquer. L’objectif : l’autonomie, pas la théorie pour la théorie.\n\n## Ce que vous trouverez\n- Pour chaque formation, une fiche détaillée : contenu, niveau, format et public visé.\n- Des exercices et des projets pour s’entraîner.\n- Un contenu à télécharger immédiatement après l’achat.\n- Un paiement unique, sécurisé par Gumroad.\n\n## Une question ?\nÉcrivez-nous depuis la page [Contact](#/contact).",
+  "a_propos_photo": "",
+  "a_propos_photo_alt": "",
+  "garantie": "",
+  "reseaux": [
+    {
+      "nom": "Instagram",
+      "url": "https://www.instagram.com/le_cortex_business"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Comment je reçois ma formation ?",
+      "reponse": "Le paiement s’effectue sur Gumroad. Une fois l’achat validé, Gumroad vous donne accès à votre contenu et vous envoie un reçu par e-mail."
+    },
+    {
+      "question": "Dans quel format sont les formations ?",
+      "reponse": "Chaque fiche indique le format. La formation Excel, par exemple, est un PDF téléchargeable immédiatement après l’achat."
+    },
+    {
+      "question": "Je suis débutant, est-ce pour moi ?",
+      "reponse": "Chaque fiche indique le niveau requis et à qui s’adresse la formation. La formation Excel part de zéro."
+    },
+    {
+      "question": "Le paiement est-il sécurisé ?",
+      "reponse": "Le paiement est traité par Gumroad. Aucune donnée bancaire ne passe par ce site."
+    },
+    {
+      "question": "Quels moyens de paiement sont acceptés ?",
+      "reponse": "Ceux proposés par Gumroad au moment de l’achat (en général carte bancaire et PayPal)."
+    },
+    {
+      "question": "Puis-je me faire rembourser ?",
+      "reponse": "Ce sont des contenus numériques livrés immédiatement : le droit de rétractation ne s’applique plus une fois l’accès commencé avec votre accord (voir les [conditions de vente](#/cgv)). En cas de problème d’accès ou de contenu non conforme, écrivez-nous via la page Contact."
+    },
+    {
+      "question": "Je n’ai pas reçu mon e-mail, que faire ?",
+      "reponse": "Vérifiez vos courriers indésirables. Vous pouvez aussi retrouver votre achat sur gumroad.com avec l’adresse utilisée au paiement, ou nous contacter via la page Contact."
+    }
+  ],
+  "analytics_token": ""
+}

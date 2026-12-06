@@ -1,0 +1,179 @@
+{
+  "formations": [
+    {
+      "publie": true,
+      "titre": "Apprendre à utiliser Excel",
+      "date": "2026-12-06",
+      "categorie": "Bureautique",
+      "niveau": "Débutant",
+      "accroche": "Maîtrisez Excel de zéro à l’autonomie, étape par étape.",
+      "resultat": "Créer vos formules, vos tableaux et vos tableaux de bord.",
+      "couleur": "emeraude",
+      "couverture": "",
+      "description": "Une formation complète, progressive et pratique pour apprendre Excel de zéro. Vous découvrez les fonctionnalités essentielles, créez des formules, organisez vos données et construisez des tableaux de bord.\n\nQue vous soyez débutant, étudiant, salarié ou indépendant, elle vous accompagne **pas à pas**.\n\n## Au programme\n- 20 chapitres détaillés, 138 pages\n- Formules et fonctions Excel\n- Tableaux et graphiques\n- Tableaux croisés dynamiques\n- Tableaux de bord interactifs\n- Exercices et quiz corrigés\n\n## Les 4 projets pratiques\n- Créer un budget mensuel\n- Gérer un stock\n- Suivre des ventes\n- Organiser une base de contacts\n\n## En bonus\n- Aide-mémoire des fonctions\n- Raccourcis clavier Windows et Mac\n- Glossaire\n- Plan de progression sur 30 jours",
+      "objectifs": [
+        "Découvrir les fonctionnalités essentielles d’Excel",
+        "Créer des formules et utiliser les fonctions",
+        "Organiser vos données avec des tableaux et des graphiques",
+        "Analyser vos données avec les tableaux croisés dynamiques",
+        "Construire des tableaux de bord interactifs"
+      ],
+      "formats": [
+        {
+          "nom": "PDF",
+          "detail": "138 pages, 20 chapitres, téléchargeable immédiatement après l’achat"
+        },
+        {
+          "nom": "Exercices",
+          "detail": "Exercices et quiz corrigés"
+        },
+        {
+          "nom": "Projets",
+          "detail": "4 projets pratiques"
+        },
+        {
+          "nom": "Bonus",
+          "detail": "Aide-mémoire, raccourcis Windows et Mac, glossaire, plan sur 30 jours"
+        }
+      ],
+      "duree": "",
+      "modules": [],
+      "apercu_images": [],
+      "apercu_video": "",
+      "pour": [
+        "Vous débutez sur Excel",
+        "Vous êtes étudiant, salarié ou indépendant",
+        "Vous voulez apprendre avec des exercices et des projets concrets"
+      ],
+      "pas_pour": [
+        "Vous cherchez une formation en vidéo : le contenu est un PDF"
+      ],
+      "prix": 19.99,
+      "prix_barre": 0,
+      "fin_promo": "",
+      "badge": "",
+      "lien_achat": "https://3802840921225.gumroad.com/l/asaidt",
+      "texte_bouton": "Acheter",
+      "comparateur": "budget"
+    },
+    {
+      "publie": false,
+      "titre": "Se faire connaître sans pub : le marketing organique",
+      "date": "2026-12-06",
+      "categorie": "Marketing",
+      "niveau": "Débutant",
+      "accroche": "Faites connaître votre business sans payer de publicité, avec une méthode simple et régulière.",
+      "resultat": "Avoir un profil clair, un plan de contenu et une routine pour attirer vos premiers clients.",
+      "couleur": "or",
+      "couverture": "",
+      "description": "Une méthode simple pour faire connaître votre activité avec du contenu gratuit : un profil clair, trois thèmes de contenu et une routine de publication tenable.\n\nPas de publicité, pas de jargon : des étapes courtes à appliquer à votre propre business.",
+      "objectifs": [
+        "Avoir un profil clair qui donne envie de vous suivre",
+        "Savoir quoi publier grâce à 3 thèmes de contenu",
+        "Publier régulièrement sans y passer vos journées"
+      ],
+      "formats": [
+        {
+          "nom": "PDF",
+          "detail": "[À CONFIRMER] Guide à télécharger après l’achat"
+        },
+        {
+          "nom": "Bonus",
+          "detail": "[À CONFIRMER] Modèles de bio et calendrier 30 jours"
+        }
+      ],
+      "duree": "",
+      "modules": [
+        {
+          "titre": "Poser les bases",
+          "description": "Votre offre et votre client idéal.",
+          "lecons": []
+        },
+        {
+          "titre": "Soigner votre profil",
+          "description": "Photo, bio et lien.",
+          "lecons": []
+        },
+        {
+          "titre": "Créer du contenu",
+          "description": "Vos 3 thèmes, posts, Reels et stories.",
+          "lecons": []
+        },
+        {
+          "titre": "Tenir dans la durée",
+          "description": "Calendrier, messages et ajustements.",
+          "lecons": []
+        }
+      ],
+      "apercu_images": [],
+      "apercu_video": "",
+      "pour": [
+        "Vous lancez ou développez une petite activité",
+        "Vous voulez vous faire connaître sans budget pub"
+      ],
+      "pas_pour": [
+        "Vous voulez acheter de la publicité",
+        "Vous attendez des résultats garantis"
+      ],
+      "prix": 0,
+      "prix_barre": 0,
+      "fin_promo": "",
+      "badge": "",
+      "lien_achat": "",
+      "texte_bouton": "Acheter",
+      "comparateur": "profil"
+    },
+    {
+      "publie": false,
+      "titre": "[EXEMPLE] Titre de votre formation",
+      "date": "2026-12-06",
+      "categorie": "Catégorie d’exemple",
+      "niveau": "Débutant",
+      "accroche": "Exemple : une phrase qui résume la promesse de la formation.",
+      "resultat": "Exemple : ce que l’élève saura faire à la fin.",
+      "couleur": "or",
+      "couverture": "",
+      "description": "**Exemple de contenu — non publié.**\n\nDécrivez ici votre formation : à qui elle s’adresse, ce qu’elle apporte, comment elle est construite. Vous pouvez utiliser des **mots en gras**, des listes et des liens.\n\n- Premier point\n- Deuxième point",
+      "objectifs": [
+        "Exemple : comprendre les bases du sujet",
+        "Exemple : réaliser un premier projet complet"
+      ],
+      "formats": [
+        {
+          "nom": "Vidéos",
+          "detail": "Exemple : 8 vidéos"
+        },
+        {
+          "nom": "PDF",
+          "detail": "Exemple : un guide à télécharger"
+        }
+      ],
+      "duree": "Exemple : 2 h",
+      "modules": [
+        {
+          "titre": "Exemple : Les fondations",
+          "description": "Description du module.",
+          "lecons": [
+            "Leçon 1",
+            "Leçon 2"
+          ]
+        }
+      ],
+      "apercu_images": [],
+      "apercu_video": "",
+      "pour": [
+        "Exemple : vous débutez"
+      ],
+      "pas_pour": [
+        "Exemple : vous maîtrisez déjà le sujet"
+      ],
+      "prix": 0,
+      "prix_barre": 0,
+      "fin_promo": "",
+      "badge": "",
+      "lien_achat": "",
+      "texte_bouton": "Acheter",
+      "comparateur": "aucun"
+    }
+  ]
+}
