@@ -1,25 +1,25 @@
 {
   "marque": "Le Cortex Business",
   "analytics_token": "",
-  "hero_surtitre": "Formations pratiques",
+  "hero_surtitre": "DES FORMATIONS POUR CONCRÉTISER VOS PROJETS",
   "hero_titre": "Entraînez votre *cortex*.\nApprenez ce qui *sert*.",
-  "hero_texte": "Des formations numériques directes, sans blabla : un sujet, une méthode, des exercices. Pour passer de « je ne sais pas » à « je sais faire ».",
+  "hero_texte": "Business, productivité, outils numériques, organisation… Retrouvez des guides et formations conçus pour répondre à des besoins précis. Chaque ressource présente un sujet de manière structurée, avec des explications et des conseils directement exploitables.",
   "vide_texte": "De nouvelles formations arrivent bientôt. Écrivez-nous pour être informé de leur sortie.",
-  "pied_texte": "Des formations pratiques pour apprendre vite et passer à l’action.",
+  "pied_texte": "Le Cortex Business — Formations et ressources numériques dans les domaines du business, de la productivité et des compétences pratiques.",
   "email_contact": "le.cortex.business@gmail.com",
   "contact_texte": "",
   "piliers": [
     {
-      "titre": "Direct",
-      "texte": "Pas de blabla : chaque formation va à l’essentiel, avec des exemples à appliquer."
+      "titre": "Apprenez en passant à l’action",
+      "texte": "Des formations pratiques qui vous guident étape par étape pour appliquer vos connaissances et concrétiser vos projets."
     },
     {
-      "titre": "Méthodique",
-      "texte": "Une progression claire, des exercices et des projets : vous savez toujours où vous allez."
+      "titre": "Pas de mauvaise surprise",
+      "texte": "Consultez le contenu de chaque formation avant l’achat pour choisir en toute confiance."
     },
     {
-      "titre": "Autonome",
-      "texte": "Un paiement unique, un contenu qui reste à vous. Pas d’abonnement."
+      "titre": "Vous payez, sans engagement",
+      "texte": "Un paiement unique pour chaque achat. Aucun abonnement ni prélèvement récurrent."
     }
   ],
   "a_propos_titre": "Apprendre *utile*, pas *beaucoup*",
