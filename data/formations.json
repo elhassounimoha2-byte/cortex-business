@@ -36,9 +36,10 @@
           "detail": "Aide-mémoire, raccourcis Windows et Mac, glossaire, plan sur 30 jours"
         }
       ],
-      "duree": "",
+      "duree": "≈ 40h",
       "modules": [],
       "apercu_images": [],
+      "comparateur": "budget",
       "apercu_video": "",
       "pour": [
         "Vous débutez sur Excel",
@@ -53,75 +54,120 @@
       "fin_promo": "",
       "badge": "",
       "lien_achat": "https://3802840921225.gumroad.com/l/asaidt",
-      "texte_bouton": "Acheter",
-      "comparateur": "budget"
+      "texte_bouton": "Acheter"
     },
     {
-      "publie": false,
-      "titre": "Se faire connaître sans pub : le marketing organique",
+      "publie": true,
+      "titre": "Développer son business sans publicité",
       "date": "2026-12-06",
       "categorie": "Marketing",
       "niveau": "Débutant",
-      "accroche": "Faites connaître votre business sans payer de publicité, avec une méthode simple et régulière.",
-      "resultat": "Avoir un profil clair, un plan de contenu et une routine pour attirer vos premiers clients.",
+      "accroche": "Développez votre activité, attirez vos premiers clients et gagnez en visibilité grâce au contenu organique, sans dépenser en publicité.",
+      "resultat": "À la fin de cette formation, vous serez capable de construire une stratégie de marketing organique, de choisir vos plateformes, de planifier vos contenus et de créer des vidéos courtes pour promouvoir votre activité sans publicité payante.",
       "couleur": "or",
       "couverture": "",
-      "description": "Une méthode simple pour faire connaître votre activité avec du contenu gratuit : un profil clair, trois thèmes de contenu et une routine de publication tenable.\n\nPas de publicité, pas de jargon : des étapes courtes à appliquer à votre propre business.",
+      "description": "Découvrez comment développer votre business sans publicité grâce au marketing organique. Apprenez à créer du contenu attractif, utiliser les réseaux sociaux et l’intelligence artificielle pour attirer une audience, trouver des clients et faire grandir votre activité.",
       "objectifs": [
-        "Avoir un profil clair qui donne envie de vous suivre",
-        "Savoir quoi publier grâce à 3 thèmes de contenu",
-        "Publier régulièrement sans y passer vos journées"
+        "Identifier son audience cible et choisir les réseaux sociaux les plus adaptés à son business.",
+        "Comprendre les principes du marketing organique pour développer son activité sans publicité payante.",
+        "Construire une stratégie de contenu avec des idées de vidéos et un calendrier éditorial sur 30 jours.",
+        "Créer des vidéos courtes et professionnelles en utilisant des outils de montage et l’intelligence artificielle.",
+        "Transformer son audience en clients, analyser ses résultats et améliorer sa stratégie."
       ],
       "formats": [
         {
           "nom": "PDF",
-          "detail": "[À CONFIRMER] Guide à télécharger après l’achat"
+          "detail": "Guide à télécharger après l’achat"
         },
         {
           "nom": "Bonus",
-          "detail": "[À CONFIRMER] Modèles de bio et calendrier 30 jours"
+          "detail": ""
         }
       ],
-      "duree": "",
+      "duree": "≈ 45h",
       "modules": [
         {
-          "titre": "Poser les bases",
-          "description": "Votre offre et votre client idéal.",
+          "titre": "Comprendre le marketing organique",
+          "description": "Comprendre comment développer sa visibilité et attirer des clients sans publicité payante.",
           "lecons": []
         },
         {
-          "titre": "Soigner votre profil",
-          "description": "Photo, bio et lien.",
+          "titre": "Choisir ses plateformes",
+          "description": "Découvrir les plateformes sociales et sélectionner celles qui correspondent à son activité.",
           "lecons": []
         },
         {
-          "titre": "Créer du contenu",
-          "description": "Vos 3 thèmes, posts, Reels et stories.",
+          "titre": "Construire sa stratégie",
+          "description": "Construire une stratégie de contenu cohérente en fonction de son audience et de ses objectifs.",
           "lecons": []
         },
         {
-          "titre": "Tenir dans la durée",
-          "description": "Calendrier, messages et ajustements.",
+          "titre": "Trouver des idées et écrire des scripts",
+          "description": "Apprendre à créer des contenus intéressants avec des accroches et des scripts structurés.",
+          "lecons": []
+        },
+        {
+          "titre": "Apprendre à créer des vidéos professionnelles",
+          "description": "Maîtriser les étapes de création et de montage de vidéos courtes.",
+          "lecons": []
+        },
+        {
+          "titre": "Maîtriser Claude pour créer du contenu",
+          "description": "Utiliser l'intelligence artificielle pour accélérer la création de contenus et structurer son travail.",
+          "lecons": []
+        },
+        {
+          "titre": "Exploiter les fonctionnalités avancées de Claude",
+          "description": "Découvrir les fonctionnalités avancées de Claude pour organiser et optimiser son processus de création.",
+          "lecons": []
+        },
+        {
+          "titre": "Les outils pour produire des vidéos de qualité",
+          "description": "Découvrir les outils de création, de montage et d'intelligence artificielle pour produire des vidéos de qualité.",
+          "lecons": []
+        },
+        {
+          "titre": "Transformer les vues en clients",
+          "description": "Apprendre à transformer son audience en prospects grâce à un profil optimisé et un parcours de conversion.",
+          "lecons": []
+        },
+        {
+          "titre": "Analyser et améliorer ses résultats",
+          "description": "Comprendre les statistiques de ses publications et améliorer progressivement sa stratégie.",
+          "lecons": []
+        },
+        {
+          "titre": "Programme d'application sur 30 jours",
+          "description": "Passer à l'action avec un programme progressif pour mettre en place sa stratégie et publier ses premières vidéos.",
+          "lecons": []
+        },
+        {
+          "titre": "Bibliothèque de ressources : prompts prêts à utiliser",
+          "description": "Accéder à une bibliothèque de prompts pour utiliser Claude dans les différentes étapes de création et de développement de son activité.",
           "lecons": []
         }
       ],
       "apercu_images": [],
+      "comparateur": "profil",
       "apercu_video": "",
       "pour": [
-        "Vous lancez ou développez une petite activité",
-        "Vous voulez vous faire connaître sans budget pub"
+        "Vous souhaitez développer votre business sans investir dans la publicité payante.",
+        "Vous êtes entrepreneur, indépendant ou propriétaire d'une petite entreprise et souhaitez attirer de nouveaux clients.",
+        "Vous souhaitez apprendre à créer du contenu attractif sur TikTok, Instagram ou YouTube.",
+        "Vous voulez utiliser l'intelligence artificielle pour gagner du temps dans la création de contenu."
       ],
       "pas_pour": [
-        "Vous voulez acheter de la publicité",
-        "Vous attendez des résultats garantis"
+        "Vous recherchez des résultats immédiats ou des ventes garanties.",
+        "Vous souhaitez uniquement utiliser la publicité payante pour développer votre activité.",
+        "Vous n'êtes pas prêt à créer et publier du contenu régulièrement.",
+        "Vous ne souhaitez pas analyser vos résultats ni améliorer votre stratégie au fil du temps."
       ],
-      "prix": 0,
+      "prix": 19.99,
       "prix_barre": 0,
       "fin_promo": "",
       "badge": "",
-      "lien_achat": "",
-      "texte_bouton": "Acheter",
-      "comparateur": "profil"
+      "lien_achat": "https://3802840921225.gumroad.com/l/ueetl",
+      "texte_bouton": "Acheter"
     },
     {
       "publie": false,
@@ -160,6 +206,7 @@
         }
       ],
       "apercu_images": [],
+      "comparateur": "aucun",
       "apercu_video": "",
       "pour": [
         "Exemple : vous débutez"
@@ -172,8 +219,7 @@
       "fin_promo": "",
       "badge": "",
       "lien_achat": "",
-      "texte_bouton": "Acheter",
-      "comparateur": "aucun"
+      "texte_bouton": "Acheter"
     }
   ]
 }
