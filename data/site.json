@@ -1,11 +1,12 @@
 {
   "marque": "Le Cortex Business",
+  "analytics_token": "",
   "hero_surtitre": "Formations pratiques",
   "hero_titre": "Entraînez votre *cortex*.\nApprenez ce qui *sert*.",
   "hero_texte": "Des formations numériques directes, sans blabla : un sujet, une méthode, des exercices. Pour passer de « je ne sais pas » à « je sais faire ».",
   "vide_texte": "De nouvelles formations arrivent bientôt. Écrivez-nous pour être informé de leur sortie.",
   "pied_texte": "Des formations pratiques pour apprendre vite et passer à l’action.",
-  "email_contact": "elhassounimoha2@gmail.com",
+  "email_contact": "le.cortex.business@gmail.com",
   "contact_texte": "",
   "piliers": [
     {
@@ -61,6 +62,5 @@
       "question": "Je n’ai pas reçu mon e-mail, que faire ?",
       "reponse": "Vérifiez vos courriers indésirables. Vous pouvez aussi retrouver votre achat sur gumroad.com avec l’adresse utilisée au paiement, ou nous contacter via la page Contact."
     }
-  ],
-  "analytics_token": ""
+  ]
 }
