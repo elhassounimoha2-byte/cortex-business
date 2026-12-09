@@ -44,10 +44,10 @@
       "gain_db": -10.0
     },
     {
-      "t_s": 3.62,
-      "slug": "tick-3",
+      "t_s": 3.92,
+      "slug": "tick-4",
       "type_evenement": "apparition",
-      "description": "texte « Tu as besoin de gens. »",
+      "description": "texte « de gens. »",
       "scene": 2,
       "gain_db": -12.0
     },
@@ -69,7 +69,7 @@
     },
     {
       "t_s": 7.12,
-      "slug": "tick-5",
+      "slug": "tick-6",
       "type_evenement": "apparition",
       "description": "texte « vrai. »",
       "scene": 3,
@@ -93,7 +93,7 @@
     },
     {
       "t_s": 10.52,
-      "slug": "tick-7",
+      "slug": "tick-8",
       "type_evenement": "apparition",
       "description": "texte « sans forcer. »",
       "scene": 4,
@@ -156,16 +156,16 @@
       "gain_db": -8.0
     },
     {
-      "t_s": 17.32,
-      "slug": "tick-10",
-      "type_evenement": "apparition",
-      "description": "texte « comme tout le monde. »",
+      "t_s": 17.15,
+      "slug": "pop-2",
+      "type_evenement": "surlignage",
+      "description": "surligneur « zéro »",
       "scene": 6,
-      "gain_db": -12.0
+      "gain_db": -10.0
     },
     {
       "t_s": 17.6,
-      "slug": "tick-11",
+      "slug": "tick-12",
       "type_evenement": "apparition",
       "description": "point de courbe 1",
       "scene": 6,
@@ -173,7 +173,7 @@
     },
     {
       "t_s": 18.1,
-      "slug": "tick-12",
+      "slug": "tick-1",
       "type_evenement": "apparition",
       "description": "point de courbe 2",
       "scene": 6,
@@ -197,27 +197,27 @@
     },
     {
       "t_s": 20.62,
-      "slug": "tick-2",
+      "slug": "tick-3",
       "type_evenement": "apparition",
-      "description": "texte « Développer son business »",
+      "description": "texte « Développer »",
       "scene": 7,
       "gain_db": -12.0
     },
     {
-      "t_s": 21.22,
-      "slug": "tick-3",
+      "t_s": 20.92,
+      "slug": "tick-4",
+      "type_evenement": "apparition",
+      "description": "texte « son business »",
+      "scene": 7,
+      "gain_db": -12.0
+    },
+    {
+      "t_s": 21.52,
+      "slug": "tick-5",
       "type_evenement": "apparition",
       "description": "texte « sans publicité »",
       "scene": 7,
       "gain_db": -12.0
-    },
-    {
-      "t_s": 21.35,
-      "slug": "pop-3",
-      "type_evenement": "surlignage",
-      "description": "surligneur « texte »",
-      "scene": 7,
-      "gain_db": -10.0
     },
     {
       "t_s": 23.85,
@@ -237,7 +237,7 @@
     },
     {
       "t_s": 24.8,
-      "slug": "tick-5",
+      "slug": "tick-7",
       "type_evenement": "apparition",
       "description": "titre CTA",
       "scene": 8,

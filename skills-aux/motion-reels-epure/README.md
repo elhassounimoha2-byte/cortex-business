@@ -50,6 +50,12 @@ La dernière scène de CHAQUE script est toujours la même CTA (validée par le 
 
 Règle inscrite dans le skill (v6, avec marque `CORTEX`/`BUSINESS` et accent `#9AE6DC` exacts) ; le validateur des scripts (`scripts/`) la contrôle automatiquement.
 
+## Qualité animation & typo (v8)
+
+- `quality-reports/motion-reels-epure/audit_typo.py` : audit automatique des scripts (rétrécissement excessif de texte, surligneur raté, chevauchement texte/visuel, débordements CTA). 0 problème = script prêt.
+- Moteur v8 : easing `backC` (overshoot léger) sur icônes, pills, list, compare, label compteur ; croissance des barres décalée par barre (labels qui suivent) ; pop du highlight de grille ; point final animé sur les courbes ; transitions de scène avec fondu croisé 0,3 s + dérive verticale 34 px.
+- Layout `center` avec visuel : icône au-dessus (y=600), bloc texte en dessous (y=1330) — zéro chevauchement.
+
 ## Position dans le système
 
 - Style cohérent avec la référence propriétaire : fond #FEFEFE, navy #0B121F, accent #9AE6DC, Inter, logo `CORTEX` + pilule `BUSINESS` en haut à gauche, 1080×1920 @30 i/s.

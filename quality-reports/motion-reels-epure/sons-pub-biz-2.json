@@ -183,13 +183,21 @@
       "t_s": 20.22,
       "slug": "tick-3",
       "type_evenement": "apparition",
-      "description": "texte « Développer son business »",
+      "description": "texte « Développer »",
       "scene": 7,
       "gain_db": -12.0
     },
     {
-      "t_s": 20.82,
+      "t_s": 20.52,
       "slug": "tick-4",
+      "type_evenement": "apparition",
+      "description": "texte « son business »",
+      "scene": 7,
+      "gain_db": -12.0
+    },
+    {
+      "t_s": 21.12,
+      "slug": "tick-5",
       "type_evenement": "apparition",
       "description": "texte « sans publicité »",
       "scene": 7,
@@ -213,7 +221,7 @@
     },
     {
       "t_s": 24.4,
-      "slug": "tick-6",
+      "slug": "tick-7",
       "type_evenement": "apparition",
       "description": "titre CTA",
       "scene": 8,

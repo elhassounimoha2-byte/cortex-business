@@ -41,6 +41,12 @@ def outC(p):
     return 1 - (1 - clamp(p)) ** 3
 
 
+def backC(p):
+    c = 1.4
+    p = clamp(p) - 1
+    return 1 + (c + 1) * p ** 3 + c * p ** 2
+
+
 def fmt(n):
     return f"{round(n):,}".replace(",", " ")
 
@@ -487,13 +493,14 @@ def curve(cv, x0, y0, x1, y1, u, fillA):
     cv.circle(e[0], e[1], 11, "accent", 3)
 
 
-def enter(cv, l, at, fn, rise=24, dur=0.3):
+def enter(cv, l, at, fn, rise=24, dur=0.3, ease="out"):
     p = (l - at) / dur
     if p <= 0:
         return
     cv.save()
     cv.stack[-1] = (cv.st[0] * clamp(p), *cv.st[1:])
-    cv.translate(0, rise * (1 - outC(p)))
+    f = backC(p) if ease == "back" else outC(p)
+    cv.translate(0, rise * (1 - f))
     fn()
     cv.restore()
 
@@ -572,7 +579,7 @@ def vis_icon(cv, l, v):
         if custom is None and v.get("formes"):
             custom = _forme(v["formes"])
         icon(cv, v.get("name"), custom)
-    enter(cv, l, v.get("at", 0), fn, rise=30, dur=0.4)
+    enter(cv, l, v.get("at", 0), fn, rise=30, dur=0.45, ease="back")
 
 
 def vis_grid(cv, l, v):
@@ -593,9 +600,13 @@ def vis_grid(cv, l, v):
             if i == h and p > 0:
                 cv.save()
                 cv.stack[-1] = (cv.st[0] * p, *cv.st[1:])
+                g = 0.9 + 0.1 * backC((l - 0.95) / 0.45)
+                cv.translate(x + s / 2, y + s / 2)
+                cv.scale(g)
+                cv.translate(-(x + s / 2), -(y + s / 2))
                 cv.box(x, y, s, s, 44, "accent", "dark", 3)
                 cv.restore()
-        enter(cv, l, 0.08 + i * 0.045, fn, rise=28, dur=0.22)
+        enter(cv, l, 0.08 + i * 0.045, fn, rise=28, dur=0.22, ease="back")
 
 
 def vis_crowd(cv, l, v):
@@ -626,7 +637,7 @@ def vis_counter(cv, l, v):
             bw = min(900, max(460, tw + 100))
             cv.box(-bw / 2, 260, bw, 100, 50, "accent", "dark", 3, True)
             line_txt(cv, l, v["label"], 310, 46, 0, x=0, rise=0, max=bw - 60)
-        enter(cv, l, 1.3, fn, rise=20)
+        enter(cv, l, 1.3, fn, rise=20, ease="back")
 
 
 def vis_bars(cv, l, v):
@@ -634,18 +645,19 @@ def vis_bars(cv, l, v):
     n = len(it)
     mx = max((d.get("value", 0) for d in it), default=1e-9)
     gap = 220 if n > 2 else 280
-    k = outC((l - 0.1) / 1.0)
     cv.box(-440, 298, 880, 4, 0, "accent")
     for i, d in enumerate(it):
+        at = 0.1 + i * 0.11
+        k = outC((l - at) / 0.95)
         x = (i - (n - 1) / 2) * gap
         h = 520 * (d.get("value", 0) / mx) * k
         if h < 1:
             continue
         cv.box(x - 60, 300 - h, 120, h, min(24, h / 2),
                "accent" if i == v.get("highlight", -1) else "dark", None, 0, True)
-        line_txt(cv, l, d.get("label", ""), 300 - h - 60, 46, 0.1, x=x, rise=0, max=gap - 30)
+        line_txt(cv, l, d.get("label", ""), 300 - h - 60, 46, at, x=x, rise=0, max=gap - 30)
         if d.get("display"):
-            line_txt(cv, l, d["display"], 360, 46, 0.6, x=x, w=800, max=gap - 30)
+            line_txt(cv, l, d["display"], 360, 46, at + 0.5, x=x, w=800, max=gap - 30)
 
 
 def vis_curve(cv, l, v):
@@ -656,6 +668,9 @@ def vis_curve(cv, l, v):
         line_txt(cv, l, m[0] if l < 1 else m[1], -190, 72, 0, x=-235, w=800, rise=0, max=470)
         u = 0.5 * outC((l - 0.1) / 0.8) if l < 1 else 0.5 + 0.5 * outC((l - 1) / 0.55)
         curve(cv, -235, 170, 235, -90, u, 1)
+        q = outC((l - 1.55) / 0.35)
+        if q > 0:
+            cv.circle(235, -90, 9 + 7 * (1 - q), "accent", 6)
     enter(cv, l, 0.02, fn, rise=30, dur=0.4)
     if v.get("tag"):
         line_txt(cv, l, v["tag"], 350, 76, 0.9, x=0, w=800)
@@ -706,7 +721,7 @@ def vis_list(cv, l, v):
             icon(cv, "cross" if v.get("negative") else "check")
             cv.restore()
             line_txt(cv, l, t, y + 70, 46, 0, x=-265, rise=0, max=650)
-        enter(cv, l, 0.2 + i * 0.3, fn, rise=36)
+        enter(cv, l, 0.2 + i * 0.3, fn, rise=36, ease="back")
 
 
 def vis_pills(cv, l, v):
@@ -717,7 +732,7 @@ def vis_pills(cv, l, v):
             y = y0 + i * 150
             cv.box(-380, y, 760, 110, 55, "#FFFFFF" if i % 2 else "accent", "dark", 3, True)
             line_txt(cv, l, t, y + 55, 46, 0, x=0, rise=0, max=680)
-        enter(cv, l, 0.2 + i * 0.25, fn, rise=36)
+        enter(cv, l, 0.2 + i * 0.25, fn, rise=36, ease="back")
 
 
 def vis_compare(cv, l, v):
@@ -737,7 +752,7 @@ def vis_compare(cv, l, v):
             cv.restore()
             line_txt(cv, l, d.get("title", ""), 105, 66, 0, x=x, w=800, rise=0, max=380)
             line_txt(cv, l, d.get("sub", ""), 190, 36, 0, x=x, w=600, rise=0, max=390)
-        enter(cv, l, at, fn, rise=40, dur=0.4)
+        enter(cv, l, at, fn, rise=40, dur=0.4, ease="back")
 
 
 def stack_lines(lst, cy):
@@ -852,8 +867,13 @@ def render_frame(cfg, t, starts, total):
         if l < -0.2 or l >= s.get("dur", 0) or s.get("type") not in SC:
             continue
         cv.save()
+        a = cv.st[0]
         if i < len(scenes) - 1:
-            cv.stack[-1] = (cv.st[0] * clamp((s["dur"] - l) / 0.2), *cv.st[1:])
+            a *= clamp((s["dur"] - l) / 0.2)
+        ai = clamp(l / 0.3)
+        a *= ai
+        cv.stack[-1] = (a, *cv.st[1:])
+        cv.translate(0, 34 * (1 - outC(ai)))
         SC[s["type"]](cv, l, s)
         cv.restore()
         if s.get("pulse"):
