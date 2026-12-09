@@ -1,5 +1,5 @@
 {
-  "frames_controlees": 99,
+  "frames_controlees": 90,
   "logo": {
     "min_px_attendu": 2500,
     "manquants": []
@@ -17,34 +17,34 @@
       1056
     ],
     "dans_gabarit": true,
-    "frames_transition_exclues": 14,
-    "ecart_gauche_scenes": 140,
-    "ecart_droite_scenes": 140,
+    "frames_transition_exclues": 17,
+    "ecart_gauche_scenes": 100,
+    "ecart_droite_scenes": 96,
     "note_ecart": "variations de composition entre scènes, informatif",
     "echantillon": [
       [
-        176,
-        900
+        128,
+        952
       ],
       [
-        36,
-        1040
+        44,
+        1032
       ],
       [
-        36,
-        1040
+        44,
+        1032
       ],
       [
-        36,
-        1040
+        44,
+        1032
       ],
       [
-        36,
-        1040
+        44,
+        1032
       ],
       [
-        36,
-        1040
+        48,
+        1032
       ]
     ]
   },

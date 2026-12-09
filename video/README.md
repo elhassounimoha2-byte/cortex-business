@@ -49,37 +49,35 @@ Tutoiement, phrases courtes, aucun chiffre inventé, liens réels uniquement
 
 ---
 
-# Vidéo 2 — « Le parcours d'une recherche Google » (formation SEO, exemple Atelier Brume)
+# Vidéo 2 — « Le parcours d'une recherche Google » (formation SEO, exemple Atelier Brume) — v2
 
-**Fichier :** `cortex-business-parcours-google-9x16.mp4` — 1080 × 1920 (9:16), 30 FPS, 49,6 s, H.264, **sans audio**.
+**Fichier :** `cortex-business-parcours-google-9x16.mp4` — 1080 × 1920 (9:16), 30 FPS, **45 s**, H.264, **sans audio**.
 
-Même moteur (100 % code, aucune génération IA), même charte. Une mise en situation : une personne
-cherche un cadeau (« bougie parfumée artisanale »), la vidéo remonte le parcours derrière un
-résultat Google via le site fictif **Atelier Brume** (bougies artisanales), puis présente la formation.
+Même moteur (100 % code, aucune génération IA), même charte. v2 : rythme resserré (12 scènes,
+transitions accélérées 0,55 s), accroche directe, **le sens commercial énoncé dès la scène 3**
+(la formation), démonstration Atelier Brume en 5 étapes, compteurs animés, flamme qui vacille.
 
-## Storyboard (textes exacts à l'écran)
-
-Voir `quality-reports/parcours-google/storyboard.md` — table générée automatiquement depuis le code
-(23 textes, cohérence script/écran auditée).
+## Structure (12 scènes)
 
 | # | Départ | Scène |
 |---|--------|-------|
-| 1 | 0:00,0 | La recherche : frappe clavier « bougie parfumée artisanale » + résultats |
-| 2 | 0:04,6 | Atelier Brume : boutique, 2 fiches produits bougies |
-| 3 | 0:08,6 | Étape 1 — mots-clés : 3 requêtes + étiquettes de besoin, chaque recherche pointe vers une page |
-| 4 | 0:13,3 | Étape 2 — page produit : URL, titre H1, sous-titres, image, description, liens internes |
-| 5 | 0:18,0 | Étape 3 — coulisses techniques : graphe d'exploration + indexation, sitemap, mobile, vitesse, structure |
-| 6 | 0:22,7 | Étape 4 — article utile + calendrier éditorial (8 sujets planifiés) |
-| 7 | 0:27,4 | Étape 5 — Search Console : impressions, clics, requêtes, pages + courbe ascendante |
-| 8 | 0:32,1 | Dossier SEO : 8 livrables cochés (audit, 30 mots-clés, 3 pages, audit 10 points, plan 90 jours…) |
-| 9 | 0:37,0 | La nouvelle recherche : « coffret bougies cadeau », Atelier Brume dans les résultats + mention d'illustration |
-| 10 | 0:41,3 | La formation : titre + 5 modules numérotés |
-| 11 | 0:46,2 | Mention finale : « Apprenez à rendre votre site plus visible sur Google, étape par étape. » + site |
+| 1 | 0:00,0 | Accroche : « Chaque jour, vos clients vous cherchent sur Google. » + frappe « bougie parfumée artisanale » + résultats |
+| 2 | 0:03,55 | L'enjeu : « S'ils ne trouvent pas votre site… ils achètent ailleurs. » + Atelier Brume introuvable |
+| 3 | 0:07,10 | La solution : « Le Cortex Business vous forme au référencement naturel. » + 3 promesses |
+| 4 | 0:10,65 | Exemple : boutique Atelier Brume (2 fiches bougies, flamme animée) |
+| 5 | 0:14,00 | Étape 1 — mots-clés : 3 requêtes étiquetées → chaque recherche pointe vers une page |
+| 6 | 0:17,95 | Étape 2 — page produit : URL, H1, sous-titres, image, description, liens internes |
+| 7 | 0:21,90 | Étape 3 — coulisses techniques : graphe d'exploration + 5 vérifications |
+| 8 | 0:25,85 | Étape 4 — article utile + calendrier éditorial (8 sujets) |
+| 9 | 0:29,80 | Étape 5 — Search Console : impressions/clics/requêtes/pages en compteurs animés + courbe |
+| 10 | 0:33,75 | Le résultat : « coffret bougies cadeau » → Atelier Brume coché + mention d'illustration |
+| 11 | 0:37,50 | La formation : titre + 5 modules + barre J0 → J90 |
+| 12 | 0:42,05 | Mention : « Apprenez à rendre votre site plus visible sur Google, étape par étape. » + site |
 
-## Contrôle qualité (v1)
+## Contrôle qualité (v2)
 
-- Balayage temporel complet (1 488 frames) : **0 pic > 20 %**.
-- ÍRIS (planches + révision multimodale) : **conforme**, nota 9,5 — `quality-reports/parcours-google/iris-v1/`.
-- Text & Typography Auditor : **VALIDÉ** (23/23 textes, 38 frames, 0 hors zone) — `rapport_textes.json`.
-- Continuity Supervisor : **VALIDÉ** (logo permanent, palette, gabarit, transitions) — `rapport_continuite.json`.
-- Textes saisis à l'écran (hors table) : bougie parfumée artisanale · coffret bougies cadeau · atelierbrume.fr/bougies-artisanale · Coffrets · En France · Indexation · Sitemap · Vitesse · Mobile · Structure · Calendrier éditorial · 8 sujets planifiés · Impressions · Clics · Requêtes · Pages · Atelier Brume · Bougies artisanales · Audit de départ · 30 mots-clés associés aux pages · 3 pages optimisées · Audit technique · 10 points · 1 contenu publié · 1er rapport Search Console · Plan d'action sur 90 jours · Les bases du SEO · Les mots-clés · Optimiser vos pages · La Search Console · Votre stratégie sur 90 jours · le-cortex-business.netlify.app · LE CORTEX BUSINESS.
+- Balayage temporel complet (1 352 frames) : **0 pic > 20 %**.
+- ÍRIS (révision multimodale, 90 frames échantillonnées) : **conforme**, nota 9,6.
+- Text & Typography Auditor : **VALIDÉ** (25/25 textes, 40 frames, 0 hors zone).
+- Continuity Supervisor : **VALIDÉ** (logo permanent, palette, gabarit, transitions).
+- Storyboard exact : `quality-reports/parcours-google/storyboard.md`.

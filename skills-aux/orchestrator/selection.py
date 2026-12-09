@@ -56,6 +56,10 @@ CIBLES = [
     ({"direction artistique", "identité", "identite", "charte", "style global", "relooking"},
      {"mobiliser": ["cortex-motion-identity", "motion-design-director", "motion-design-skills"],
       "verification": ["continuity-supervisor", "text-typography-auditor", "iris-video-inspector"]}),
+    ({"lente", "lent", "rapide", "accélérer", "accelerer", "dynamique", "dynamiser", "accroche",
+      "captivant", "punch", "sens", "message", "commercial", "vendre", "vend", "poussé", "pousse"},
+     {"mobiliser": ["kinetic-typography-skills", "motion-design-director", "motion-design-skills", "gsap-skills"],
+      "verification": ["continuity-supervisor", "text-typography-auditor", "iris-video-inspector"]}),
 ]
 
 def plan(type_demande: str, detail: str, inventaire: set[str] | None = None) -> dict:

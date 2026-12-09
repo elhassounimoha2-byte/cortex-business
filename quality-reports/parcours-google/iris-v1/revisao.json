@@ -1,13 +1,14 @@
 {
   "video": "cortex-business-parcours-google-9x16.mp4",
-  "revision": "multimodale Mistral sur planches de contact ÍRIS (folha_1..5, 27 frames échantillonnées)",
+  "version": "v2 — rythme serré, accroche retravaillée, solutionannoncée dès la scène 3",
+  "revision": "multimodale Mistral sur planches de contact ÍRIS (folha_1..4, 90 frames échantillonnées)",
   "resultats": {
-    "images_noires": 0, "images_figeese": 0,
+    "images_noires": 0, "images_figees": 0,
     "apparitions_disparitions_brutales": 0,
     "deformations": 0, "textes_incoherents": 0,
     "transitions_brutales": 0, "logo_absent": 0, "hors_palette": 0
   },
-  "complement": "balayage temporel complet 1488 frames : 0 pic >20%",
+  "complement": "balayage temporel complet 1352 frames : 0 pic >20%",
   "scenes_a_refaire": [],
-  "nota": 9.5
+  "nota": 9.6
 }
