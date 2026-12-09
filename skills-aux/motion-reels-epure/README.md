@@ -19,6 +19,16 @@ Compétence installée comme skill Mistral : **`motion-reels-epure`**.
 2. Le JSON est livré à l'utilisateur (ou enregistré ici : `scripts/<sujet>.json`).
 3. L'utilisateur ouvre `motion-studio.html` dans son navigateur, colle le JSON, applique, exporte la vidéo.
 
+## Plan de fin obligatoire
+
+La dernière scène de CHAQUE script est toujours la même CTA (validée par le propriétaire) :
+
+```json
+{"type":"cta","dur":6,"pulse":true,"title":"Le Cortex Business","siteLabel":"SITE WEB","url":"le-cortex-business.netlify.app","socialLabel":"INSTAGRAM","handle":"@le_cortex_business","badge":"IG"}
+```
+
+Règle inscrite dans le skill (v5) ; le validateur des scripts (`scripts/`) la contrôle automatiquement.
+
 ## Position dans le système
 
 - Style cohérent avec la charte Cortex Business (fond #FEFEFE, navy #0B121F, turquoise, Inter, logo fixe en haut à gauche, 1080×1920 @30 i/s).

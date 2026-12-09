@@ -1,34 +1,279 @@
 {
-  "brand": {"word1": "LE CORTEX", "word2": "BUSINESS"},
-  "colors": {"dark": "#0B121F", "accent": "#9CE6DE"},
+  "brand": {
+    "word1": "LE CORTEX",
+    "word2": "BUSINESS"
+  },
+  "colors": {
+    "dark": "#0B121F",
+    "accent": "#9CE6DE"
+  },
   "scenes": [
-    {"type": "compose", "dur": 3, "layout": "bottom",
-     "texts": [{"t": "ton site existe,", "size": "M"}, {"t": "mais Google", "size": "XL", "hl": true}, {"t": "ne le trouve pas.", "size": "L"}],
-     "visual": {"kind": "icon", "name": "search"}},
-    {"type": "compose", "dur": 3, "layout": "top",
-     "texts": [{"t": "tu cherches ton activité,", "size": "S"}, {"t": "pas ton site.", "size": "XL", "hl": true}],
-     "visual": {"kind": "crowd", "highlight": true}},
-    {"type": "compose", "dur": 3, "layout": "bottom", "rings": true,
-     "texts": [{"t": "côté visites :", "size": "M"}, {"t": "quasi rien.", "size": "XL", "hl": true}],
-     "visual": {"kind": "icon", "name": "eye"}},
-    {"type": "compose", "dur": 4, "layout": "top", "pulse": true,
-     "texts": [{"t": "la méthode :", "size": "M"}, {"t": "étape par étape.", "size": "L", "hl": "étape"}],
-     "visual": {"kind": "list", "items": ["Les mots-clés", "Tes pages", "Le contenu", "La mesure"]}},
-    {"type": "compose", "dur": 3, "layout": "bottom",
-     "texts": [{"t": "tu trouves ce que", "size": "M"}, {"t": "tes clients", "size": "XL", "hl": true}, {"t": "tapent vraiment.", "size": "L"}],
-     "visual": {"kind": "pills", "items": ["Mots-clés réels", "Questions posées", "Besoins clients"]}},
-    {"type": "compose", "dur": 3,
-     "texts": [{"t": "tu réponds à une", "size": "M"}, {"t": "vraie question.", "size": "L", "hl": "vraie"}]},
-    {"type": "compose", "dur": 3, "layout": "top",
-     "texts": [{"t": "ta visibilité", "size": "M"}, {"t": "progresse.", "size": "XL", "hl": true}],
-     "visual": {"kind": "curve", "labels": ["J0", "J90"], "tag": "RÉFÉRENCEMENT NATUREL"}},
-    {"type": "compose", "dur": 3, "layout": "bottom",
-     "texts": [{"t": "ton site", "size": "M"}, {"t": "apparaît.", "size": "XL", "hl": true}],
-     "visual": {"kind": "icon", "shapes": [["circle", 0, -30, 110, "accent", 16], ["rect", -52, -88, 104, 120, 12, "white", 0], ["rect", -32, -62, 64, 12, 6, "dark", 0], ["rect", -32, -38, 64, 12, 6, "dark", 0], ["path", "M78 48 L140 110", "none", 20]]}},
-    {"type": "compose", "dur": 4, "layout": "top", "pulse": true,
-     "texts": [{"t": "la formation", "size": "M"}, {"t": "5 modules", "size": "XL", "hl": true}],
-     "visual": {"kind": "card", "icon": "trophy", "fill": "white", "lines": [{"t": "Référencer son site", "size": "M"}, {"t": "sur Google de A à Z", "size": "M", "hl": "Google"}]}},
-    {"type": "compose", "dur": 3,
-     "texts": [{"t": "apprends à référencer", "size": "M"}, {"t": "ton site.", "size": "XL", "hl": true}, {"t": "LE CORTEX BUSINESS", "size": "S"}, {"t": "le-cortex-business.netlify.app", "size": "S"}]}
+    {
+      "type": "compose",
+      "dur": 3,
+      "layout": "bottom",
+      "texts": [
+        {
+          "t": "ton site existe,",
+          "size": "M"
+        },
+        {
+          "t": "mais Google",
+          "size": "XL",
+          "hl": true
+        },
+        {
+          "t": "ne le trouve pas.",
+          "size": "L"
+        }
+      ],
+      "visual": {
+        "kind": "icon",
+        "name": "search"
+      }
+    },
+    {
+      "type": "compose",
+      "dur": 3,
+      "layout": "top",
+      "texts": [
+        {
+          "t": "tu cherches ton activité,",
+          "size": "S"
+        },
+        {
+          "t": "pas ton site.",
+          "size": "XL",
+          "hl": true
+        }
+      ],
+      "visual": {
+        "kind": "crowd",
+        "highlight": true
+      }
+    },
+    {
+      "type": "compose",
+      "dur": 3,
+      "layout": "bottom",
+      "rings": true,
+      "texts": [
+        {
+          "t": "côté visites :",
+          "size": "M"
+        },
+        {
+          "t": "quasi rien.",
+          "size": "XL",
+          "hl": true
+        }
+      ],
+      "visual": {
+        "kind": "icon",
+        "name": "eye"
+      }
+    },
+    {
+      "type": "compose",
+      "dur": 4,
+      "layout": "top",
+      "pulse": true,
+      "texts": [
+        {
+          "t": "la méthode :",
+          "size": "M"
+        },
+        {
+          "t": "étape par étape.",
+          "size": "L",
+          "hl": "étape"
+        }
+      ],
+      "visual": {
+        "kind": "list",
+        "items": [
+          "Les mots-clés",
+          "Tes pages",
+          "Le contenu",
+          "La mesure"
+        ]
+      }
+    },
+    {
+      "type": "compose",
+      "dur": 3,
+      "layout": "bottom",
+      "texts": [
+        {
+          "t": "tu trouves ce que",
+          "size": "M"
+        },
+        {
+          "t": "tes clients",
+          "size": "XL",
+          "hl": true
+        },
+        {
+          "t": "tapent vraiment.",
+          "size": "L"
+        }
+      ],
+      "visual": {
+        "kind": "pills",
+        "items": [
+          "Mots-clés réels",
+          "Questions posées",
+          "Besoins clients"
+        ]
+      }
+    },
+    {
+      "type": "compose",
+      "dur": 3,
+      "texts": [
+        {
+          "t": "tu réponds à une",
+          "size": "M"
+        },
+        {
+          "t": "vraie question.",
+          "size": "L",
+          "hl": "vraie"
+        }
+      ]
+    },
+    {
+      "type": "compose",
+      "dur": 3,
+      "layout": "top",
+      "texts": [
+        {
+          "t": "ta visibilité",
+          "size": "M"
+        },
+        {
+          "t": "progresse.",
+          "size": "XL",
+          "hl": true
+        }
+      ],
+      "visual": {
+        "kind": "curve",
+        "labels": [
+          "J0",
+          "J90"
+        ],
+        "tag": "RÉFÉRENCEMENT NATUREL"
+      }
+    },
+    {
+      "type": "compose",
+      "dur": 3,
+      "layout": "bottom",
+      "texts": [
+        {
+          "t": "ton site",
+          "size": "M"
+        },
+        {
+          "t": "apparaît.",
+          "size": "XL",
+          "hl": true
+        }
+      ],
+      "visual": {
+        "kind": "icon",
+        "shapes": [
+          [
+            "circle",
+            0,
+            -30,
+            110,
+            "accent",
+            16
+          ],
+          [
+            "rect",
+            -52,
+            -88,
+            104,
+            120,
+            12,
+            "white",
+            0
+          ],
+          [
+            "rect",
+            -32,
+            -62,
+            64,
+            12,
+            6,
+            "dark",
+            0
+          ],
+          [
+            "rect",
+            -32,
+            -38,
+            64,
+            12,
+            6,
+            "dark",
+            0
+          ],
+          [
+            "path",
+            "M78 48 L140 110",
+            "none",
+            20
+          ]
+        ]
+      }
+    },
+    {
+      "type": "compose",
+      "dur": 4,
+      "layout": "top",
+      "pulse": true,
+      "texts": [
+        {
+          "t": "la formation",
+          "size": "M"
+        },
+        {
+          "t": "5 modules",
+          "size": "XL",
+          "hl": true
+        }
+      ],
+      "visual": {
+        "kind": "card",
+        "icon": "trophy",
+        "fill": "white",
+        "lines": [
+          {
+            "t": "Référencer son site",
+            "size": "M"
+          },
+          {
+            "t": "sur Google de A à Z",
+            "size": "M",
+            "hl": "Google"
+          }
+        ]
+      }
+    },
+    {
+      "type": "cta",
+      "dur": 6,
+      "pulse": true,
+      "title": "Le Cortex Business",
+      "siteLabel": "SITE WEB",
+      "url": "le-cortex-business.netlify.app",
+      "socialLabel": "INSTAGRAM",
+      "handle": "@le_cortex_business",
+      "badge": "IG"
+    }
   ]
 }
