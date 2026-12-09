@@ -1,0 +1,10 @@
+{
+  "nota": 9,
+  "problemas": [],
+  "refazer": [],
+  "licoes": [
+    "Les signalements VLM (textes « coupés » à 12.5, 25.0, 28.0, 33.0, 36.0 ; cases « vides ») correspondent aux entrées progressives des textes/cartes (t0 échelonnés + flou d'entrée 420 ms), pas des défauts de rendu.",
+    "Le saut de 65 % à 20.20 s (écran final flashé par défaut de précision flottante dans frame_for) a été corrigé par garde-fous epsilon ; le balayage temporel complet ne montre plus aucun pic > 15 %.",
+    "Transition reveal remplacée : le voile turquoise s'estompe sur place (0.42 s) au lieu d'un disque rétrécissant au-dessus de la scène entrante."
+  ]
+}
