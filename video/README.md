@@ -20,7 +20,7 @@ une ajout de son directement dans l'appli de publication si souhaité).
 | 4 | 0:12,0–0:15,1 | Méthode | « La méthode : » / « étape par étape. » + 01 · 02 · 03 | étape par étape | 3 cartes étapes numérotées |
 | 5 | 0:15,8–0:19,5 | Méthode | « Tu trouves ce que » / « tes clients » / « tapent vraiment. » | tes clients | Recherche + 3 barres d'expressions |
 | 6 | 0:20,2–0:23,5 | Méthode | « Tu réponds à une » / « vraie question. » | vraie question | Pastille QUESTION + article |
-| 7 | 0:24,2–0:27,9 | Preuve | « Ta visibilité » / « progrese. » | progrese | Courbe ascendante tracée progressivement |
+| 7 | 0:24,2–0:27,9 | Preuve | « Ta visibilité » / « progresse. » | progresse | Courbe ascendante tracée progressivement |
 | 8 | 0:28,6–0:31,7 | Preuve | « Ton site » / « apparaît. » | apparaît | Résultat n°1 « ton site » |
 | 9 | 0:32,4–0:36,1 | Offre | « La formation : » / « Référencer son site » / « sur Google de A à Z » + 5 modules | sur Google de A à Z | Carte modules avec coches |
 | 10 | 0:36,8–0:40,6 | CTA | Titre + trait turquoise + pastille « le-cortex-business.netlify.app » + carte « @le_cortex_business » | sur Google de A à Z | Écran final charte |
