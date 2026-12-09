@@ -1,3 +1,4 @@
 
 # Système qualité : liens binaires générés localement
 .iris-bin/
+__pycache__/
