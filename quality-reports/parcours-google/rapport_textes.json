@@ -128,7 +128,7 @@
     "note": "mots inconnus du lexique local : à confirmer par lecture VLM"
   },
   "mise_en_page": {
-    "frames_controlees": 40,
+    "frames_controlees": 38,
     "hors_zone_securite": [],
     "zone_x": [
       24,

@@ -49,35 +49,37 @@ Tutoiement, phrases courtes, aucun chiffre inventé, liens réels uniquement
 
 ---
 
-# Vidéo 2 — « Le parcours d'une recherche Google » (formation SEO, exemple Atelier Brume) — v2
+# Vidéo 2 — « Le parcours d'une recherche Google » (formation SEO, exemple Atelier Brume) — v3
 
-**Fichier :** `cortex-business-parcours-google-9x16.mp4` — 1080 × 1920 (9:16), 30 FPS, **45 s**, H.264, **sans audio**.
+**Fichier :** `cortex-business-parcours-google-9x16.mp4` — 1080 × 1920 (9:16), 30 FPS, **40,4 s**, H.264, **sans audio**.
 
-Même moteur (100 % code, aucune génération IA), même charte. v2 : rythme resserré (12 scènes,
-transitions accélérées 0,55 s), accroche directe, **le sens commercial énoncé dès la scène 3**
-(la formation), démonstration Atelier Brume en 5 étapes, compteurs animés, flamme qui vacille.
+100 % code (aucune génération IA), charte Cortex. v3 : 12 scènes, transitions 0,45 s, total ramené
+à 40 s, entrées de texte accélérées (moteur local), cartes avec micro-rebond, glissements à ressort
+amorti, ripple de clic, prix en pilules, nœud racine pulsé. Débordements v2 corrigés (pilules
+« Coffrets / En France », 8ᵉ point du calendrier).
 
 ## Structure (12 scènes)
 
 | # | Départ | Scène |
 |---|--------|-------|
-| 1 | 0:00,0 | Accroche : « Chaque jour, vos clients vous cherchent sur Google. » + frappe « bougie parfumée artisanale » + résultats |
-| 2 | 0:03,55 | L'enjeu : « S'ils ne trouvent pas votre site… ils achètent ailleurs. » + Atelier Brume introuvable |
-| 3 | 0:07,10 | La solution : « Le Cortex Business vous forme au référencement naturel. » + 3 promesses |
-| 4 | 0:10,65 | Exemple : boutique Atelier Brume (2 fiches bougies, flamme animée) |
-| 5 | 0:14,00 | Étape 1 — mots-clés : 3 requêtes étiquetées → chaque recherche pointe vers une page |
-| 6 | 0:17,95 | Étape 2 — page produit : URL, H1, sous-titres, image, description, liens internes |
-| 7 | 0:21,90 | Étape 3 — coulisses techniques : graphe d'exploration + 5 vérifications |
-| 8 | 0:25,85 | Étape 4 — article utile + calendrier éditorial (8 sujets) |
-| 9 | 0:29,80 | Étape 5 — Search Console : impressions/clics/requêtes/pages en compteurs animés + courbe |
-| 10 | 0:33,75 | Le résultat : « coffret bougies cadeau » → Atelier Brume coché + mention d'illustration |
-| 11 | 0:37,50 | La formation : titre + 5 modules + barre J0 → J90 |
-| 12 | 0:42,05 | Mention : « Apprenez à rendre votre site plus visible sur Google, étape par étape. » + site |
+| 1 | 0:00,0 | Accroche : « Chaque jour, vos clients vous cherchent sur Google. » + frappe + ripple + résultats |
+| 2 | 0:03,25 | L'enjeu : « S'ils ne trouvent pas votre site… ils achètent ailleurs. » + Atelier Brume introuvable |
+| 3 | 0:06,40 | La solution : « Le Cortex Business vous forme au référencement naturel. » + 3 promesses cochées |
+| 4 | 0:09,55 | Exemple : boutique Atelier Brume (2 fiches, prix 24 € / 39 €, flamme animée) |
+| 5 | 0:12,60 | Étape 1 — mots-clés : 3 requêtes étiquetées → chaque recherche pointe vers une page |
+| 6 | 0:16,05 | Étape 2 — page produit : URL, H1, sous-titres, image, description, 2 liens internes |
+| 7 | 0:19,50 | Étape 3 — coulisses techniques : graphe pulsé + 5 vérifications |
+| 8 | 0:22,95 | Étape 4 — article utile + calendrier éditorial (8 sujets) |
+| 9 | 0:26,40 | Étape 5 — Search Console : compteurs animés + courbe ascendante |
+| 10 | 0:29,85 | Le résultat : « coffret bougies cadeau » → Atelier Brume coché + mention d'illustration |
+| 11 | 0:33,20 | La formation : titre + 5 modules + barre J0 → J90 graduée |
+| 12 | 0:37,45 | Mention : « Apprenez à rendre votre site plus visible sur Google, étape par étape. » + site |
 
-## Contrôle qualité (v2)
+## Contrôle qualité (v3)
 
-- Balayage temporel complet (1 352 frames) : **0 pic > 20 %**.
-- ÍRIS (révision multimodale, 90 frames échantillonnées) : **conforme**, nota 9,6.
-- Text & Typography Auditor : **VALIDÉ** (25/25 textes, 40 frames, 0 hors zone).
+- Balayage temporel complet (1 213 frames) : **0 pic > 20 %**.
+- ÍRIS (révision multimodale, 93 frames) : **conforme**, nota 9,7.
+- Text & Typography Auditor : **VALIDÉ** (25/25 textes, 38 frames, 0 hors zone).
 - Continuity Supervisor : **VALIDÉ** (logo permanent, palette, gabarit, transitions).
+- Débordements : zones 20 s / 29 s re-vérifiées au pixel et par inspection VLM — corrigés.
 - Storyboard exact : `quality-reports/parcours-google/storyboard.md`.

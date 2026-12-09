@@ -1,5 +1,5 @@
 {
-  "frames_controlees": 90,
+  "frames_controlees": 81,
   "logo": {
     "min_px_attendu": 2500,
     "manquants": []
@@ -17,9 +17,9 @@
       1056
     ],
     "dans_gabarit": true,
-    "frames_transition_exclues": 17,
-    "ecart_gauche_scenes": 100,
-    "ecart_droite_scenes": 96,
+    "frames_transition_exclues": 20,
+    "ecart_gauche_scenes": 92,
+    "ecart_droite_scenes": 92,
     "note_ecart": "variations de composition entre scènes, informatif",
     "echantillon": [
       [

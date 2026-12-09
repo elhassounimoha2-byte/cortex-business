@@ -3,10 +3,10 @@
  "titulo": null,
  "tema": null,
  "estilo_visual": null,
- "inspecionado_em": "2026-12-09T19:32:33",
+ "inspecionado_em": "2026-12-09T19:44:36",
  "video": {
-  "duracao_s": 45.07,
-  "tamanho_mb": 2.9,
+  "duracao_s": 40.43,
+  "tamanho_mb": 2.5,
   "largura": 1080,
   "altura": 1920,
   "fps": 30.0,
@@ -22,11 +22,11 @@
   {
    "n": 1,
    "inicio_s": 0.0,
-   "fim_s": 45.07,
-   "dur_s": 45.07,
-   "brilho_ini": 226.7,
+   "fim_s": 40.43,
+   "dur_s": 40.43,
+   "brilho_ini": 226.2,
    "brilho_fim": 213.4,
-   "saturacao_ini": 2.5,
+   "saturacao_ini": 2.6,
    "saturacao_fim": 7.6,
    "cortes_internos_s": []
   }
