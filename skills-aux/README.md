@@ -37,13 +37,13 @@ Les 5 skills préexistants (cortex-motion-identity, caveman, animation-vocabular
 | `motion-reels-epure/motion-studio.html` | Lecteur canonical (copie conforme du fichier fourni par le propriétaire — ne pas modifier) |
 | `motion-reels-epure/exemple-script.json` | Script d'exemple validé, prêt à coller dans le lecteur |
 
-Skill Mistral `motion-reels-epure` (v5, private) : transforme tout sujet en script
+Skill Mistral `motion-reels-epure` (v6, private) : transforme tout sujet en script
 JSON style motion épuré (9:16, fond blanc, navy, surlignage turquoise, icônes plates)
 pour le lecteur `motion-studio.html` (appliquer le script → exporter la vidéo).
 Procédure canonique du propriétaire conservée à l'identique ; section intégration
-Cortex ajoutée (marque LE CORTEX BUSINESS, palette charte, plan de fin obligatoire :
-CTA exact `Le Cortex Business` / `le-cortex-business.netlify.app` / `@le_cortex_business`).
-Ciblage orchestrateur :
+Cortex ajoutée (marque `CORTEX`/`BUSINESS` + `#0B121F`/`#9AE6DC` exactes de la référence,
+plan de fin obligatoire : CTA exact `Le Cortex Business` / `le-cortex-business.netlify.app` /
+`@le_cortex_business`). Ciblage orchestrateur :
 mots-clés reel/short/épuré/motion-studio dans `orchestrator/selection.py`.
 
 `cortex-skill-orchestrator` coordonne les 18 compétences : inventaire réel

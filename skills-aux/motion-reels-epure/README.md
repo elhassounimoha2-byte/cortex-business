@@ -27,10 +27,10 @@ La dernière scène de CHAQUE script est toujours la même CTA (validée par le 
 {"type":"cta","dur":6,"pulse":true,"title":"Le Cortex Business","siteLabel":"SITE WEB","url":"le-cortex-business.netlify.app","socialLabel":"INSTAGRAM","handle":"@le_cortex_business","badge":"IG"}
 ```
 
-Règle inscrite dans le skill (v5) ; le validateur des scripts (`scripts/`) la contrôle automatiquement.
+Règle inscrite dans le skill (v6, avec marque `CORTEX`/`BUSINESS` et accent `#9AE6DC` exacts) ; le validateur des scripts (`scripts/`) la contrôle automatiquement.
 
 ## Position dans le système
 
-- Style cohérent avec la charte Cortex Business (fond #FEFEFE, navy #0B121F, turquoise, Inter, logo fixe en haut à gauche, 1080×1920 @30 i/s).
+- Style cohérent avec la référence propriétaire : fond #FEFEFE, navy #0B121F, accent #9AE6DC, Inter, logo `CORTEX` + pilule `BUSINESS` en haut à gauche, 1080×1920 @30 i/s.
 - Coordonné par `cortex-skill-orchestrator` (inventaire : `quality-history/skills_inventory.json`).
 - Ne remplace ni le moteur PIL (`/workspace/cortex_motion*/`) ni Opus Motion Library : c'est une voie de production alternative « script JSON → lecteur navigateur ».
