@@ -56,6 +56,15 @@ Règle inscrite dans le skill (v6, avec marque `CORTEX`/`BUSINESS` et accent `#9
 - Moteur v8 : easing `backC` (overshoot léger) sur icônes, pills, list, compare, label compteur ; croissance des barres décalée par barre (labels qui suivent) ; pop du highlight de grille ; point final animé sur les courbes ; transitions de scène avec fondu croisé 0,3 s + dérive verticale 34 px.
 - Layout `center` avec visuel : icône au-dessus (y=600), bloc texte en dessous (y=1330) — zéro chevauchement.
 
+## Représentations détaillées (v9)
+
+- Icônes enrichies (16 principales) : détails secondaires, halos pâles, étincelles, pellicule pour `video`, étoile blanche dans `trophy`/`star`, rayons pour `bulb`, document derrière `search`, arcs de champ pour `magnet`…
+- `vis_grid` dual-mode : `"mode":"serp"` (barre de recherche avec frappe progressive + curseur clignotant + 3 résultats dont un surligné avec badge « 1 ») ou `"mode":"table"` (en-tête foncé + cellules type tableur avec cellule surlignée).
+- `vis_curve` : vrai graphique — axes fléchés, lignes de grille, aire pâle sous la courbe, points de données progressifs, point final + flèche montante turquoise.
+- `vis_crowd` : personnages avec visages (yeux/sourire), sol, personnage principal avec bras levé + halo.
+- `vis_bars` : axes fléchés + lignes de grille ; croissance toujours décalée par barre.
+- Halo `pale2` derrière chaque icône `vis_icon`.
+
 ## Position dans le système
 
 - Style cohérent avec la référence propriétaire : fond #FEFEFE, navy #0B121F, accent #9AE6DC, Inter, logo `CORTEX` + pilule `BUSINESS` en haut à gauche, 1080×1920 @30 i/s.

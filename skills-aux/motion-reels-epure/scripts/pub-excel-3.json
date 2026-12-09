@@ -85,7 +85,8 @@
         "kind": "grid",
         "cols": 3,
         "rows": 3,
-        "highlight": 4
+        "highlight": 4,
+        "mode": "table"
       }
     },
     {

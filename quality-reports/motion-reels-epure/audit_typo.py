@@ -14,7 +14,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "skills-aux/motion-reels-epure/scripts"))
-from moteur_rendu import Canvas, SIZES, stack_lines  # noqa: E402
+from moteur_rendu import Canvas, SIZES, stack_lines, fmt  # noqa: E402
 
 BG_DARK, ACC = "#0B121F", "#9AE6DC"
 
@@ -90,6 +90,72 @@ def size_sum(a):
     return n
 
 
+def audit_vis(tag, v, issues):
+    """Audit des textes internes de chaque visuel (zones réelles du moteur)."""
+    k = v.get("kind")
+    if k == "counter":
+        n = len((v.get("prefix") or "") + fmt(v.get("to", 100)) + (v.get("suffix") or ""))
+        f = shrink("0" * max(n, 3), 150, 800, 900)
+        if f < 0.82:
+            issues.append(f"{tag}: compteur réduit x{f:.2f}")
+        lab = v.get("label")
+        if lab:
+            tw = text_w(lab, 46, 700)
+            bw = min(900, max(460, tw + 100))
+            f = shrink(lab, 46, 700, bw - 60)
+            if f < 0.82:
+                issues.append(f"{tag}: label compteur réduit x{f:.2f} « {lab} »")
+    elif k == "bars":
+        it = (v.get("items") or [])[:4]
+        gap = 220 if len(it) > 2 else 280
+        for d in it:
+            f = shrink(d.get("label", ""), 46, 700, gap - 30)
+            if f < 0.82:
+                issues.append(f"{tag}: label barre réduit x{f:.2f} « {d.get('label','')} »")
+            if d.get("display"):
+                f = shrink(d["display"], 46, 800, gap - 30)
+                if f < 0.82:
+                    issues.append(f"{tag}: valeur barre réduite x{f:.2f} « {d['display']} »")
+    elif k == "curve":
+        m = v.get("labels") or []
+        for t in m[:2]:
+            f = shrink(t, 72, 800, 470)
+            if f < 0.82:
+                issues.append(f"{tag}: label courbe réduit x{f:.2f} « {t} »")
+        if v.get("tag"):
+            f = shrink(v["tag"], 76, 800, 980)
+            if f < 0.82:
+                issues.append(f"{tag}: tag courbe réduit x{f:.2f} « {v['tag']} »")
+    elif k == "list":
+        for t in (v.get("items") or [])[:4]:
+            f = shrink(t, 46, 700, 650)
+            if f < 0.82:
+                issues.append(f"{tag}: item liste réduit x{f:.2f} « {t} »")
+    elif k == "pills":
+        for t in (v.get("items") or [])[:4]:
+            f = shrink(t, 46, 700, 680)
+            if f < 0.82:
+                issues.append(f"{tag}: pilule réduite x{f:.2f} « {t} »")
+    elif k == "compare":
+        for key in ("left", "right"):
+            d = v.get(key)
+            if not d:
+                continue
+            f = shrink(d.get("title", ""), 66, 800, 380)
+            if f < 0.82:
+                issues.append(f"{tag}: titre {key} réduit x{f:.2f} « {d.get('title','')} »")
+            f = shrink(d.get("sub", ""), 36, 600, 390)
+            if f < 0.82:
+                issues.append(f"{tag}: sous-titre {key} réduit x{f:.2f} « {d.get('sub','')} »")
+    elif k == "card":
+        L = (v.get("lines") or [])[:4]
+        for x in L:
+            sz, wt = SIZES[x.get("size", "M")]
+            f = shrink(x.get("t", ""), sz, wt, 540)
+            if f < 0.82:
+                issues.append(f"{tag}: ligne carte réduite x{f:.2f} « {x.get('t','')} »")
+
+
 def audit(path):
     cfg = json.load(open(path))
     issues = []
@@ -110,6 +176,8 @@ def audit(path):
                 issues.append(f"{tag}: CTA handle réduit x{f:.2f} « {handle} »")
             continue
         T, v, lay = scene_layout(s)
+        if v:
+            audit_vis(tag, v, issues)
         cut = s.get("split", (len(T) + 1) // 2) if lay == "split" else len(T)
         if lay == "center":
             if v:
