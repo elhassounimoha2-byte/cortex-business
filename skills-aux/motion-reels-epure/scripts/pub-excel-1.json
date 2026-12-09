@@ -1,0 +1,181 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3.2,
+   "texts": [
+    {
+     "t": "Des heures sur Excel,",
+     "size": "M"
+    },
+    {
+     "t": "pour rien.",
+     "size": "XL",
+     "hl": "pour rien"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "formes": "calcul"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.2,
+   "texts": [
+    {
+     "t": "Un #REF! et tout casse.",
+     "size": "XL",
+     "hl": "#REF!"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "cross"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3.4,
+   "texts": [
+    {
+     "t": "Excel, ça s'apprend",
+     "size": "M"
+    },
+    {
+     "t": "par la main.",
+     "size": "L",
+     "hl": "la main"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "formes": "livre"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3.2,
+   "texts": [
+    {
+     "t": "20 minutes par jour.",
+     "size": "XL",
+     "hl": "20 minutes"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "formes": "horloge"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "texts": [
+    {
+     "t": "D'abord les bases :",
+     "size": "M"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Formules fiables",
+     "Tableaux propres",
+     "Recherches automatiques"
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "texts": [
+    {
+     "t": "Puis les tableaux croisés",
+     "size": "M"
+    },
+    {
+     "t": "et les graphiques.",
+     "size": "L",
+     "hl": "graphiques"
+    }
+   ],
+   "visual": {
+    "kind": "grid",
+    "cols": 3,
+    "rows": 3,
+    "highlight": 4
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "texts": [
+    {
+     "t": "Jusqu'au tableau de bord :",
+     "size": "M"
+    },
+    {
+     "t": "budget · stock · ventes.",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "chapitre 1",
+     "chapitre 20"
+    ],
+    "tag": "autonomie"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Maîtriser Excel",
+     "size": "XL",
+     "hl": true
+    },
+    {
+     "t": "de A à Z",
+     "size": "L"
+    },
+    {
+     "t": "20 chapitres · exercices corrigés",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "trophy"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

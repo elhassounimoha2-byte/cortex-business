@@ -1,0 +1,212 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3.2,
+   "texts": [
+    {
+     "t": "Ton site est en ligne.",
+     "size": "S"
+    },
+    {
+     "t": "Mais invisible.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "formes": "ordinateur"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.2,
+   "texts": [
+    {
+     "t": "Tu cherches ton métier.",
+     "size": "S"
+    },
+    {
+     "t": "Jamais toi.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "crowd",
+    "highlight": true
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "texts": [
+    {
+     "t": "Des concurrents moins bons,",
+     "size": "M"
+    },
+    {
+     "t": "mieux placés.",
+     "size": "L",
+     "hl": "mieux"
+    }
+   ],
+   "visual": {
+    "kind": "compare",
+    "left": {
+     "icon": "cross",
+     "title": "Eux",
+     "sub": "page 1"
+    },
+    "right": {
+     "icon": "check",
+     "title": "Toi",
+     "sub": "page 9"
+    }
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3.4,
+   "texts": [
+    {
+     "t": "Alors tu paies la pub.",
+     "size": "M"
+    },
+    {
+     "t": "chaque mois.",
+     "size": "L",
+     "hl": "chaque mois"
+    }
+   ],
+   "visual": {
+    "kind": "bars",
+    "items": [
+     {
+      "label": "Pub",
+      "value": 0.95,
+      "display": "300 €"
+     },
+     {
+      "label": "Google",
+      "value": 0.06
+     }
+    ],
+    "highlight": 1
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3.8,
+   "texts": [
+    {
+     "t": "La méthode, 4 étapes :",
+     "size": "M"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Les mots-clés",
+     "Les pages",
+     "La technique",
+     "Search Console"
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "texts": [
+    {
+     "t": "30 mots-clés rattachés",
+     "size": "M"
+    },
+    {
+     "t": "à tes pages.",
+     "size": "L",
+     "hl": "tes pages"
+    }
+   ],
+   "visual": {
+    "kind": "counter",
+    "from": 0,
+    "to": 30,
+    "suffix": "",
+    "label": "mots-clés"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3.8,
+   "texts": [
+    {
+     "t": "Et ta visibilité progresse,",
+     "size": "M"
+    },
+    {
+     "t": "sans un euro de pub.",
+     "size": "L",
+     "hl": "sans un euro"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "jour 0",
+     "jour 90"
+    ],
+    "tag": "Search Console"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Référencer son site",
+     "size": "L"
+    },
+    {
+     "t": "sur Google de A à Z",
+     "size": "L",
+     "hl": "de A à Z"
+    },
+    {
+     "t": "7 modules · projet guidé",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "trophy"
+   },
+   "pulse": true
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

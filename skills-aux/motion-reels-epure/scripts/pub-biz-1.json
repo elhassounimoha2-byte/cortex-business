@@ -1,0 +1,182 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3.2,
+   "texts": [
+    {
+     "t": "300 € de pub ce mois.",
+     "size": "M"
+    },
+    {
+     "t": "et ensuite ?",
+     "size": "XL",
+     "hl": "et ensuite ?"
+    }
+   ],
+   "visual": {
+    "kind": "counter",
+    "from": 0,
+    "to": 300,
+    "suffix": " €",
+    "label": "budget publicité"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.4,
+   "texts": [
+    {
+     "t": "Côté clients :",
+     "size": "M"
+    }
+   ],
+   "visual": {
+    "kind": "bars",
+    "items": [
+     {
+      "label": "Dépensé",
+      "value": 0.95,
+      "display": "300 €"
+     },
+     {
+      "label": "Revenu",
+      "value": 0.07
+     }
+    ],
+    "highlight": 1
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3.4,
+   "texts": [
+    {
+     "t": "Le contenu organique,",
+     "size": "M"
+    },
+    {
+     "t": "lui, ne coûte rien.",
+     "size": "L",
+     "hl": "rien"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "formes": "euro"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3.4,
+   "texts": [
+    {
+     "t": "3 plateformes, 0 € :",
+     "size": "M"
+    }
+   ],
+   "visual": {
+    "kind": "pills",
+    "items": [
+     "TikTok",
+     "Reels",
+     "Shorts"
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "texts": [
+    {
+     "t": "Pas du hasard :",
+     "size": "M"
+    },
+    {
+     "t": "une stratégie.",
+     "size": "XL",
+     "hl": "stratégie"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Un objectif clair",
+     "Des piliers de contenu",
+     "Un plan de 30 jours"
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "texts": [
+    {
+     "t": "La pub s'arrête.",
+     "size": "M"
+    },
+    {
+     "t": "L'audience, elle, reste.",
+     "size": "L",
+     "hl": "reste"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "pub coupée",
+     "clients"
+    ],
+    "tag": "trafic organique"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Développer son business",
+     "size": "L"
+    },
+    {
+     "t": "sans publicité",
+     "size": "XL",
+     "hl": true
+    },
+    {
+     "t": "marketing organique · vidéo",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "rocket"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3.2,
+   "texts": [
+    {
+     "t": "Elle tape :",
+     "size": "S"
+    },
+    {
+     "t": "« cordonnier près",
+     "size": "L"
+    },
+    {
+     "t": "de chez moi »",
+     "size": "L",
+     "hl": "chez moi"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "formes": "smartphone"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.4,
+   "texts": [
+    {
+     "t": "Google répond avant toi :",
+     "size": "M"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "3 concurrents",
+     "des avis",
+     "des horaires"
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3.2,
+   "texts": [
+    {
+     "t": "Ton site ? Absent.",
+     "size": "XL",
+     "hl": "Absent"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "cross"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3.4,
+   "texts": [
+    {
+     "t": "Pourtant, ton métier",
+     "size": "M"
+    },
+    {
+     "t": "répond mieux.",
+     "size": "L",
+     "hl": "mieux"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "search"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3.4,
+   "texts": [
+    {
+     "t": "La solution : répondre",
+     "size": "M"
+    },
+    {
+     "t": "aux vraies questions.",
+     "size": "L",
+     "hl": "vraies questions"
+    }
+   ],
+   "visual": {
+    "kind": "pills",
+    "items": [
+     "questions réelles",
+     "réponses utiles",
+     "mots-clés justes"
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "texts": [
+    {
+     "t": "Et Google finit",
+     "size": "M"
+    },
+    {
+     "t": "par te montrer.",
+     "size": "L",
+     "hl": "te montrer"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "semaine 1",
+     "semaine 8"
+    ],
+    "tag": "position moyenne"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Référencer son site",
+     "size": "L"
+    },
+    {
+     "t": "sur Google de A à Z",
+     "size": "L",
+     "hl": "de A à Z"
+    },
+    {
+     "t": "7 modules · projet guidé",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "rocket"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

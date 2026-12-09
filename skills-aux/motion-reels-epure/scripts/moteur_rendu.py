@@ -552,10 +552,26 @@ def logo(cv, brand):
 # ---------------------------------------------------------------------------
 # VIS (visuels compose) — coordonnées autour de (0,0), +-440 x +-340
 # ---------------------------------------------------------------------------
+_FORMES_CACHE = None
+
+
+def _forme(nom):
+    """Recette d'icône depuis la bibliothèque de représentations (clé « formes »)."""
+    global _FORMES_CACHE
+    if _FORMES_CACHE is None:
+        import json
+        p = Path(__file__).resolve().parent.parent / "bibliotheque-representations.json"
+        _FORMES_CACHE = json.loads(p.read_text())["formes"]
+    return _FORMES_CACHE.get(nom)
+
+
 def vis_icon(cv, l, v):
     def fn():
         cv.scale(v.get("scale", 1.45))
-        icon(cv, v.get("name"), v.get("shapes"))
+        custom = v.get("shapes")
+        if custom is None and v.get("formes"):
+            custom = _forme(v["formes"])
+        icon(cv, v.get("name"), custom)
     enter(cv, l, v.get("at", 0), fn, rise=30, dur=0.4)
 
 
@@ -763,7 +779,11 @@ def sc_compose(cv, l, s):
 
     groups, vy, vk = [], 960, 1
     if lay == "center":
-        groups = [(T, 940 - size_sum(T) / 2)]
+        if v:
+            vy, vk = 600, 1
+            groups = [(T, 1330 - size_sum(T) / 2)]
+        else:
+            groups = [(T, 940 - size_sum(T) / 2)]
     elif lay == "top":
         groups = [(T, 330)]
         end = 330 + size_sum(T) + 90

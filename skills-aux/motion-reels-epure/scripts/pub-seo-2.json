@@ -1,0 +1,169 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3.2,
+   "texts": [
+    {
+     "t": "Un site visible,",
+     "size": "M"
+    },
+    {
+     "t": "en 90 jours.",
+     "size": "XL",
+     "hl": "90 jours"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "formes": "horloge"
+   },
+   "layout": "center",
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.4,
+   "texts": [
+    {
+     "t": "Jour 15 : le diagnostic.",
+     "size": "M"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Audit de départ",
+     "Les mots-clés de tes clients",
+     "Les pages à corriger"
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3.4,
+   "texts": [
+    {
+     "t": "Jour 30 : tes pages",
+     "size": "M"
+    },
+    {
+     "t": "parlent à Google.",
+     "size": "L",
+     "hl": "à Google"
+    }
+   ],
+   "visual": {
+    "kind": "grid",
+    "cols": 3,
+    "rows": 3,
+    "highlight": 4
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3.4,
+   "texts": [
+    {
+     "t": "Jour 60 : la technique.",
+     "size": "M"
+    },
+    {
+     "t": "indexation · vitesse · mobile",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "formes": "cle-molette"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3.4,
+   "texts": [
+    {
+     "t": "Jour 75 : du contenu utile.",
+     "size": "M"
+    }
+   ],
+   "visual": {
+    "kind": "counter",
+    "from": 1,
+    "to": 9,
+    "suffix": "",
+    "label": "contenus publiés"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "texts": [
+    {
+     "t": "Jour 90 : les données",
+     "size": "M"
+    },
+    {
+     "t": "confirment.",
+     "size": "XL",
+     "hl": "confirment"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "départ",
+     "Google"
+    ],
+    "tag": "impressions · clics · positions"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Référencer son site",
+     "size": "L"
+    },
+    {
+     "t": "sur Google de A à Z",
+     "size": "L",
+     "hl": "de A à Z"
+    },
+    {
+     "t": "7 modules · projet guidé",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "calendar"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

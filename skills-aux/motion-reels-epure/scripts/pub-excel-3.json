@@ -1,0 +1,163 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3.2,
+   "texts": [
+    {
+     "t": "Excel, en 4 parties.",
+     "size": "XL",
+     "hl": "4 parties"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "book"
+   },
+   "layout": "center",
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.4,
+   "texts": [
+    {
+     "t": "Un parcours complet :",
+     "size": "M"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Les bases",
+     "Calculer",
+     "Analyser",
+     "Projets"
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3.2,
+   "texts": [
+    {
+     "t": "Formules, logique,",
+     "size": "M"
+    },
+    {
+     "t": "conditions, dates.",
+     "size": "L",
+     "hl": "dates"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "formes": "calcul"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3.2,
+   "texts": [
+    {
+     "t": "Tri, filtres, TCD,",
+     "size": "M"
+    },
+    {
+     "t": "tableaux de bord.",
+     "size": "L",
+     "hl": "de bord"
+    }
+   ],
+   "visual": {
+    "kind": "grid",
+    "cols": 3,
+    "rows": 3,
+    "highlight": 4
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3.2,
+   "texts": [
+    {
+     "t": "Et tes propres projets.",
+     "size": "XL",
+     "hl": "tes projets"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "trophy"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3.4,
+   "texts": [
+    {
+     "t": "Un plan sur 30 jours.",
+     "size": "M"
+    },
+    {
+     "t": "20 à 30 min par séance.",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "counter",
+    "from": 0,
+    "to": 30,
+    "suffix": " jours",
+    "label": "vers l'autonomie"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Maîtriser Excel",
+     "size": "XL",
+     "hl": true
+    },
+    {
+     "t": "de A à Z",
+     "size": "L"
+    },
+    {
+     "t": "20 chapitres · exercices corrigés",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "clock"
+   },
+   "pulse": true
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}
