@@ -1,0 +1,103 @@
+{
+  "coherence_script_ecran": {
+    "textes_scenes": 23,
+    "textes_readme": 23,
+    "absents_du_readme": [],
+    "absents_de_lecran": [],
+    "hors_recit_toleres": []
+  },
+  "orthographe": {
+    "doutes": [
+      {
+        "texte": "Tout commence par",
+        "mot": "commence"
+      },
+      {
+        "texte": "Derrière ce résultat :",
+        "mot": "derrière"
+      },
+      {
+        "texte": "Atelier Brume.",
+        "mot": "atelier"
+      },
+      {
+        "texte": "Atelier Brume.",
+        "mot": "brume"
+      },
+      {
+        "texte": "Étape 2 — Construire",
+        "mot": "construire"
+      },
+      {
+        "texte": "la page produit.",
+        "mot": "produit"
+      },
+      {
+        "texte": "Étape 3 — Les coulisses",
+        "mot": "coulisses"
+      },
+      {
+        "texte": "techniques du site.",
+        "mot": "techniques"
+      },
+      {
+        "texte": "Étape 4 — Un contenu utile,",
+        "mot": "utile"
+      },
+      {
+        "texte": "puis un plan éditorial.",
+        "mot": "puis"
+      },
+      {
+        "texte": "puis un plan éditorial.",
+        "mot": "plan"
+      },
+      {
+        "texte": "puis un plan éditorial.",
+        "mot": "éditorial"
+      },
+      {
+        "texte": "Étape 5 — Mesurer",
+        "mot": "mesurer"
+      },
+      {
+        "texte": "Tout est réuni dans",
+        "mot": "réuni"
+      },
+      {
+        "texte": "un dossier SEO.",
+        "mot": "dossier"
+      },
+      {
+        "texte": "La prochaine recherche ?",
+        "mot": "prochaine"
+      },
+      {
+        "texte": "Le site est prêt.",
+        "mot": "prêt"
+      },
+      {
+        "texte": "Apprenez à rendre votre site",
+        "mot": "apprenez"
+      },
+      {
+        "texte": "Apprenez à rendre votre site",
+        "mot": "rendre"
+      },
+      {
+        "texte": "plus visible sur Google,",
+        "mot": "visible"
+      }
+    ],
+    "note": "mots inconnus du lexique local : à confirmer par lecture VLM"
+  },
+  "mise_en_page": {
+    "frames_controlees": 38,
+    "hors_zone_securite": [],
+    "zone_x": [
+      24,
+      1056
+    ]
+  },
+  "statut": "VALIDÉ"
+}

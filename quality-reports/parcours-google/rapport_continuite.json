@@ -1,0 +1,52 @@
+{
+  "frames_controlees": 99,
+  "logo": {
+    "min_px_attendu": 2500,
+    "manquants": []
+  },
+  "palette": {
+    "seuil_part": 0.004,
+    "seuil_majeur": 0.006,
+    "derives_majeures": [],
+    "derives_mineures": [],
+    "note": "mineures = anticrénelage des bords/halos"
+  },
+  "marges": {
+    "gabarit": [
+      24,
+      1056
+    ],
+    "dans_gabarit": true,
+    "frames_transition_exclues": 14,
+    "ecart_gauche_scenes": 140,
+    "ecart_droite_scenes": 140,
+    "note_ecart": "variations de composition entre scènes, informatif",
+    "echantillon": [
+      [
+        176,
+        900
+      ],
+      [
+        36,
+        1040
+      ],
+      [
+        36,
+        1040
+      ],
+      [
+        36,
+        1040
+      ],
+      [
+        36,
+        1040
+      ],
+      [
+        36,
+        1040
+      ]
+    ]
+  },
+  "statut": "VALIDÉ"
+}
