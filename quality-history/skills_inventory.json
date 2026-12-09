@@ -50,8 +50,11 @@
     },
     {
       "name": "cortex-skill-orchestrator"
+    },
+    {
+      "name": "motion-reels-epure"
     }
   ],
   "source": "mistral_mcp_list_skills",
-  "generated": "2026-12-09T19:00:00Z"
+  "generated": "2026-12-09T20:15:00Z"
 }

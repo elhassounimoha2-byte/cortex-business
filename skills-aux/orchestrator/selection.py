@@ -60,6 +60,9 @@ CIBLES = [
       "captivant", "punch", "sens", "message", "commercial", "vendre", "vend", "poussé", "pousse"},
      {"mobiliser": ["kinetic-typography-skills", "motion-design-director", "motion-design-skills", "gsap-skills"],
       "verification": ["continuity-supervisor", "text-typography-auditor", "iris-video-inspector"]}),
+    ({"reel", "reels", "short", "épuré", "epure", "motion-studio", "script json"},
+     {"mobiliser": ["motion-reels-epure"],
+      "verification": []}),
 ]
 
 def plan(type_demande: str, detail: str, inventaire: set[str] | None = None) -> dict:

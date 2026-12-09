@@ -30,7 +30,21 @@ Les 5 skills préexistants (cortex-motion-identity, caveman, animation-vocabular
 | `iart-ai/kinetic-typography-skills` | `kinetic-typography-skills` | titres et textes animés |
 | `remotion-dev/skills` | `remotion-agent-skills` | CONDITIONNEL (pipeline Remotion) + licence |
 
-`cortex-skill-orchestrator` coordonne les 17 compétences : inventaire réel
+## Motion Reels épuré (skill 18, installé v4)
+
+| Fichier | Rôle |
+|---|---|
+| `motion-reels-epure/motion-studio.html` | Lecteur canonical (copie conforme du fichier fourni par le propriétaire — ne pas modifier) |
+| `motion-reels-epure/exemple-script.json` | Script d'exemple validé, prêt à coller dans le lecteur |
+
+Skill Mistral `motion-reels-epure` (v4, private) : transforme tout sujet en script
+JSON style motion épuré (9:16, fond blanc, navy, surlignage turquoise, icônes plates)
+pour le lecteur `motion-studio.html` (appliquer le script → exporter la vidéo).
+Procédure canonique du propriétaire conservée à l'identique ; section intégration
+Cortex ajoutée (marque LE CORTEX BUSINESS, palette charte). Ciblage orchestrateur :
+mots-clés reel/short/épuré/motion-studio dans `orchestrator/selection.py`.
+
+`cortex-skill-orchestrator` coordonne les 18 compétences : inventaire réel
 (`mistral_mcp_list_skills`), sélecteur exécutable testé
 (`skills-aux/orchestrator/selection.py`), mobilisation par phases (création) ou
 ciblée (perfectionnement), contrôle final obligatoire (ÍRIS + typo + continuité).
