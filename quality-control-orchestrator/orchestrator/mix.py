@@ -50,9 +50,18 @@ def mixer(video: Path, plan: list[dict], fichiers: dict[str, Path],
         depart = max(0.0, float(cue["t_s"]) - pk / 1000.0)
         gain = float(cue.get("gain_db", gain_defaut_db))
         cmd += ["-i", str(f)]
-        filtres.append(f"[{i + 1}:a]volume={gain}dB,adelay={int(depart * 1000)}|{int(depart * 1000)}[s{i}]")
+        chaine = f"volume={gain}dB"
+        pan = cue.get("pan")
+        if pan is not None:
+            p = max(-1.0, min(1.0, float(pan)))
+            import math
+            g0 = math.cos((p + 1) * math.pi / 4)
+            g1 = math.sin((p + 1) * math.pi / 4)
+            chaine += f",pan=stereo|c0={g0:.3f}*c0+{g1:.3f}*c1|c1={g1:.3f}*c0+{g0:.3f}*c1"
+        filtres.append(f"[{i + 1}:a]{chaine},adelay={int(depart * 1000)}|{int(depart * 1000)}[s{i}]")
         poses.append({"slug": slug, "t_evenement_s": cue["t_s"], "peak_ms": pk,
                       "depart_s": round(depart, 3), "gain_db": gain,
+                      "pan": pan,
                       "type_evenement": cue.get("type_evenement"),
                       "description": cue.get("description"),
                       "url_source": cue.get("wav_url") or cue.get("mp3_ecoute"),

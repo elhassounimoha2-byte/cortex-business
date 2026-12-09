@@ -1,6 +1,6 @@
 {
-  "version": "2-riche",
-  "note": "53 événements synchronisés. Alignement par pic acoustique (règle SFXMint). Sources : 4 fichiers SFXMint réels (CC0) + variantes DSP documentées dans sons-derives/manifest.json. Aucun son synthétisé, aucun son inventé.",
+  "version": "3-dynamique",
+  "note": "Kit de sound design : 4 fichiers SFXMint réels (CC0) déclinés en timbres chauds (lowpass + écho court), pan stéréo suivant les visuels, risers d'anticipation, couches chime sur les impacts, arc dynamique. Alignement par pic acoustique (règle SFXMint). Détail des chaînes : sons-derives-v3/manifest.json",
   "evenements_visuels": [
     {
       "t_s": 0.3,
@@ -63,13 +63,25 @@
       "scene": 2
     },
     {
-      "t_s": 6.05,
+      "t_s": 5.85,
+      "type": "apparition",
+      "description": "anticipation mot-clé",
+      "scene": 2
+    },
+    {
+      "t_s": 6.1,
       "type": "apparition",
       "description": "mot-clé « pas ton site »",
       "scene": 2
     },
     {
-      "t_s": 6.25,
+      "t_s": 6.12,
+      "type": "apparition",
+      "description": "couche chime mot-clé",
+      "scene": 2
+    },
+    {
+      "t_s": 6.35,
       "type": "apparition",
       "description": "surligneur turquoise",
       "scene": 2
@@ -89,7 +101,7 @@
     {
       "t_s": 8.95,
       "type": "apparition",
-      "description": "mot-clé « quasi rien »",
+      "description": "mot-clé « quasi rien » (grave)",
       "scene": 3
     },
     {
@@ -114,6 +126,12 @@
       "t_s": 12.3,
       "type": "apparition",
       "description": "texte « La méthode : »",
+      "scene": 4
+    },
+    {
+      "t_s": 12.8,
+      "type": "apparition",
+      "description": "mot-clé « étape par étape »",
       "scene": 4
     },
     {
@@ -161,19 +179,19 @@
     {
       "t_s": 18.1,
       "type": "apparition",
-      "description": "barre 1 (pitch ascendant)",
+      "description": "barre 1 (pitch + pan ascendants)",
       "scene": 5
     },
     {
       "t_s": 18.36,
       "type": "apparition",
-      "description": "barre 2 (pitch ascendant)",
+      "description": "barre 2 (pitch + pan ascendants)",
       "scene": 5
     },
     {
       "t_s": 18.62,
       "type": "apparition",
-      "description": "barre 3 (pitch ascendant)",
+      "description": "barre 3 (pitch + pan ascendants)",
       "scene": 5
     },
     {
@@ -203,7 +221,7 @@
     {
       "t_s": 22.3,
       "type": "validation",
-      "description": "check article",
+      "description": "check article (chime chaud)",
       "scene": 6
     },
     {
@@ -249,6 +267,12 @@
       "scene": 7
     },
     {
+      "t_s": 27.45,
+      "type": "apparition",
+      "description": "pointe de courbe 3",
+      "scene": 7
+    },
+    {
       "t_s": 27.9,
       "type": "transition",
       "description": "halo 7→8",
@@ -273,13 +297,25 @@
       "scene": 8
     },
     {
-      "t_s": 30.6,
-      "type": "validation",
-      "description": "position #1",
+      "t_s": 30.25,
+      "type": "apparition",
+      "description": "anticipation position #1",
       "scene": 8
     },
     {
-      "t_s": 31.1,
+      "t_s": 30.6,
+      "type": "validation",
+      "description": "position #1 (impact)",
+      "scene": 8
+    },
+    {
+      "t_s": 30.62,
+      "type": "validation",
+      "description": "couche chime position #1",
+      "scene": 8
+    },
+    {
+      "t_s": 31.2,
       "type": "validation",
       "description": "confirmation résultat",
       "scene": 8
@@ -317,31 +353,31 @@
     {
       "t_s": 34.4,
       "type": "validation",
-      "description": "check module 1 (pitch ascendant)",
+      "description": "check module 1 (montée)",
       "scene": 9
     },
     {
       "t_s": 34.62,
       "type": "validation",
-      "description": "check module 2 (pitch ascendant)",
+      "description": "check module 2 (montée)",
       "scene": 9
     },
     {
       "t_s": 34.84,
       "type": "validation",
-      "description": "check module 3 (pitch ascendant)",
+      "description": "check module 3 (montée)",
       "scene": 9
     },
     {
       "t_s": 35.06,
       "type": "validation",
-      "description": "check module 4 (pitch ascendant)",
+      "description": "check module 4 (montée)",
       "scene": 9
     },
     {
       "t_s": 35.28,
       "type": "validation",
-      "description": "check module 5 (pitch ascendant)",
+      "description": "check module 5 (montée)",
       "scene": 9
     },
     {
@@ -387,7 +423,13 @@
       "scene": 10
     },
     {
-      "t_s": 39.5,
+      "t_s": 38.85,
+      "type": "validation",
+      "description": "anticipation finale",
+      "scene": 10
+    },
+    {
+      "t_s": 39.4,
       "type": "validation",
       "description": "écran final marque",
       "scene": 10
@@ -395,715 +437,864 @@
   ],
   "poses": [
     {
-      "slug": "tick-1",
+      "slug": "tw-01",
       "t_evenement_s": 0.3,
       "peak_ms": 3,
       "depart_s": 0.297,
-      "gain_db": -12.0,
+      "gain_db": -8.0,
+      "pan": -0.3,
       "type_evenement": "apparition",
       "description": "texte « Ton site existe. »",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "tick-2",
+      "slug": "tw-01",
       "t_evenement_s": 1.0,
-      "peak_ms": 2,
-      "depart_s": 0.998,
-      "gain_db": -12.0,
+      "peak_ms": 3,
+      "depart_s": 0.997,
+      "gain_db": -8.0,
+      "pan": 0.3,
       "type_evenement": "apparition",
       "description": "mot-clé « Google »",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "tick-3",
+      "slug": "tw-01",
       "t_evenement_s": 1.6,
       "peak_ms": 3,
       "depart_s": 1.597,
-      "gain_db": -12.0,
+      "gain_db": -8.0,
+      "pan": 0.0,
       "type_evenement": "apparition",
       "description": "texte « ne le trouve pas. »",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "pop-1",
+      "slug": "pp-01",
       "t_evenement_s": 2.1,
       "peak_ms": 0,
       "depart_s": 2.1,
-      "gain_db": -8.0,
+      "gain_db": -6.0,
+      "pan": 0.0,
       "type_evenement": "apparition",
       "description": "pop carte recherche",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "whoosh-A",
+      "slug": "wh-A",
       "t_evenement_s": 2.9,
       "peak_ms": 180,
       "depart_s": 2.72,
-      "gain_db": -6.0,
+      "gain_db": -4.0,
+      "pan": 0.0,
       "type_evenement": "transition",
       "description": "halo 1→2",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "tick-4",
+      "slug": "tw-02",
       "t_evenement_s": 3.9,
-      "peak_ms": 2,
-      "depart_s": 3.898,
-      "gain_db": -12.0,
+      "peak_ms": 3,
+      "depart_s": 3.897,
+      "gain_db": -8.0,
+      "pan": -0.3,
       "type_evenement": "apparition",
       "description": "texte « Tu cherches ton activité. »",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "pop-2",
+      "slug": "pp-01",
       "t_evenement_s": 5.15,
       "peak_ms": 0,
       "depart_s": 5.15,
-      "gain_db": -8.0,
+      "gain_db": -6.0,
+      "pan": 0.0,
       "type_evenement": "apparition",
       "description": "pop carte résultats",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "tick-5",
+      "slug": "tw-02",
       "t_evenement_s": 5.35,
-      "peak_ms": 0,
-      "depart_s": 5.35,
-      "gain_db": -12.0,
+      "peak_ms": 3,
+      "depart_s": 5.347,
+      "gain_db": -8.0,
+      "pan": -0.4,
       "type_evenement": "apparition",
       "description": "résultat 1",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "tick-6",
+      "slug": "tw-03",
       "t_evenement_s": 5.57,
       "peak_ms": 3,
       "depart_s": 5.567,
-      "gain_db": -12.0,
+      "gain_db": -8.0,
+      "pan": 0.0,
       "type_evenement": "apparition",
       "description": "résultat 2",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "tick-7",
+      "slug": "tw-03",
       "t_evenement_s": 5.79,
       "peak_ms": 3,
       "depart_s": 5.787,
-      "gain_db": -12.0,
+      "gain_db": -8.0,
+      "pan": 0.4,
       "type_evenement": "apparition",
       "description": "résultat 3",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "impact-1",
-      "t_evenement_s": 6.05,
+      "slug": "riser-1",
+      "t_evenement_s": 5.85,
+      "peak_ms": 471,
+      "depart_s": 5.379,
+      "gain_db": -8.0,
+      "pan": 0.0,
+      "type_evenement": "apparition",
+      "description": "anticipation mot-clé",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "imp-1",
+      "t_evenement_s": 6.1,
       "peak_ms": 230,
-      "depart_s": 5.82,
-      "gain_db": -5.0,
+      "depart_s": 5.87,
+      "gain_db": -4.0,
+      "pan": 0.0,
       "type_evenement": "apparition",
       "description": "mot-clé « pas ton site »",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "tick-8",
-      "t_evenement_s": 6.25,
-      "peak_ms": 2,
-      "depart_s": 6.248,
-      "gain_db": -12.0,
+      "slug": "ch-C",
+      "t_evenement_s": 6.12,
+      "peak_ms": 161,
+      "depart_s": 5.959,
+      "gain_db": -16.0,
+      "pan": 0.0,
+      "type_evenement": "apparition",
+      "description": "couche chime mot-clé",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tw-03",
+      "t_evenement_s": 6.35,
+      "peak_ms": 3,
+      "depart_s": 6.347,
+      "gain_db": -8.0,
+      "pan": 0.2,
       "type_evenement": "apparition",
       "description": "surligneur turquoise",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "whoosh-B",
+      "slug": "wh-B",
       "t_evenement_s": 7.3,
       "peak_ms": 147,
       "depart_s": 7.153,
-      "gain_db": -6.0,
+      "gain_db": -4.0,
+      "pan": 0.0,
       "type_evenement": "transition",
       "description": "halo 2→3",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "tick-10",
+      "slug": "tw-04",
       "t_evenement_s": 8.3,
-      "peak_ms": 3,
-      "depart_s": 8.297,
-      "gain_db": -12.0,
+      "peak_ms": 5,
+      "depart_s": 8.295,
+      "gain_db": -8.0,
+      "pan": -0.3,
       "type_evenement": "apparition",
       "description": "texte « Côté visites : »",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "tick-11",
+      "slug": "tw-04",
       "t_evenement_s": 8.95,
-      "peak_ms": 3,
-      "depart_s": 8.947,
-      "gain_db": -12.0,
+      "peak_ms": 5,
+      "depart_s": 8.945,
+      "gain_db": -8.0,
+      "pan": 0.0,
       "type_evenement": "apparition",
-      "description": "mot-clé « quasi rien »",
+      "description": "mot-clé « quasi rien » (grave)",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "pop-3",
+      "slug": "pp-02",
       "t_evenement_s": 9.55,
       "peak_ms": 0,
       "depart_s": 9.55,
-      "gain_db": -8.0,
+      "gain_db": -6.0,
+      "pan": 0.0,
       "type_evenement": "apparition",
       "description": "pop carte stats",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "glide-1",
+      "slug": "gl-1",
       "t_evenement_s": 9.85,
       "peak_ms": 194,
       "depart_s": 9.656,
-      "gain_db": -7.0,
+      "gain_db": -6.0,
+      "pan": 0.0,
       "type_evenement": "glissement",
       "description": "courbe plate qui se trace",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "whoosh-C",
+      "slug": "wh-C",
       "t_evenement_s": 11.3,
       "peak_ms": 188,
       "depart_s": 11.112,
-      "gain_db": -6.0,
+      "gain_db": -4.0,
+      "pan": 0.0,
       "type_evenement": "transition",
       "description": "halo 3→4",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "tick-12",
+      "slug": "tw-04",
       "t_evenement_s": 12.3,
-      "peak_ms": 0,
-      "depart_s": 12.3,
-      "gain_db": -12.0,
+      "peak_ms": 5,
+      "depart_s": 12.295,
+      "gain_db": -8.0,
+      "pan": -0.3,
       "type_evenement": "apparition",
       "description": "texte « La méthode : »",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "tick-1",
+      "slug": "tw-05",
+      "t_evenement_s": 12.8,
+      "peak_ms": 2,
+      "depart_s": 12.798,
+      "gain_db": -8.0,
+      "pan": 0.3,
+      "type_evenement": "apparition",
+      "description": "mot-clé « étape par étape »",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tw-05",
       "t_evenement_s": 13.45,
-      "peak_ms": 3,
-      "depart_s": 13.447,
-      "gain_db": -12.0,
+      "peak_ms": 2,
+      "depart_s": 13.448,
+      "gain_db": -8.0,
+      "pan": -0.4,
       "type_evenement": "apparition",
       "description": "étape 01",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "tick-2",
+      "slug": "tw-06",
       "t_evenement_s": 13.87,
-      "peak_ms": 2,
-      "depart_s": 13.868,
-      "gain_db": -12.0,
+      "peak_ms": 4,
+      "depart_s": 13.866,
+      "gain_db": -8.0,
+      "pan": 0.0,
       "type_evenement": "apparition",
       "description": "étape 02",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "tick-3",
+      "slug": "tw-06",
       "t_evenement_s": 14.29,
-      "peak_ms": 3,
-      "depart_s": 14.287,
-      "gain_db": -12.0,
+      "peak_ms": 4,
+      "depart_s": 14.286,
+      "gain_db": -8.0,
+      "pan": 0.4,
       "type_evenement": "apparition",
       "description": "étape 03",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "whoosh-A",
+      "slug": "wh-A",
       "t_evenement_s": 15.1,
       "peak_ms": 180,
       "depart_s": 14.92,
-      "gain_db": -6.0,
+      "gain_db": -4.0,
+      "pan": 0.0,
       "type_evenement": "transition",
       "description": "halo 4→5",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "tick-4",
+      "slug": "tw-07",
       "t_evenement_s": 16.1,
-      "peak_ms": 2,
-      "depart_s": 16.098,
-      "gain_db": -12.0,
+      "peak_ms": 4,
+      "depart_s": 16.096,
+      "gain_db": -8.0,
+      "pan": -0.3,
       "type_evenement": "apparition",
       "description": "texte « Tu trouves ce que »",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "tick-5",
+      "slug": "tw-07",
       "t_evenement_s": 16.65,
-      "peak_ms": 0,
-      "depart_s": 16.65,
-      "gain_db": -12.0,
+      "peak_ms": 4,
+      "depart_s": 16.646,
+      "gain_db": -8.0,
+      "pan": 0.3,
       "type_evenement": "apparition",
       "description": "mot-clé « tes clients »",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "pop-4",
+      "slug": "pp-02",
       "t_evenement_s": 17.65,
       "peak_ms": 0,
       "depart_s": 17.65,
-      "gain_db": -8.0,
+      "gain_db": -6.0,
+      "pan": 0.0,
       "type_evenement": "apparition",
       "description": "pop carte mots-clés",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "pop-3",
+      "slug": "pp-01",
       "t_evenement_s": 18.1,
       "peak_ms": 0,
       "depart_s": 18.1,
-      "gain_db": -8.0,
+      "gain_db": -6.0,
+      "pan": -0.4,
       "type_evenement": "apparition",
-      "description": "barre 1 (pitch ascendant)",
+      "description": "barre 1 (pitch + pan ascendants)",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "pop-1",
+      "slug": "pp-02",
       "t_evenement_s": 18.36,
       "peak_ms": 0,
       "depart_s": 18.36,
-      "gain_db": -8.0,
+      "gain_db": -6.0,
+      "pan": 0.0,
       "type_evenement": "apparition",
-      "description": "barre 2 (pitch ascendant)",
+      "description": "barre 2 (pitch + pan ascendants)",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "pop-4",
+      "slug": "pp-03",
       "t_evenement_s": 18.62,
       "peak_ms": 0,
       "depart_s": 18.62,
-      "gain_db": -8.0,
+      "gain_db": -6.0,
+      "pan": 0.4,
       "type_evenement": "apparition",
-      "description": "barre 3 (pitch ascendant)",
+      "description": "barre 3 (pitch + pan ascendants)",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "whoosh-B",
+      "slug": "wh-B",
       "t_evenement_s": 19.5,
       "peak_ms": 147,
       "depart_s": 19.353,
-      "gain_db": -6.0,
+      "gain_db": -4.0,
+      "pan": 0.0,
       "type_evenement": "transition",
       "description": "halo 5→6",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "tick-6",
+      "slug": "tw-08",
       "t_evenement_s": 20.5,
-      "peak_ms": 3,
-      "depart_s": 20.497,
-      "gain_db": -12.0,
+      "peak_ms": 4,
+      "depart_s": 20.496,
+      "gain_db": -8.0,
+      "pan": -0.3,
       "type_evenement": "apparition",
       "description": "texte « Tu réponds à une »",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "tick-7",
+      "slug": "tw-08",
       "t_evenement_s": 21.05,
-      "peak_ms": 3,
-      "depart_s": 21.047,
-      "gain_db": -12.0,
+      "peak_ms": 4,
+      "depart_s": 21.046,
+      "gain_db": -8.0,
+      "pan": 0.3,
       "type_evenement": "apparition",
       "description": "mot-clé « vraie question »",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "pop-5",
+      "slug": "pp-03",
       "t_evenement_s": 21.75,
       "peak_ms": 0,
       "depart_s": 21.75,
-      "gain_db": -8.0,
+      "gain_db": -6.0,
+      "pan": 0.0,
       "type_evenement": "apparition",
       "description": "pop carte article",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "success-A",
+      "slug": "ch-A",
       "t_evenement_s": 22.3,
       "peak_ms": 162,
       "depart_s": 22.138,
-      "gain_db": -9.0,
+      "gain_db": -8.0,
+      "pan": 0.0,
       "type_evenement": "validation",
-      "description": "check article",
+      "description": "check article (chime chaud)",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "whoosh-C",
+      "slug": "wh-C",
       "t_evenement_s": 23.5,
       "peak_ms": 188,
       "depart_s": 23.312,
-      "gain_db": -6.0,
+      "gain_db": -4.0,
+      "pan": 0.0,
       "type_evenement": "transition",
       "description": "halo 6→7",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "tick-8",
+      "slug": "tw-09",
       "t_evenement_s": 24.5,
-      "peak_ms": 2,
-      "depart_s": 24.498,
-      "gain_db": -12.0,
+      "peak_ms": 4,
+      "depart_s": 24.496,
+      "gain_db": -8.0,
+      "pan": -0.3,
       "type_evenement": "apparition",
       "description": "texte « Ta visibilité »",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "tick-10",
+      "slug": "tw-09",
       "t_evenement_s": 25.1,
-      "peak_ms": 3,
-      "depart_s": 25.097,
-      "gain_db": -12.0,
+      "peak_ms": 4,
+      "depart_s": 25.096,
+      "gain_db": -8.0,
+      "pan": 0.3,
       "type_evenement": "apparition",
       "description": "mot-clé « progresse »",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "pop-1",
+      "slug": "pp-03",
       "t_evenement_s": 25.8,
       "peak_ms": 0,
       "depart_s": 25.8,
-      "gain_db": -8.0,
+      "gain_db": -6.0,
+      "pan": 0.0,
       "type_evenement": "apparition",
       "description": "pop carte progression",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "glide-2",
+      "slug": "gl-2",
       "t_evenement_s": 26.2,
       "peak_ms": 357,
       "depart_s": 25.843,
-      "gain_db": -7.0,
+      "gain_db": -6.0,
+      "pan": 0.0,
       "type_evenement": "glissement",
       "description": "courbe qui monte",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "tick-11",
+      "slug": "tw-09",
       "t_evenement_s": 26.8,
-      "peak_ms": 3,
-      "depart_s": 26.797,
-      "gain_db": -12.0,
+      "peak_ms": 4,
+      "depart_s": 26.796,
+      "gain_db": -8.0,
+      "pan": -0.3,
       "type_evenement": "apparition",
       "description": "pointe de courbe 1",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "tick-12",
+      "slug": "tw-10",
       "t_evenement_s": 27.15,
-      "peak_ms": 0,
-      "depart_s": 27.15,
-      "gain_db": -12.0,
+      "peak_ms": 3,
+      "depart_s": 27.147,
+      "gain_db": -8.0,
+      "pan": 0.3,
       "type_evenement": "apparition",
       "description": "pointe de courbe 2",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "whoosh-A",
+      "slug": "tw-10",
+      "t_evenement_s": 27.45,
+      "peak_ms": 3,
+      "depart_s": 27.447,
+      "gain_db": -8.0,
+      "pan": 0.0,
+      "type_evenement": "apparition",
+      "description": "pointe de courbe 3",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "wh-A",
       "t_evenement_s": 27.9,
       "peak_ms": 180,
       "depart_s": 27.72,
-      "gain_db": -6.0,
+      "gain_db": -4.0,
+      "pan": 0.0,
       "type_evenement": "transition",
       "description": "halo 7→8",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "tick-4",
+      "slug": "tw-10",
       "t_evenement_s": 28.9,
-      "peak_ms": 2,
-      "depart_s": 28.898,
-      "gain_db": -12.0,
+      "peak_ms": 3,
+      "depart_s": 28.897,
+      "gain_db": -8.0,
+      "pan": -0.3,
       "type_evenement": "apparition",
       "description": "texte « Ton site »",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "tick-6",
+      "slug": "tw-11",
       "t_evenement_s": 29.45,
       "peak_ms": 3,
       "depart_s": 29.447,
-      "gain_db": -12.0,
+      "gain_db": -8.0,
+      "pan": 0.3,
       "type_evenement": "apparition",
       "description": "mot-clé « apparaît »",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "pop-2",
+      "slug": "pp-04",
       "t_evenement_s": 30.15,
       "peak_ms": 0,
       "depart_s": 30.15,
-      "gain_db": -8.0,
+      "gain_db": -6.0,
+      "pan": 0.0,
       "type_evenement": "apparition",
       "description": "pop carte recherche",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "impact-2",
-      "t_evenement_s": 30.6,
-      "peak_ms": 202,
-      "depart_s": 30.398,
-      "gain_db": -5.0,
-      "type_evenement": "validation",
-      "description": "position #1",
+      "slug": "riser-2",
+      "t_evenement_s": 30.25,
+      "peak_ms": 424,
+      "depart_s": 29.826,
+      "gain_db": -8.0,
+      "pan": 0.0,
+      "type_evenement": "apparition",
+      "description": "anticipation position #1",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "success-B",
-      "t_evenement_s": 31.1,
+      "slug": "imp-2",
+      "t_evenement_s": 30.6,
+      "peak_ms": 202,
+      "depart_s": 30.398,
+      "gain_db": -4.0,
+      "pan": 0.0,
+      "type_evenement": "validation",
+      "description": "position #1 (impact)",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "ch-B",
+      "t_evenement_s": 30.62,
       "peak_ms": 138,
-      "depart_s": 30.962,
-      "gain_db": -9.0,
+      "depart_s": 30.482,
+      "gain_db": -16.0,
+      "pan": 0.0,
+      "type_evenement": "validation",
+      "description": "couche chime position #1",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "ch-A",
+      "t_evenement_s": 31.2,
+      "peak_ms": 162,
+      "depart_s": 31.038,
+      "gain_db": -8.0,
+      "pan": 0.0,
       "type_evenement": "validation",
       "description": "confirmation résultat",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "whoosh-B",
+      "slug": "wh-C",
       "t_evenement_s": 31.7,
-      "peak_ms": 147,
-      "depart_s": 31.553,
-      "gain_db": -6.0,
+      "peak_ms": 188,
+      "depart_s": 31.512,
+      "gain_db": -4.0,
+      "pan": 0.0,
       "type_evenement": "transition",
       "description": "halo 8→9",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "tick-7",
+      "slug": "tw-11",
       "t_evenement_s": 32.65,
       "peak_ms": 3,
       "depart_s": 32.647,
-      "gain_db": -12.0,
+      "gain_db": -8.0,
+      "pan": -0.3,
       "type_evenement": "apparition",
       "description": "texte « La formation : »",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "tick-8",
+      "slug": "tw-11",
       "t_evenement_s": 33.05,
-      "peak_ms": 2,
-      "depart_s": 33.048,
-      "gain_db": -12.0,
+      "peak_ms": 3,
+      "depart_s": 33.047,
+      "gain_db": -8.0,
+      "pan": 0.0,
       "type_evenement": "apparition",
       "description": "texte « Référencer son site »",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "tick-10",
+      "slug": "tw-12",
       "t_evenement_s": 33.45,
-      "peak_ms": 3,
-      "depart_s": 33.447,
-      "gain_db": -12.0,
+      "peak_ms": 4,
+      "depart_s": 33.446,
+      "gain_db": -8.0,
+      "pan": 0.3,
       "type_evenement": "apparition",
       "description": "mot-clé formation",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "pop-3",
+      "slug": "pp-04",
       "t_evenement_s": 33.95,
       "peak_ms": 0,
       "depart_s": 33.95,
-      "gain_db": -8.0,
+      "gain_db": -6.0,
+      "pan": 0.0,
       "type_evenement": "apparition",
       "description": "pop carte modules",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "tick-9",
+      "slug": "tw-02",
       "t_evenement_s": 34.4,
       "peak_ms": 3,
       "depart_s": 34.397,
-      "gain_db": -12.0,
+      "gain_db": -8.0,
+      "pan": -0.5,
       "type_evenement": "validation",
-      "description": "check module 1 (pitch ascendant)",
+      "description": "check module 1 (montée)",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "tick-3",
+      "slug": "tw-05",
       "t_evenement_s": 34.62,
-      "peak_ms": 3,
-      "depart_s": 34.617,
-      "gain_db": -12.0,
-      "type_evenement": "validation",
-      "description": "check module 2 (pitch ascendant)",
-      "url_source": null,
-      "license": "CC0-1.0"
-    },
-    {
-      "slug": "tick-1",
-      "t_evenement_s": 34.84,
-      "peak_ms": 3,
-      "depart_s": 34.837,
-      "gain_db": -12.0,
-      "type_evenement": "validation",
-      "description": "check module 3 (pitch ascendant)",
-      "url_source": null,
-      "license": "CC0-1.0"
-    },
-    {
-      "slug": "tick-5",
-      "t_evenement_s": 35.06,
-      "peak_ms": 0,
-      "depart_s": 35.06,
-      "gain_db": -12.0,
-      "type_evenement": "validation",
-      "description": "check module 4 (pitch ascendant)",
-      "url_source": null,
-      "license": "CC0-1.0"
-    },
-    {
-      "slug": "tick-2",
-      "t_evenement_s": 35.28,
       "peak_ms": 2,
-      "depart_s": 35.278,
-      "gain_db": -12.0,
+      "depart_s": 34.618,
+      "gain_db": -8.0,
+      "pan": -0.25,
       "type_evenement": "validation",
-      "description": "check module 5 (pitch ascendant)",
+      "description": "check module 2 (montée)",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "success-C",
+      "slug": "tw-06",
+      "t_evenement_s": 34.84,
+      "peak_ms": 4,
+      "depart_s": 34.836,
+      "gain_db": -8.0,
+      "pan": 0.0,
+      "type_evenement": "validation",
+      "description": "check module 3 (montée)",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tw-07",
+      "t_evenement_s": 35.06,
+      "peak_ms": 4,
+      "depart_s": 35.056,
+      "gain_db": -8.0,
+      "pan": 0.25,
+      "type_evenement": "validation",
+      "description": "check module 4 (montée)",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tw-08",
+      "t_evenement_s": 35.28,
+      "peak_ms": 4,
+      "depart_s": 35.276,
+      "gain_db": -8.0,
+      "pan": 0.5,
+      "type_evenement": "validation",
+      "description": "check module 5 (montée)",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "ch-B",
       "t_evenement_s": 35.6,
-      "peak_ms": 159,
-      "depart_s": 35.441,
-      "gain_db": -9.0,
+      "peak_ms": 138,
+      "depart_s": 35.462,
+      "gain_db": -8.0,
+      "pan": 0.0,
       "type_evenement": "validation",
       "description": "modules validés",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "whoosh-C",
+      "slug": "wh-B",
       "t_evenement_s": 36.1,
-      "peak_ms": 188,
-      "depart_s": 35.912,
-      "gain_db": -6.0,
+      "peak_ms": 147,
+      "depart_s": 35.953,
+      "gain_db": -4.0,
+      "pan": 0.0,
       "type_evenement": "transition",
       "description": "halo 9→10",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "tick-11",
+      "slug": "tw-12",
       "t_evenement_s": 37.05,
-      "peak_ms": 3,
-      "depart_s": 37.047,
-      "gain_db": -12.0,
+      "peak_ms": 4,
+      "depart_s": 37.046,
+      "gain_db": -8.0,
+      "pan": -0.3,
       "type_evenement": "apparition",
       "description": "titre ligne 1",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "tick-12",
+      "slug": "tw-12",
       "t_evenement_s": 37.35,
-      "peak_ms": 0,
-      "depart_s": 37.35,
-      "gain_db": -12.0,
+      "peak_ms": 4,
+      "depart_s": 37.346,
+      "gain_db": -8.0,
+      "pan": 0.3,
       "type_evenement": "apparition",
       "description": "titre ligne 2",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "whoosh-D",
+      "slug": "wh-E",
       "t_evenement_s": 37.85,
-      "peak_ms": 369,
-      "depart_s": 37.481,
-      "gain_db": -6.0,
+      "peak_ms": 174,
+      "depart_s": 37.676,
+      "gain_db": -4.0,
+      "pan": 0.0,
       "type_evenement": "transition",
       "description": "trait turquoise",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "pop-4",
+      "slug": "pp-04",
       "t_evenement_s": 38.2,
       "peak_ms": 0,
       "depart_s": 38.2,
-      "gain_db": -8.0,
+      "gain_db": -6.0,
+      "pan": -0.2,
       "type_evenement": "apparition",
       "description": "pastille lien",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
-      "slug": "pop-5",
+      "slug": "pp-05",
       "t_evenement_s": 38.55,
       "peak_ms": 0,
       "depart_s": 38.55,
-      "gain_db": -8.0,
+      "gain_db": -6.0,
+      "pan": 0.2,
       "type_evenement": "apparition",
       "description": "carte Instagram",
       "url_source": null,
       "license": "CC0-1.0"
     },
     {
+      "slug": "riser-1",
+      "t_evenement_s": 38.85,
+      "peak_ms": 471,
+      "depart_s": 38.379,
+      "gain_db": -8.0,
+      "pan": 0.0,
+      "type_evenement": "validation",
+      "description": "anticipation finale",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
       "slug": "logo-final",
-      "t_evenement_s": 39.5,
+      "t_evenement_s": 39.4,
       "peak_ms": 435,
-      "depart_s": 39.065,
-      "gain_db": -4.5,
+      "depart_s": 38.965,
+      "gain_db": -2.5,
+      "pan": 0.0,
       "type_evenement": "validation",
       "description": "écran final marque",
       "url_source": null,
@@ -1111,28 +1302,28 @@
     }
   ],
   "mesures_mix": {
-    "lufs_integre": -27.0,
-    "pic_dbfs": -8.4,
+    "lufs_integre": -25.3,
+    "pic_dbfs": -5.7,
     "sans_saturation": true
   },
   "etape4_inspection_audio": {
     "saturation": 0,
     "silences_anormaux": [
       {
-        "inicio_s": 1.6,
-        "dur_s": 1.2
+        "inicio_s": 1.7,
+        "dur_s": 1.1
       },
       {
         "inicio_s": 3.1,
         "dur_s": 0.8
       },
       {
-        "inicio_s": 3.9,
+        "inicio_s": 4.0,
         "dur_s": 1.4
       },
       {
-        "inicio_s": 6.3,
-        "dur_s": 0.9
+        "inicio_s": 6.4,
+        "dur_s": 0.8
       },
       {
         "inicio_s": 7.5,
@@ -1140,7 +1331,7 @@
       },
       {
         "inicio_s": 9.0,
-        "dur_s": 0.8
+        "dur_s": 0.7
       },
       {
         "inicio_s": 10.1,
@@ -1149,10 +1340,6 @@
       {
         "inicio_s": 11.5,
         "dur_s": 0.8
-      },
-      {
-        "inicio_s": 12.3,
-        "dur_s": 1.1
       },
       {
         "inicio_s": 15.3,
@@ -1171,7 +1358,7 @@
         "dur_s": 1.2
       },
       {
-        "inicio_s": 22.6,
+        "inicio_s": 22.5,
         "dur_s": 0.8
       },
       {
@@ -1187,12 +1374,8 @@
         "dur_s": 0.8
       },
       {
-        "inicio_s": 29.5,
-        "dur_s": 1.0
-      },
-      {
         "inicio_s": 31.9,
-        "dur_s": 0.8
+        "dur_s": 0.7
       },
       {
         "inicio_s": 33.5,
@@ -1200,62 +1383,28 @@
       },
       {
         "inicio_s": 36.3,
-        "dur_s": 0.7
-      },
-      {
-        "inicio_s": 37.9,
-        "dur_s": 1.2
+        "dur_s": 0.8
       }
     ],
     "sauts_volume": [
       {
-        "segundo": 6.0,
-        "de_lufs": -34.4,
-        "para_lufs": -43.9
-      },
-      {
-        "segundo": 14.4,
-        "de_lufs": -34.2,
-        "para_lufs": -45.3
-      },
-      {
         "segundo": 18.2,
-        "de_lufs": -34.4,
-        "para_lufs": -46.3
+        "de_lufs": -28.7,
+        "para_lufs": -35.4
       },
       {
-        "segundo": 20.5,
-        "de_lufs": -41.6,
-        "para_lufs": -35.1
+        "segundo": 20.1,
+        "de_lufs": -36.9,
+        "para_lufs": -30.8
       },
       {
-        "segundo": 22.6,
-        "de_lufs": -35.1,
-        "para_lufs": -44.4
-      },
-      {
-        "segundo": 24.2,
-        "de_lufs": -45.4,
-        "para_lufs": -33.9
-      },
-      {
-        "segundo": 34.8,
-        "de_lufs": -34.8,
-        "para_lufs": -49.1
-      },
-      {
-        "segundo": 36.7,
-        "de_lufs": -45.4,
-        "para_lufs": -33.9
-      },
-      {
-        "segundo": 40.2,
-        "de_lufs": -34.6,
-        "para_lufs": -27.1
+        "segundo": 23.4,
+        "de_lufs": -29.6,
+        "para_lufs": -35.6
       }
     ],
-    "lufs_integre": -27.0,
-    "pic_dbfs": -8.4
+    "lufs_integre": -25.3,
+    "pic_dbfs": -5.7
   },
   "etape5_controle": {
     "ok": true,
