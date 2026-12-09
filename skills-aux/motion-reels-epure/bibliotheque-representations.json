@@ -1,0 +1,1746 @@
+{
+  "_meta": {
+    "nom": "Bibliothèque de représentations — motion reels épuré",
+    "version": "1.1-validee",
+    "moteur": "shapes de motion-studio.html : [\"circle\",x,y,r,fill,trait] [\"rect\",x,y,l,h,rayon,fill,trait] [\"path\",\"d\",fill,trait] ; grille -200..200, centre 0,0, y vers le bas ; fill = dark|accent|white|pale|none ; trait 12-22 (0 = aucun) ; 2 à 7 formes par icône.",
+    "usage": "Pour couvrir une situation : chercher les mots-clés dans « situations », prendre le visual indiqué. Si la valeur est {\"formes\":\"nom\"}, utiliser {\"kind\":\"icon\",\"shapes\":<recette « formes.nom »>}. Toute nouvelle icône doit respecter les règles du moteur et être validée avant livraison.",
+    "limites": "zone icone centree (0,0) : coordonnees -200..200 (rect x,y = sommet, l,h = dimensions <= 400) ; rayon cercle max 175 ; trait 12-22 ou 0 ; echelle d'affichage 1.45, zone visuelle +-440x+-340 ; 2 a 7 formes par icone."
+  },
+  "formes": {
+    "bougie": [
+      [
+        "rect",
+        -45,
+        -20,
+        90,
+        150,
+        14,
+        "white",
+        16
+      ],
+      [
+        "rect",
+        -45,
+        20,
+        90,
+        18,
+        9,
+        "dark",
+        0
+      ],
+      [
+        "path",
+        "M0 -20 L0 -55",
+        "none",
+        12
+      ],
+      [
+        "path",
+        "M0 -135 C30 -100 26 -72 0 -55 C-26 -72 -30 -100 0 -135 Z",
+        "accent",
+        14
+      ]
+    ],
+    "loupe-page": [
+      [
+        "circle",
+        0,
+        -30,
+        110,
+        "accent",
+        16
+      ],
+      [
+        "rect",
+        -52,
+        -88,
+        104,
+        120,
+        12,
+        "white",
+        0
+      ],
+      [
+        "rect",
+        -32,
+        -62,
+        64,
+        12,
+        6,
+        "dark",
+        0
+      ],
+      [
+        "rect",
+        -32,
+        -38,
+        64,
+        12,
+        6,
+        "dark",
+        0
+      ],
+      [
+        "path",
+        "M78 48 L140 110",
+        "none",
+        20
+      ]
+    ],
+    "cafe": [
+      [
+        "rect",
+        -120,
+        -60,
+        200,
+        140,
+        30,
+        "white",
+        16
+      ],
+      [
+        "path",
+        "M80 -40 C150 -40 150 50 70 50",
+        "none",
+        16
+      ],
+      [
+        "rect",
+        -120,
+        90,
+        240,
+        20,
+        10,
+        "dark",
+        0
+      ],
+      [
+        "path",
+        "M-60 -100 C-40 -130 -80 -150 -60 -180",
+        "none",
+        12
+      ],
+      [
+        "path",
+        "M20 -100 C40 -130 0 -150 20 -180",
+        "none",
+        12
+      ]
+    ],
+    "couvert": [
+      [
+        "circle",
+        0,
+        0,
+        170,
+        "white",
+        16
+      ],
+      [
+        "path",
+        "M-80 -160 L-80 -40 M-55 -160 L-55 -40 M-67 -40 L-67 160",
+        "none",
+        14
+      ],
+      [
+        "path",
+        "M70 -160 C95 -80 70 -20 70 160",
+        "none",
+        16
+      ]
+    ],
+    "pizza": [
+      [
+        "path",
+        "M0 -175 L150 90 L-150 90 Z",
+        "accent",
+        16
+      ],
+      [
+        "circle",
+        -40,
+        20,
+        26,
+        "dark",
+        0
+      ],
+      [
+        "circle",
+        45,
+        25,
+        26,
+        "dark",
+        0
+      ],
+      [
+        "circle",
+        0,
+        -80,
+        24,
+        "dark",
+        0
+      ]
+    ],
+    "gateau": [
+      [
+        "rect",
+        -130,
+        -40,
+        260,
+        90,
+        18,
+        "white",
+        16
+      ],
+      [
+        "rect",
+        -95,
+        -130,
+        190,
+        90,
+        18,
+        "accent",
+        16
+      ],
+      [
+        "path",
+        "M0 -165 L0 -188",
+        "none",
+        12
+      ],
+      [
+        "circle",
+        0,
+        -192,
+        13,
+        "dark",
+        0
+      ]
+    ],
+    "maison": [
+      [
+        "path",
+        "M-170 -20 L0 -160 L170 -20 Z",
+        "accent",
+        16
+      ],
+      [
+        "rect",
+        -130,
+        -20,
+        260,
+        160,
+        10,
+        "white",
+        16
+      ],
+      [
+        "rect",
+        -30,
+        40,
+        60,
+        100,
+        8,
+        "dark",
+        0
+      ]
+    ],
+    "cle": [
+      [
+        "circle",
+        -110,
+        0,
+        70,
+        "white",
+        18
+      ],
+      [
+        "path",
+        "M-40 0 L160 0",
+        "none",
+        20
+      ],
+      [
+        "path",
+        "M120 0 L120 50",
+        "none",
+        18
+      ],
+      [
+        "path",
+        "M160 0 L160 40",
+        "none",
+        14
+      ]
+    ],
+    "voiture": [
+      [
+        "path",
+        "M-180 20 C-180 -30 -120 -40 -90 -40 L40 -40 C100 -40 150 -10 160 20 Z",
+        "accent",
+        16
+      ],
+      [
+        "circle",
+        -100,
+        50,
+        42,
+        "dark",
+        16
+      ],
+      [
+        "circle",
+        100,
+        50,
+        42,
+        "dark",
+        16
+      ]
+    ],
+    "avion": [
+      [
+        "path",
+        "M-185 -20 L185 -150 L60 160 L-5 55 Z",
+        "accent",
+        16
+      ],
+      [
+        "path",
+        "M-5 55 L185 -150",
+        "none",
+        14
+      ]
+    ],
+    "valise": [
+      [
+        "rect",
+        -140,
+        -90,
+        280,
+        180,
+        24,
+        "accent",
+        16
+      ],
+      [
+        "path",
+        "M-60 -90 C-60 -150 60 -150 60 -90",
+        "none",
+        16
+      ],
+      [
+        "rect",
+        -20,
+        -30,
+        40,
+        60,
+        8,
+        "dark",
+        0
+      ]
+    ],
+    "livre": [
+      [
+        "rect",
+        -140,
+        -100,
+        280,
+        200,
+        14,
+        "white",
+        16
+      ],
+      [
+        "path",
+        "M0 -100 L0 100",
+        "none",
+        12
+      ],
+      [
+        "path",
+        "M-100 -40 L-40 -40",
+        "none",
+        12
+      ],
+      [
+        "path",
+        "M40 20 L100 20",
+        "none",
+        12
+      ]
+    ],
+    "diplome": [
+      [
+        "rect",
+        -120,
+        -90,
+        240,
+        180,
+        14,
+        "white",
+        16
+      ],
+      [
+        "circle",
+        0,
+        -20,
+        45,
+        "accent",
+        14
+      ],
+      [
+        "path",
+        "M-25 20 L-40 90",
+        "none",
+        14
+      ],
+      [
+        "path",
+        "M25 20 L40 90",
+        "none",
+        14
+      ]
+    ],
+    "calcul": [
+      [
+        "rect",
+        -110,
+        -150,
+        220,
+        300,
+        20,
+        "white",
+        16
+      ],
+      [
+        "rect",
+        -80,
+        -120,
+        160,
+        60,
+        10,
+        "pale",
+        0
+      ],
+      [
+        "circle",
+        -55,
+        -20,
+        14,
+        "dark",
+        0
+      ],
+      [
+        "circle",
+        5,
+        -20,
+        14,
+        "dark",
+        0
+      ],
+      [
+        "circle",
+        -55,
+        50,
+        14,
+        "dark",
+        0
+      ],
+      [
+        "circle",
+        5,
+        50,
+        14,
+        "dark",
+        0
+      ]
+    ],
+    "smartphone": [
+      [
+        "rect",
+        -80,
+        -150,
+        160,
+        300,
+        26,
+        "white",
+        16
+      ],
+      [
+        "rect",
+        -60,
+        -120,
+        120,
+        220,
+        10,
+        "pale",
+        0
+      ],
+      [
+        "path",
+        "M-20 120 L20 120",
+        "none",
+        12
+      ]
+    ],
+    "ordinateur": [
+      [
+        "path",
+        "M-140 -120 L140 -120 L140 60 L-140 60 Z",
+        "white",
+        16
+      ],
+      [
+        "path",
+        "M-180 90 L180 90 L140 60 L-140 60 Z",
+        "accent",
+        16
+      ]
+    ],
+    "panier": [
+      [
+        "path",
+        "M-150 -30 L150 -30 L110 130 L-110 130 Z",
+        "accent",
+        16
+      ],
+      [
+        "path",
+        "M-80 -30 C-80 -140 80 -140 80 -30",
+        "none",
+        16
+      ]
+    ],
+    "colis": [
+      [
+        "rect",
+        -130,
+        -100,
+        260,
+        200,
+        12,
+        "accent",
+        16
+      ],
+      [
+        "path",
+        "M0 -100 L0 100",
+        "none",
+        14
+      ],
+      [
+        "rect",
+        -40,
+        -40,
+        80,
+        60,
+        8,
+        "white",
+        14
+      ]
+    ],
+    "tshirt": [
+      [
+        "path",
+        "M-70 -140 L-150 -90 L-110 -20 L-60 -50 L-60 150 L60 150 L60 -50 L110 -20 L150 -90 L70 -140 C40 -110 -40 -110 -70 -140 Z",
+        "accent",
+        16
+      ],
+      [
+        "rect",
+        -25,
+        -80,
+        50,
+        50,
+        8,
+        "white",
+        12
+      ]
+    ],
+    "ciseaux": [
+      [
+        "circle",
+        90,
+        80,
+        40,
+        "accent",
+        16
+      ],
+      [
+        "circle",
+        90,
+        -80,
+        40,
+        "accent",
+        16
+      ],
+      [
+        "path",
+        "M-160 -150 L75 55",
+        "none",
+        18
+      ],
+      [
+        "path",
+        "M-160 150 L75 -55",
+        "none",
+        18
+      ]
+    ],
+    "marteau": [
+      [
+        "rect",
+        -170,
+        -70,
+        150,
+        100,
+        16,
+        "dark",
+        0
+      ],
+      [
+        "path",
+        "M-40 -30 L90 160",
+        "none",
+        22
+      ]
+    ],
+    "cle-molette": [
+      [
+        "circle",
+        -100,
+        0,
+        78,
+        "white",
+        20
+      ],
+      [
+        "path",
+        "M-40 0 L150 0",
+        "none",
+        22
+      ],
+      [
+        "path",
+        "M150 -30 L150 30",
+        "none",
+        16
+      ]
+    ],
+    "plante": [
+      [
+        "path",
+        "M-90 -20 L90 -20 L60 150 L-60 150 Z",
+        "white",
+        16
+      ],
+      [
+        "path",
+        "M0 -20 C-10 -110 -70 -150 -120 -160 C-110 -90 -60 -40 0 -20 Z",
+        "accent",
+        14
+      ],
+      [
+        "path",
+        "M0 -20 C10 -110 70 -150 120 -160 C110 -90 60 -40 0 -20 Z",
+        "accent",
+        14
+      ]
+    ],
+    "patte": [
+      [
+        "circle",
+        0,
+        40,
+        90,
+        "accent",
+        0
+      ],
+      [
+        "circle",
+        -120,
+        -60,
+        40,
+        "accent",
+        0
+      ],
+      [
+        "circle",
+        -45,
+        -130,
+        40,
+        "accent",
+        0
+      ],
+      [
+        "circle",
+        45,
+        -130,
+        40,
+        "accent",
+        0
+      ],
+      [
+        "circle",
+        120,
+        -60,
+        40,
+        "accent",
+        0
+      ]
+    ],
+    "coeur-sante": [
+      [
+        "path",
+        "M0 150 C-170 40 -170 -100 -60 -100 C-20 -100 0 -70 0 -50 C0 -70 20 -100 60 -100 C170 -100 170 40 0 150 Z",
+        "accent",
+        16
+      ],
+      [
+        "path",
+        "M-110 -10 L-40 -10 L-15 -60 L15 30 L40 -10 L110 -10",
+        "none",
+        16
+      ]
+    ],
+    "ballon": [
+      [
+        "circle",
+        0,
+        0,
+        160,
+        "white",
+        18
+      ],
+      [
+        "path",
+        "M-160 0 L160 0",
+        "none",
+        14
+      ],
+      [
+        "path",
+        "M0 -160 L0 160",
+        "none",
+        14
+      ]
+    ],
+    "guitare": [
+      [
+        "circle",
+        -20,
+        60,
+        120,
+        "accent",
+        16
+      ],
+      [
+        "circle",
+        -20,
+        -40,
+        80,
+        "accent",
+        14
+      ],
+      [
+        "rect",
+        10,
+        -200,
+        30,
+        140,
+        10,
+        "dark",
+        0
+      ]
+    ],
+    "micro": [
+      [
+        "rect",
+        -50,
+        -170,
+        100,
+        170,
+        50,
+        "accent",
+        16
+      ],
+      [
+        "path",
+        "M0 0 L0 90",
+        "none",
+        16
+      ],
+      [
+        "path",
+        "M-70 90 L70 90",
+        "none",
+        16
+      ]
+    ],
+    "photo": [
+      [
+        "rect",
+        -170,
+        -110,
+        340,
+        220,
+        24,
+        "dark",
+        0
+      ],
+      [
+        "path",
+        "M-60 -110 L-45 -160 L45 -160 L60 -110 Z",
+        "dark",
+        0
+      ],
+      [
+        "circle",
+        0,
+        0,
+        80,
+        "white",
+        14
+      ],
+      [
+        "circle",
+        0,
+        0,
+        40,
+        "accent",
+        0
+      ]
+    ],
+    "pinceau": [
+      [
+        "path",
+        "M60 -180 C120 -140 130 -90 90 -50 L50 -90 C60 -130 40 -160 60 -180 Z",
+        "accent",
+        16
+      ],
+      [
+        "path",
+        "M50 -90 L-10 -30",
+        "none",
+        22
+      ],
+      [
+        "path",
+        "M-10 -30 C-60 30 -120 60 -160 60 C-140 20 -110 -40 -60 -80 Z",
+        "white",
+        16
+      ]
+    ],
+    "balance": [
+      [
+        "path",
+        "M0 -160 L0 120",
+        "none",
+        16
+      ],
+      [
+        "path",
+        "M-140 120 L140 120",
+        "none",
+        16
+      ],
+      [
+        "path",
+        "M-140 -120 L140 -120",
+        "none",
+        14
+      ],
+      [
+        "circle",
+        0,
+        -160,
+        26,
+        "accent",
+        14
+      ],
+      [
+        "path",
+        "M-140 -120 C-180 -40 -100 -40 -140 -120 Z",
+        "accent",
+        14
+      ],
+      [
+        "path",
+        "M140 -120 C100 -40 180 -40 140 -120 Z",
+        "accent",
+        14
+      ]
+    ],
+    "enveloppe": [
+      [
+        "rect",
+        -160,
+        -100,
+        320,
+        200,
+        14,
+        "white",
+        16
+      ],
+      [
+        "path",
+        "M-160 -100 L0 30 L160 -100",
+        "none",
+        14
+      ]
+    ],
+    "horloge": [
+      [
+        "circle",
+        0,
+        0,
+        165,
+        "white",
+        18
+      ],
+      [
+        "path",
+        "M0 0 L0 -110",
+        "none",
+        16
+      ],
+      [
+        "path",
+        "M0 0 L80 40",
+        "none",
+        16
+      ]
+    ],
+    "fusee": [
+      [
+        "path",
+        "M0 -180 C50 -120 55 -40 40 40 L-40 40 C-55 -40 -50 -120 0 -180 Z",
+        "white",
+        16
+      ],
+      [
+        "path",
+        "M-40 40 L-100 140 L-40 110 Z",
+        "accent",
+        14
+      ],
+      [
+        "path",
+        "M40 40 L100 140 L40 110 Z",
+        "accent",
+        14
+      ],
+      [
+        "circle",
+        0,
+        -70,
+        35,
+        "accent",
+        14
+      ]
+    ],
+    "euro": [
+      [
+        "circle",
+        0,
+        0,
+        160,
+        "accent",
+        16
+      ],
+      [
+        "path",
+        "M60 -70 C10 -95 -50 -70 -50 0 C-50 70 10 95 60 70",
+        "none",
+        16
+      ],
+      [
+        "path",
+        "M-80 -35 L10 -35",
+        "none",
+        14
+      ],
+      [
+        "path",
+        "M-80 35 L10 35",
+        "none",
+        14
+      ]
+    ],
+    "menu": [
+      [
+        "rect",
+        -140,
+        -90,
+        280,
+        40,
+        20,
+        "dark",
+        0
+      ],
+      [
+        "rect",
+        -140,
+        -20,
+        280,
+        40,
+        20,
+        "dark",
+        0
+      ],
+      [
+        "rect",
+        -140,
+        50,
+        280,
+        40,
+        20,
+        "dark",
+        0
+      ]
+    ]
+  },
+  "situations": {
+    "general": [
+      [
+        "concept idee innovation",
+        "un concept",
+        {
+          "kind": "icon",
+          "name": "bulb"
+        }
+      ],
+      [
+        "cible objectif audience",
+        "une cible",
+        {
+          "kind": "icon",
+          "name": "target"
+        }
+      ],
+      [
+        "visibilite etre vu vus visibilite google",
+        "la visibilité",
+        {
+          "kind": "icon",
+          "name": "eye"
+        }
+      ],
+      [
+        "securite protection confiance",
+        "la sécurité",
+        {
+          "kind": "icon",
+          "name": "shield"
+        }
+      ],
+      [
+        "temps delai duree rapide attente",
+        "le temps",
+        {
+          "kind": "icon",
+          "name": "clock"
+        }
+      ],
+      [
+        "rendez-vous rdv planning date",
+        "un rendez-vous",
+        {
+          "kind": "icon",
+          "name": "calendar"
+        }
+      ],
+      [
+        "validation ok reussite gagne valide",
+        "une validation",
+        {
+          "kind": "icon",
+          "name": "check"
+        }
+      ],
+      [
+        "erreur echec rate probleme interdit",
+        "une erreur",
+        {
+          "kind": "icon",
+          "name": "cross"
+        }
+      ],
+      [
+        "message discussion echange converser",
+        "une conversation",
+        {
+          "kind": "icon",
+          "name": "chat"
+        }
+      ],
+      [
+        "notification alerte rappel annonce",
+        "une notification",
+        {
+          "kind": "icon",
+          "name": "bell"
+        }
+      ],
+      [
+        "recherche chercher trouver google moteur",
+        "une recherche",
+        {
+          "kind": "icon",
+          "name": "search"
+        }
+      ],
+      [
+        "site web page internet visibil en ligne",
+        "un site vu dans une recherche",
+        {
+          "formes": "loupe-page"
+        }
+      ],
+      [
+        "lancement demarrage startup départ depart",
+        "un lancement",
+        {
+          "formes": "fusee"
+        }
+      ],
+      [
+        "croissance progresser progres courbe evolution",
+        "une croissance",
+        {
+          "kind": "curve",
+          "labels": [
+            "avant",
+            "après"
+          ]
+        }
+      ],
+      [
+        "pourcentage progression taux avancement",
+        "une progression",
+        {
+          "kind": "slider",
+          "value": 100,
+          "suffix": "%"
+        }
+      ],
+      [
+        "compte clients communaute abonnes monde",
+        "une communauté",
+        {
+          "kind": "crowd",
+          "highlight": true
+        }
+      ],
+      [
+        "compte social instagram reseaux abonnes followers",
+        "un compte social",
+        {
+          "kind": "profile",
+          "name": "Nom",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "stats": [
+            0,
+            0,
+            0
+          ],
+          "labels": [
+            "Publications",
+            "Abonnés",
+            "Abonnements"
+          ]
+        }
+      ],
+      [
+        "contenu posts publication choix variete",
+        "du contenu",
+        {
+          "kind": "grid",
+          "highlight": 4
+        }
+      ],
+      [
+        "etapes process methode plan demarche",
+        "des étapes",
+        {
+          "kind": "list",
+          "items": [
+            "Un",
+            "Deux",
+            "Trois"
+          ]
+        }
+      ],
+      [
+        "erreurs a eviter pieges mauvaises pratiques",
+        "des erreurs à éviter",
+        {
+          "kind": "list",
+          "negative": true,
+          "items": [
+            "Un",
+            "Deux"
+          ]
+        }
+      ],
+      [
+        "options choix mots-cles etiquettes varietes",
+        "des options",
+        {
+          "kind": "pills",
+          "items": [
+            "Un",
+            "Deux"
+          ]
+        }
+      ],
+      [
+        "offre produit preuve resultat service",
+        "une preuve / une offre",
+        {
+          "kind": "card",
+          "icon": "trophy",
+          "fill": "white",
+          "lines": [
+            {
+              "t": "Titre",
+              "size": "M"
+            },
+            {
+              "t": "Clé",
+              "size": "L",
+              "hl": true
+            }
+          ]
+        }
+      ],
+      [
+        "comparaison avant apres versus contre",
+        "un avant / après",
+        {
+          "kind": "compare",
+          "left": {
+            "icon": "clock",
+            "title": "Avant",
+            "sub": "situation actuelle"
+          },
+          "right": {
+            "icon": "bolt",
+            "title": "Après",
+            "sub": "situation visée"
+          }
+        }
+      ],
+      [
+        "gros chiffre nombre statistique reele",
+        "un chiffre réel",
+        {
+          "kind": "counter",
+          "from": 0,
+          "to": 100,
+          "suffix": "",
+          "label": "valeur réelle",
+          "icon": "star"
+        }
+      ],
+      [
+        "contact email ecrire joindre message envoye",
+        "un contact",
+        {
+          "formes": "enveloppe"
+        }
+      ],
+      [
+        "argent budget prix revenus cout salaire",
+        "l'argent",
+        {
+          "formes": "euro"
+        }
+      ],
+      [
+        "menu navigation rubriques sections",
+        "un menu",
+        {
+          "formes": "menu"
+        }
+      ],
+      [
+        "attente ponctualite horaires ouverture minutes",
+        "des horaires",
+        {
+          "formes": "horloge"
+        }
+      ]
+    ],
+    "commerce": [
+      [
+        "boutique magasin en ligne vente ecommerce",
+        "une boutique en ligne",
+        {
+          "formes": "panier"
+        }
+      ],
+      [
+        "livraison commande expedition paquet recept",
+        "une livraison",
+        {
+          "formes": "colis"
+        }
+      ],
+      [
+        "produit phare vedette best-seller offre",
+        "un produit mis en avant",
+        {
+          "kind": "card",
+          "icon": "trophy",
+          "fill": "white",
+          "lines": [
+            {
+              "t": "Produit",
+              "size": "M"
+            },
+            {
+              "t": "Offre",
+              "size": "L",
+              "hl": true
+            }
+          ]
+        }
+      ],
+      [
+        "stock inventaire catalogues references",
+        "un catalogue",
+        {
+          "kind": "grid",
+          "highlight": 4
+        }
+      ],
+      [
+        "avis clients note etoiles reputation",
+        "des avis clients",
+        {
+          "kind": "card",
+          "icon": "star",
+          "fill": "white",
+          "lines": [
+            {
+              "t": "Avis clients",
+              "size": "M"
+            },
+            {
+              "t": "Note",
+              "size": "L",
+              "hl": true
+            }
+          ]
+        }
+      ],
+      [
+        "fidelite reguliers clientele resume",
+        "des clients fidèles",
+        {
+          "kind": "crowd",
+          "highlight": true
+        }
+      ]
+    ],
+    "alimentation": [
+      [
+        "restaurant cuisine plats gastronomie table",
+        "un restaurant",
+        {
+          "formes": "couvert"
+        }
+      ],
+      [
+        "pizzeria pizza italien food",
+        "une pizzeria",
+        {
+          "formes": "pizza"
+        }
+      ],
+      [
+        "cafe bar coffee torrefaction brunch",
+        "un café",
+        {
+          "formes": "cafe"
+        }
+      ],
+      [
+        "patisserie gateau boulangerie dessert sucre",
+        "une pâtisserie",
+        {
+          "formes": "gateau"
+        }
+      ],
+      [
+        "menu carte formules plats du jour",
+        "un menu",
+        {
+          "kind": "pills",
+          "items": [
+            "Formule 1",
+            "Formule 2"
+          ]
+        }
+      ],
+      [
+        "chef cuisinier personnel cuisine",
+        "un chef",
+        {
+          "kind": "icon",
+          "name": "person"
+        }
+      ],
+      [
+        "traiteur livraison repas commandes",
+        "des repas livrés",
+        {
+          "formes": "colis"
+        }
+      ]
+    ],
+    "immobilier": [
+      [
+        "immobilier appartement maison logement agen",
+        "un bien immobilier",
+        {
+          "formes": "maison"
+        }
+      ],
+      [
+        "achat acquisition propriete transaction",
+        "un achat immobilier",
+        {
+          "formes": "cle"
+        }
+      ],
+      [
+        "visite biens annonces recherche logement",
+        "une recherche de bien",
+        {
+          "kind": "icon",
+          "name": "search"
+        }
+      ],
+      [
+        "estimation valeur prix immobilier expert",
+        "une estimation",
+        {
+          "kind": "card",
+          "icon": "trophy",
+          "fill": "white",
+          "lines": [
+            {
+              "t": "Estimation",
+              "size": "M"
+            },
+            {
+              "t": "Valeur",
+              "size": "L",
+              "hl": true
+            }
+          ]
+        }
+      ],
+      [
+        "demenagement transport box expropriation",
+        "un déménagement",
+        {
+          "formes": "valise"
+        }
+      ],
+      [
+        "travaux renovation chantier construction",
+        "des travaux",
+        {
+          "formes": "marteau"
+        }
+      ]
+    ],
+    "services": [
+      [
+        "coiffeur coiffure salon barbier coupe",
+        "un salon de coiffure",
+        {
+          "formes": "ciseaux"
+        }
+      ],
+      [
+        "vetement mode boutique textile creation",
+        "du prêt-à-porter",
+        {
+          "formes": "tshirt"
+        }
+      ],
+      [
+        "maquillage esthetique ongles beauté",
+        "la beauté",
+        {
+          "formes": "pinceau"
+        }
+      ],
+      [
+        "parfum bougie artisan fabrication maison",
+        "une bougie artisanale",
+        {
+          "formes": "bougie"
+        }
+      ],
+      [
+        "plomberie plombier fuite reparations tuyaux",
+        "un plombier",
+        {
+          "formes": "cle-molette"
+        }
+      ],
+      [
+        "menuiserie bois artisan ebene fabrication",
+        "un artisan du bois",
+        {
+          "formes": "marteau"
+        }
+      ],
+      [
+        "jardinage espaces verts entretien jardin paysagiste",
+        "le jardinage",
+        {
+          "formes": "plante"
+        }
+      ],
+      [
+        "garage reparation voiture mecanique entretien auto",
+        "un garage auto",
+        {
+          "formes": "voiture"
+        }
+      ],
+      [
+        "avocat juridique justice conseil droit",
+        "du conseil juridique",
+        {
+          "formes": "balance"
+        }
+      ],
+      [
+        "photographe photos shooting shooting reportage",
+        "un photographe",
+        {
+          "formes": "photo"
+        }
+      ],
+      [
+        "veterinaire animaux chien chat clinique",
+        "un vétérinaire",
+        {
+          "formes": "patte"
+        }
+      ],
+      [
+        "sante medecin cabinet consultation bien-etre",
+        "la santé",
+        {
+          "formes": "coeur-sante"
+        }
+      ],
+      [
+        "sport coach fitness musculation entrainement salle",
+        "le sport",
+        {
+          "formes": "ballon"
+        }
+      ],
+      [
+        "musique groupe concert cours de musique",
+        "la musique",
+        {
+          "formes": "guitare"
+        }
+      ],
+      [
+        "podcast audio emission interview",
+        "un podcast",
+        {
+          "formes": "micro"
+        }
+      ],
+      [
+        "video montage youtube creation video",
+        "de la vidéo",
+        {
+          "kind": "icon",
+          "name": "video"
+        }
+      ],
+      [
+        "voyage agence sejour vacances tourisme",
+        "un voyage",
+        {
+          "formes": "valise"
+        }
+      ],
+      [
+        "transport livraison course chauffeur taxi",
+        "un transport",
+        {
+          "formes": "avion"
+        }
+      ]
+    ],
+    "education": [
+      [
+        "cours formation lecons apprendre ecole",
+        "une formation",
+        {
+          "kind": "list",
+          "items": [
+            "Module 1",
+            "Module 2",
+            "Module 3",
+            "Module 4"
+          ]
+        }
+      ],
+      [
+        "diplome certification examen diplome evaluation",
+        "un diplôme",
+        {
+          "formes": "diplome"
+        }
+      ],
+      [
+        "lecture livre etude bibliotheque documentation",
+        "de l'étude",
+        {
+          "formes": "livre"
+        }
+      ],
+      [
+        "gestion comptabilite chiffres budget previsionnel",
+        "des chiffres",
+        {
+          "formes": "calcul"
+        }
+      ],
+      [
+        "formation en ligne e-learning ordinateur distanciel",
+        "du e-learning",
+        {
+          "formes": "ordinateur"
+        }
+      ],
+      [
+        "mobile application smartphone ios android",
+        "une application mobile",
+        {
+          "formes": "smartphone"
+        }
+      ],
+      [
+        "logiciel saas outil informatique programme",
+        "un logiciel",
+        {
+          "formes": "ordinateur"
+        }
+      ],
+      [
+        "parcours modules programme cursus modules",
+        "un parcours",
+        {
+          "kind": "list",
+          "items": [
+            "Bases",
+            "Pratique",
+            "Maîtrise"
+          ]
+        }
+      ]
+    ],
+    "marketing": [
+      [
+        "publicite ads campagne sponsored budget pub",
+        "une campagne",
+        {
+          "kind": "icon",
+          "name": "rocket"
+        }
+      ],
+      [
+        "seo referencement naturel google mots-cles requetes",
+        "le référencement",
+        {
+          "kind": "icon",
+          "name": "search"
+        }
+      ],
+      [
+        "traffic visites visiteurs sessions audience",
+        "du trafic",
+        {
+          "kind": "curve",
+          "labels": [
+            "J0",
+            "J90"
+          ]
+        }
+      ],
+      [
+        "conversion vente signature prospect client gagne",
+        "une conversion",
+        {
+          "kind": "icon",
+          "name": "check"
+        }
+      ],
+      [
+        "prospection prospection commercial demarchage relance",
+        "de la prospection",
+        {
+          "kind": "icon",
+          "name": "mail"
+        }
+      ],
+      [
+        "reputation image notoriete branding marque",
+        "une marque",
+        {
+          "kind": "card",
+          "icon": "star",
+          "fill": "white",
+          "lines": [
+            {
+              "t": "Marque",
+              "size": "M"
+            },
+            {
+              "t": "Image",
+              "size": "L",
+              "hl": true
+            }
+          ]
+        }
+      ],
+      [
+        "concurrence competitors rivals marche etude",
+        "la concurrence",
+        {
+          "kind": "compare",
+          "left": {
+            "icon": "cross",
+            "title": "Eux",
+            "sub": "visibles partout"
+          },
+          "right": {
+            "icon": "check",
+            "title": "Vous",
+            "sub": "après la méthode"
+          }
+        }
+      ]
+    ]
+  }
+}
