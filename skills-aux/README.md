@@ -20,6 +20,21 @@ les assets des skills sont des lanceurs vers ces scripts (jamais de copie diverg
 
 Les 5 skills préexistants (cortex-motion-identity, caveman, animation-vocabulary, antislop, frontend-design) sont intacts.
 
+## Compétences de référence externes (dépôts MIT clonés dans /workspace)
+
+| Dépôt | Skills installés (système Mistral) | Usage Cortex |
+|---|---|---|
+| `iart-ai/motion-design-skills` | `motion-design-skills` | principes d'animation, DA, composition 9:16 |
+| `greensock/gsap-skills` | `gsap-skills` | animations web réelles + grammaire de séquençage (transposée) |
+| `iart-ai/data-animation-skills` | `data-animation-skills` | graphiques, compteurs, infographies |
+| `iart-ai/kinetic-typography-skills` | `kinetic-typography-skills` | titres et textes animés |
+| `remotion-dev/skills` | `remotion-agent-skills` | CONDITIONNEL (pipeline Remotion) + licence |
+
+`cortex-skill-orchestrator` coordonne les 17 compétences : inventaire réel
+(`mistral_mcp_list_skills`), sélecteur exécutable testé
+(`skills-aux/orchestrator/selection.py`), mobilisation par phases (création) ou
+ciblée (perfectionnement), contrôle final obligatoire (ÍRIS + typo + continuité).
+
 ## Rapports de référence (promo SEO v3)
 
 - `../quality-reports/promo-seo/rapport_textes.json` — VALIDÉ (24/24 textes, 0 doute, 0 hors zone)
