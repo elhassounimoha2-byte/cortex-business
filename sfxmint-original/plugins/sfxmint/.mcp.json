@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "sfxmint": {
+      "type": "http",
+      "url": "https://sfxmint.com/mcp?ref=claude-plugin",
+      "headers": {
+        "Authorization": "Bearer ${user_config.api_key}"
+      }
+    }
+  }
+}

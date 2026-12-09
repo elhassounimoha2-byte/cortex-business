@@ -1,0 +1,21 @@
+{
+  "name": "iris",
+  "version": "0.2.0",
+  "description": "ÍRIS: reviewer for AI-generated videos. Watches frame by frame, points out defects with the exact second, asks to redo only the bad scenes and learns from every video.",
+  "author": {
+    "name": "Isaque Moutta",
+    "url": "https://github.com/IsaqueMoutta"
+  },
+  "homepage": "https://github.com/HiveControlAgents/iris",
+  "repository": "https://github.com/HiveControlAgents/iris",
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "shorts",
+    "reels",
+    "ai-video",
+    "review",
+    "qa",
+    "ffmpeg"
+  ]
+}

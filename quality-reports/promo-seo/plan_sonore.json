@@ -1,0 +1,501 @@
+{
+ "evenements": [
+  {
+   "t_s": 0.45,
+   "type": "apparition",
+   "description": "entrée du texte « Ton site existe. »",
+   "scene": 1,
+   "source": "roteiro"
+  },
+  {
+   "t_s": 2.95,
+   "type": "transition",
+   "description": "halo transition scène 1 -> 2",
+   "scene": 1,
+   "source": "roteiro"
+  },
+  {
+   "t_s": 5.25,
+   "type": "apparition",
+   "description": "pop de la carte résultats Google",
+   "scene": 2,
+   "source": "roteiro"
+  },
+  {
+   "t_s": 7.35,
+   "type": "transition",
+   "description": "halo transition scène 2 -> 3",
+   "scene": 2,
+   "source": "roteiro"
+  },
+  {
+   "t_s": 11.35,
+   "type": "transition",
+   "description": "halo transition scène 3 -> 4",
+   "scene": 3,
+   "source": "roteiro"
+  },
+  {
+   "t_s": 12.1,
+   "type": "transition",
+   "description": "halo vers la méthode (étape par étape)",
+   "scene": 4,
+   "source": "roteiro"
+  },
+  {
+   "t_s": 15.15,
+   "type": "transition",
+   "description": "halo transition scène 4 -> 5",
+   "scene": 4,
+   "source": "roteiro"
+  },
+  {
+   "t_s": 17.75,
+   "type": "apparition",
+   "description": "pop carte mots-clés + barres",
+   "scene": 5,
+   "source": "roteiro"
+  },
+  {
+   "t_s": 19.55,
+   "type": "transition",
+   "description": "halo transition scène 5 -> 6",
+   "scene": 5,
+   "source": "roteiro"
+  },
+  {
+   "t_s": 21.85,
+   "type": "apparition",
+   "description": "pop carte « QUESTION »",
+   "scene": 6,
+   "source": "roteiro"
+  },
+  {
+   "t_s": 23.55,
+   "type": "transition",
+   "description": "halo transition scène 6 -> 7",
+   "scene": 6,
+   "source": "roteiro"
+  },
+  {
+   "t_s": 26.300000000000004,
+   "type": "glissement",
+   "description": "tracé progressif de la courbe de progression",
+   "scene": 7,
+   "source": "roteiro"
+  },
+  {
+   "t_s": 27.95,
+   "type": "transition",
+   "description": "halo transition scène 7 -> 8",
+   "scene": 7,
+   "source": "roteiro"
+  },
+  {
+   "t_s": 29.6,
+   "type": "validation",
+   "description": "« Ton site apparaît. » — mot-clé validé",
+   "scene": 8,
+   "source": "roteiro"
+  },
+  {
+   "t_s": 31.75,
+   "type": "transition",
+   "description": "halo transition scène 8 -> 9",
+   "scene": 8,
+   "source": "roteiro"
+  },
+  {
+   "t_s": 32.5,
+   "type": "transition",
+   "description": "halo vers la présentation de la formation",
+   "scene": 9,
+   "source": "roteiro"
+  },
+  {
+   "t_s": 36.15,
+   "type": "transition",
+   "description": "halo transition scène 9 -> 10",
+   "scene": 9,
+   "source": "roteiro"
+  },
+  {
+   "t_s": 37.0,
+   "type": "apparition",
+   "description": "carte finale CTA Le Cortex Business",
+   "scene": 10,
+   "source": "roteiro"
+  },
+  {
+   "t_s": 39.4,
+   "type": "validation",
+   "description": "branding final site + Instagram",
+   "scene": 10,
+   "source": "roteiro"
+  }
+ ],
+ "plan": [
+  {
+   "t_s": 0.45,
+   "type": "apparition",
+   "description": "entrée du texte « Ton site existe. »",
+   "scene": 1,
+   "source": "roteiro",
+   "statut": "PROPOSE",
+   "slug": "ui-click-08",
+   "titre": "Soft Pop UI Element Appear 02",
+   "mp3_ecoute": "https://sfxmint.com/dl/ui-element-appear-02.mp3",
+   "wav_url": "https://sfxmint.com/dl/ui-click-08.wav",
+   "license": "CC0",
+   "alternatives": [
+    "ui-pop-68",
+    "checkmark-02"
+   ],
+   "gain_db": -10.0,
+   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
+  },
+  {
+   "t_s": 2.95,
+   "type": "transition",
+   "description": "halo transition scène 1 -> 2",
+   "scene": 1,
+   "source": "roteiro",
+   "statut": "PROPOSE",
+   "slug": "short-video-whoosh-04",
+   "titre": "Short Video Swoosh 01",
+   "mp3_ecoute": "https://sfxmint.com/dl/short-video-swoosh-01.mp3",
+   "wav_url": "https://sfxmint.com/dl/short-video-whoosh-04.wav",
+   "license": "CC0",
+   "alternatives": [
+    "water-whoosh-02",
+    "enemy-encounter-07"
+   ],
+   "gain_db": -12.0,
+   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
+  },
+  {
+   "t_s": 5.25,
+   "type": "apparition",
+   "description": "pop de la carte résultats Google",
+   "scene": 2,
+   "source": "roteiro",
+   "statut": "PROPOSE",
+   "slug": "ui-click-08",
+   "titre": "Soft Menu Pop 68",
+   "mp3_ecoute": "https://sfxmint.com/dl/ui-pop-68.mp3",
+   "wav_url": "https://sfxmint.com/dl/ui-click-08.wav",
+   "license": "CC0",
+   "alternatives": [
+    "ui-pop-68",
+    "checkmark-02"
+   ],
+   "gain_db": -10.0,
+   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
+  },
+  {
+   "t_s": 7.35,
+   "type": "transition",
+   "description": "halo transition scène 2 -> 3",
+   "scene": 2,
+   "source": "roteiro",
+   "statut": "PROPOSE",
+   "slug": "short-video-whoosh-04",
+   "titre": "Rain Gust Water Whoosh 02",
+   "mp3_ecoute": "https://sfxmint.com/dl/water-whoosh-02.mp3",
+   "wav_url": "https://sfxmint.com/dl/short-video-whoosh-04.wav",
+   "license": "CC0",
+   "alternatives": [
+    "water-whoosh-02",
+    "enemy-encounter-07"
+   ],
+   "gain_db": -12.0,
+   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
+  },
+  {
+   "t_s": 11.35,
+   "type": "transition",
+   "description": "halo transition scène 3 -> 4",
+   "scene": 3,
+   "source": "roteiro",
+   "statut": "PROPOSE",
+   "slug": "short-video-whoosh-04",
+   "titre": "Soft Air Whoosh Transition 44",
+   "mp3_ecoute": "https://sfxmint.com/dl/transition-whoosh-44.mp3",
+   "wav_url": "https://sfxmint.com/dl/short-video-whoosh-04.wav",
+   "license": "CC0",
+   "alternatives": [
+    "enemy-encounter-07",
+    "transition-whoosh-44"
+   ],
+   "gain_db": -12.0,
+   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
+  },
+  {
+   "t_s": 12.1,
+   "type": "transition",
+   "description": "halo vers la méthode (étape par étape)",
+   "scene": 4,
+   "source": "roteiro",
+   "statut": "PROPOSE",
+   "slug": "short-video-whoosh-04",
+   "titre": "Short Video Whoosh 03",
+   "mp3_ecoute": "https://sfxmint.com/dl/short-video-whoosh-03.mp3",
+   "wav_url": "https://sfxmint.com/dl/short-video-whoosh-04.wav",
+   "license": "CC0",
+   "alternatives": [
+    "water-whoosh-02",
+    "enemy-encounter-07"
+   ],
+   "gain_db": -12.0,
+   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
+  },
+  {
+   "t_s": 15.15,
+   "type": "transition",
+   "description": "halo transition scène 4 -> 5",
+   "scene": 4,
+   "source": "roteiro",
+   "statut": "PROPOSE",
+   "slug": "short-video-whoosh-04",
+   "titre": "Short Video Swoosh 01",
+   "mp3_ecoute": "https://sfxmint.com/dl/short-video-swoosh-01.mp3",
+   "wav_url": "https://sfxmint.com/dl/short-video-whoosh-04.wav",
+   "license": "CC0",
+   "alternatives": [
+    "water-whoosh-02",
+    "enemy-encounter-07"
+   ],
+   "gain_db": -12.0,
+   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
+  },
+  {
+   "t_s": 17.75,
+   "type": "apparition",
+   "description": "pop carte mots-clés + barres",
+   "scene": 5,
+   "source": "roteiro",
+   "statut": "PROPOSE",
+   "slug": "ui-click-08",
+   "titre": "Small Pop Checkmark 02",
+   "mp3_ecoute": "https://sfxmint.com/dl/checkmark-02.mp3",
+   "wav_url": "https://sfxmint.com/dl/ui-click-08.wav",
+   "license": "CC0",
+   "alternatives": [
+    "ui-pop-68",
+    "checkmark-02"
+   ],
+   "gain_db": -10.0,
+   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
+  },
+  {
+   "t_s": 19.55,
+   "type": "transition",
+   "description": "halo transition scène 5 -> 6",
+   "scene": 5,
+   "source": "roteiro",
+   "statut": "PROPOSE",
+   "slug": "short-video-whoosh-04",
+   "titre": "Short Video Swoosh 01",
+   "mp3_ecoute": "https://sfxmint.com/dl/short-video-swoosh-01.mp3",
+   "wav_url": "https://sfxmint.com/dl/short-video-whoosh-04.wav",
+   "license": "CC0",
+   "alternatives": [
+    "water-whoosh-02",
+    "enemy-encounter-07"
+   ],
+   "gain_db": -12.0,
+   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
+  },
+  {
+   "t_s": 21.85,
+   "type": "apparition",
+   "description": "pop carte « QUESTION »",
+   "scene": 6,
+   "source": "roteiro",
+   "statut": "PROPOSE",
+   "slug": "ui-click-08",
+   "titre": "One Star Star Rating 10",
+   "mp3_ecoute": "https://sfxmint.com/dl/star-rating-10.mp3",
+   "wav_url": "https://sfxmint.com/dl/ui-click-08.wav",
+   "license": "CC0",
+   "alternatives": [
+    "ui-pop-68",
+    "checkmark-02"
+   ],
+   "gain_db": -10.0,
+   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
+  },
+  {
+   "t_s": 23.55,
+   "type": "transition",
+   "description": "halo transition scène 6 -> 7",
+   "scene": 6,
+   "source": "roteiro",
+   "statut": "PROPOSE",
+   "slug": "short-video-whoosh-04",
+   "titre": "Rain Gust Water Whoosh 02",
+   "mp3_ecoute": "https://sfxmint.com/dl/water-whoosh-02.mp3",
+   "wav_url": "https://sfxmint.com/dl/short-video-whoosh-04.wav",
+   "license": "CC0",
+   "alternatives": [
+    "water-whoosh-02",
+    "enemy-encounter-07"
+   ],
+   "gain_db": -12.0,
+   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
+  },
+  {
+   "t_s": 26.300000000000004,
+   "type": "glissement",
+   "description": "tracé progressif de la courbe de progression",
+   "scene": 7,
+   "source": "roteiro",
+   "statut": "PROPOSE",
+   "slug": "logo-reveal-03",
+   "titre": "Keycard Swipe Access Granted 01",
+   "mp3_ecoute": "https://sfxmint.com/dl/access-granted-01.mp3",
+   "wav_url": "https://sfxmint.com/dl/logo-reveal-03.wav",
+   "license": "CC0",
+   "alternatives": [
+    "eraser-08",
+    "ui-swipe-05"
+   ],
+   "gain_db": -14.0,
+   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
+  },
+  {
+   "t_s": 27.95,
+   "type": "transition",
+   "description": "halo transition scène 7 -> 8",
+   "scene": 7,
+   "source": "roteiro",
+   "statut": "PROPOSE",
+   "slug": "short-video-whoosh-04",
+   "titre": "Battle Swoosh Enemy Encounter 07",
+   "mp3_ecoute": "https://sfxmint.com/dl/enemy-encounter-07.mp3",
+   "wav_url": "https://sfxmint.com/dl/short-video-whoosh-04.wav",
+   "license": "CC0",
+   "alternatives": [
+    "water-whoosh-02",
+    "enemy-encounter-07"
+   ],
+   "gain_db": -12.0,
+   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
+  },
+  {
+   "t_s": 29.6,
+   "type": "validation",
+   "description": "« Ton site apparaît. » — mot-clé validé",
+   "scene": 8,
+   "source": "roteiro",
+   "statut": "PROPOSE",
+   "slug": "feedback-success-51",
+   "titre": "Success Chime Checkmark 03",
+   "mp3_ecoute": "https://sfxmint.com/dl/checkmark-03.mp3",
+   "wav_url": "https://sfxmint.com/dl/feedback-success-51.wav",
+   "license": "CC0",
+   "alternatives": [
+    "feedback-success-01",
+    "xylophone-note-04"
+   ],
+   "gain_db": -9.0,
+   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
+  },
+  {
+   "t_s": 31.75,
+   "type": "transition",
+   "description": "halo transition scène 8 -> 9",
+   "scene": 8,
+   "source": "roteiro",
+   "statut": "PROPOSE",
+   "slug": "short-video-whoosh-04",
+   "titre": "Soft Air Whoosh Transition 44",
+   "mp3_ecoute": "https://sfxmint.com/dl/transition-whoosh-44.mp3",
+   "wav_url": "https://sfxmint.com/dl/short-video-whoosh-04.wav",
+   "license": "CC0",
+   "alternatives": [
+    "water-whoosh-02",
+    "enemy-encounter-07"
+   ],
+   "gain_db": -12.0,
+   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
+  },
+  {
+   "t_s": 32.5,
+   "type": "transition",
+   "description": "halo vers la présentation de la formation",
+   "scene": 9,
+   "source": "roteiro",
+   "statut": "PROPOSE",
+   "slug": "short-video-whoosh-04",
+   "titre": "Rain Gust Water Whoosh 02",
+   "mp3_ecoute": "https://sfxmint.com/dl/water-whoosh-02.mp3",
+   "wav_url": "https://sfxmint.com/dl/short-video-whoosh-04.wav",
+   "license": "CC0",
+   "alternatives": [
+    "water-whoosh-02",
+    "enemy-encounter-07"
+   ],
+   "gain_db": -12.0,
+   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
+  },
+  {
+   "t_s": 36.15,
+   "type": "transition",
+   "description": "halo transition scène 9 -> 10",
+   "scene": 9,
+   "source": "roteiro",
+   "statut": "PROPOSE",
+   "slug": "short-video-whoosh-04",
+   "titre": "Soft Air Whoosh Transition 44",
+   "mp3_ecoute": "https://sfxmint.com/dl/transition-whoosh-44.mp3",
+   "wav_url": "https://sfxmint.com/dl/short-video-whoosh-04.wav",
+   "license": "CC0",
+   "alternatives": [
+    "enemy-encounter-07",
+    "transition-whoosh-44"
+   ],
+   "gain_db": -12.0,
+   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
+  },
+  {
+   "t_s": 37.0,
+   "type": "apparition",
+   "description": "carte finale CTA Le Cortex Business",
+   "scene": 10,
+   "source": "roteiro",
+   "statut": "PROPOSE",
+   "slug": "ui-click-08",
+   "titre": "Smoke Puff Summon Spell 08",
+   "mp3_ecoute": "https://sfxmint.com/dl/summon-spell-08.mp3",
+   "wav_url": "https://sfxmint.com/dl/ui-click-08.wav",
+   "license": "CC0",
+   "alternatives": [
+    "ui-pop-68",
+    "checkmark-02"
+   ],
+   "gain_db": -10.0,
+   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
+  },
+  {
+   "t_s": 39.4,
+   "type": "validation",
+   "description": "branding final site + Instagram",
+   "scene": 10,
+   "source": "roteiro",
+   "statut": "PROPOSE",
+   "slug": "feedback-success-51",
+   "titre": "Soft Rewarding Success Chime 01",
+   "mp3_ecoute": "https://sfxmint.com/dl/feedback-success-01.mp3",
+   "wav_url": "https://sfxmint.com/dl/feedback-success-51.wav",
+   "license": "CC0",
+   "alternatives": [
+    "feedback-success-01",
+    "xylophone-note-04"
+   ],
+   "gain_db": -9.0,
+   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
+  }
+ ],
+ "violations": []
+}
