@@ -33,7 +33,7 @@ une ajout de son directement dans l'appli de publication si souhaité).
 - Illustrations : entrée par échelle + fondu ; **flottement continu** de chaque carte (mouvement lent sinusoïdal).
 - Grandes formes de fond : dérive lente permanente (parallaxe douce).
 - Graphiques : tracé progressif avec zone turquoise, grille discrète, curseur au bout de la courbe.
-- Transitions : halo circulaire 0,7 s (disque `#DAF1F1`, fin contour navy) + micro-zoom de sortie/entrée de scène.
+- Transitions : halo circulaire 0,7 s (cercle fin et vide navy qui s'étend, puis remplissage progressif `#DAF1F1`) + micro-zoom de sortie/entrée de scène.
 
 ## Textes
 Tutoiement, phrases courtes, aucun chiffre inventé, liens réels uniquement
