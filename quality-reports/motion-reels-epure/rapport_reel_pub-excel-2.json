@@ -3,14 +3,14 @@
   "erreurs": [],
   "frames": 888,
   "duree_attendue_s": 29.6,
-  "poses_sonores": 30,
-  "normalisation_boost_db": 2.5,
+  "poses_sonores": 32,
+  "normalisation_boost_db": 1.6,
   "video": "video/cortex-business-pub-excel-2-9x16.mp4",
   "mp3": "video/cortex-business-pub-excel-2-sfx.mp3",
   "duree_reelle_s": 29.61,
   "mesures_audio": {
-    "lufs_integre": -24.8,
-    "pic_dbfs": -6.1,
+    "lufs_integre": -25.8,
+    "pic_dbfs": -5.9,
     "sans_saturation": true
   },
   "scan_frames": {

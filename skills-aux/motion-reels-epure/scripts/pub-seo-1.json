@@ -24,7 +24,7 @@
    ],
    "visual": {
     "kind": "icon",
-    "formes": "ordinateur"
+    "name": "eyeoff"
    },
    "pulse": true
   },
@@ -90,7 +90,7 @@
     }
    ],
    "visual": {
-    "kind": "bars",
+    "kind": "bars3d",
     "items": [
      {
       "label": "Pub",
@@ -161,12 +161,23 @@
     }
    ],
    "visual": {
-    "kind": "curve",
-    "labels": [
-     "jour 0",
-     "jour 90"
+    "kind": "rank",
+    "items": [
+     {
+      "t": "Concurrent A"
+     },
+     {
+      "t": "Concurrent B"
+     },
+     {
+      "t": "Ton site",
+      "badge": "1"
+     },
+     {
+      "t": "Concurrent C"
+     }
     ],
-    "tag": "Search Console"
+    "highlight": 2
    }
   },
   {

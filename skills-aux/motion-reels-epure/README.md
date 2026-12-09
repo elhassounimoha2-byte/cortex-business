@@ -65,6 +65,15 @@ Règle inscrite dans le skill (v6, avec marque `CORTEX`/`BUSINESS` et accent `#9
 - `vis_bars` : axes fléchés + lignes de grille ; croissance toujours décalée par barre.
 - Halo `pale2` derrière chaque icône `vis_icon`.
 
+## v10 — bibliothèque étendue + 3D
+
+- **63 icônes** (42 nouvelles) : globe, eyeoff, page, checklist, cursor, link, sitemap, robot, pin, compass, trend, ladder, flag, seed, pie, filter, funnel, sigma, fx, table, clipboard, gear, mouse, pen, medal, badge, coins, wallet, receipt, hourglass, stopwatch, camera, mic, film, headset, userplus, users, handshake, thumbsup, layers, orbit, branch.
+- **12 nouveaux VIS 3D** (extrusion par faces ombrées `#1C2736`/`#2E3E55` côté navy, `#C4F2EB`/`#6FC9BC` côté accent) : `bars3d` (barres extrudées), `podium` (marches + vainqueur), `donut` (anneau % + légende), `timeline` (frise de jalons), `funnel` (entonnoir 3 étages), `rank` (classement où « Ton site » grimpe en 1er), `browser3d` (fenêtre navigateur extrudée), `phone` (smartphone + notifications), `ring` (jauge circulaire), `gauge` (compteur à aiguille), `network` (arbre de nœuds), `notif` (pile de notifications).
+- **Entrées « flip » 3D** : `enter3d` — la carte s'ouvre en largeur (kx 0,15 → 1 avec overshoot) ; appliqué à `card`, `compare`, `curve`, grille SERP/tableur, `browser3d`, `phone`.
+- **Audit de variété** : `quality-reports/motion-reels-epure/audit_variete.py` — alerte si un kind > 2 par vidéo (icônes tolérées jusqu'à 4 si toutes différentes), icône > 2, ou même kind sur 2 scènes consécutives.
+- `audit_typo.py` étendu aux 12 nouveaux VIS (zones texte internes + bbox pour les chevauchements).
+- Visuels redistribués dans les 9 pubs : zéro répétition par vidéo, chaque scène illustrée par la représentation la plus parlante.
+
 ## Position dans le système
 
 - Style cohérent avec la référence propriétaire : fond #FEFEFE, navy #0B121F, accent #9AE6DC, Inter, logo `CORTEX` + pilule `BUSINESS` en haut à gauche, 1080×1920 @30 i/s.

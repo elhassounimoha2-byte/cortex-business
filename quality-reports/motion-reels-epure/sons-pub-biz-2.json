@@ -60,14 +60,6 @@
       "gain_db": -9.0
     },
     {
-      "t_s": 6.6,
-      "slug": "pop-5",
-      "type_evenement": "apparition",
-      "description": "visuel icon",
-      "scene": 3,
-      "gain_db": -10.0
-    },
-    {
       "t_s": 6.82,
       "slug": "tick-5",
       "type_evenement": "apparition",
@@ -85,7 +77,7 @@
     },
     {
       "t_s": 9.8,
-      "slug": "pop-2",
+      "slug": "pop-1",
       "type_evenement": "apparition",
       "description": "visuel icon",
       "scene": 4,
@@ -125,7 +117,7 @@
     },
     {
       "t_s": 13.65,
-      "slug": "pop-3",
+      "slug": "pop-2",
       "type_evenement": "surlignage",
       "description": "surligneur « un système »",
       "scene": 5,
@@ -149,7 +141,7 @@
     },
     {
       "t_s": 16.6,
-      "slug": "pop-5",
+      "slug": "pop-4",
       "type_evenement": "apparition",
       "description": "visuel crowd",
       "scene": 6,
@@ -173,7 +165,7 @@
     },
     {
       "t_s": 20.0,
-      "slug": "pop-2",
+      "slug": "pop-1",
       "type_evenement": "apparition",
       "description": "visuel icon",
       "scene": 7,
@@ -229,7 +221,7 @@
     },
     {
       "t_s": 25.2,
-      "slug": "pop-3",
+      "slug": "pop-2",
       "type_evenement": "apparition",
       "description": "bloc instagram",
       "scene": 8,

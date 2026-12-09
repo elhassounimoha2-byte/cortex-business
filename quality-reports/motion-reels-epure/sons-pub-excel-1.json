@@ -84,10 +84,10 @@
       "gain_db": -9.0
     },
     {
-      "t_s": 10.0,
+      "t_s": 10.05,
       "slug": "pop-3",
       "type_evenement": "apparition",
-      "description": "visuel icon",
+      "description": "carte counter",
       "scene": 4,
       "gain_db": -10.0
     },

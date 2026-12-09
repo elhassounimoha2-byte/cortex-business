@@ -65,6 +65,32 @@ def vis_bbox(v):
         return (-390, -e, 390, e)
     if k == "compare":
         return (-460, -280, 460, 280)
+    if k == "bars3d":
+        return (-460, -290, 460, 400)
+    if k == "podium":
+        return (-460, -340, 460, 400)
+    if k == "donut":
+        return (-240, -240, 440, 340)
+    if k == "timeline":
+        return (-460, -120, 460, 120)
+    if k == "funnel":
+        return (-300, -310, 300, 330)
+    if k == "rank":
+        n = min(len(v.get("items") or []), 4)
+        e = (n * 170 - 115) / 2 + 10
+        return (-430, -e, 430, e)
+    if k == "browser3d":
+        return (-380, -300, 380, 400)
+    if k == "phone":
+        return (-330, -345, 450, 345)
+    if k == "ring":
+        return (-300, -300, 300, 340)
+    if k == "gauge":
+        return (-310, -170, 310, 340)
+    if k == "network":
+        return (-380, -310, 380, 300)
+    if k == "notif":
+        return (-430, -260, 450, 300)
     return None
 
 
@@ -154,6 +180,107 @@ def audit_vis(tag, v, issues):
             f = shrink(x.get("t", ""), sz, wt, 540)
             if f < 0.82:
                 issues.append(f"{tag}: ligne carte réduite x{f:.2f} « {x.get('t','')} »")
+    elif k == "bars3d":
+        it = (v.get("items") or [])[:4]
+        gap = 230 if len(it) > 2 else 300
+        for d in it:
+            f = shrink(d.get("label", ""), 46, 700, gap - 40)
+            if f < 0.82:
+                issues.append(f"{tag}: label barre3d réduit x{f:.2f} « {d.get('label','')} »")
+            if d.get("display"):
+                f = shrink(d["display"], 44, 800, gap - 40)
+                if f < 0.82:
+                    issues.append(f"{tag}: valeur barre3d réduite x{f:.2f} « {d['display']} »")
+    elif k == "podium":
+        for t in (v.get("labels") or [])[:3]:
+            if len(str(t)) > 3:
+                issues.append(f"{tag}: label podium trop long « {t} »")
+    elif k == "donut":
+        if v.get("label"):
+            f = shrink(v["label"], 44, 700, 300)
+            if f < 0.82:
+                issues.append(f"{tag}: label donut réduit x{f:.2f} « {v['label']} »")
+        for t in (v.get("legend") or [])[:2]:
+            f = shrink(t, 38, 700, 200)
+            if f < 0.82:
+                issues.append(f"{tag}: légende donut réduite x{f:.2f} « {t} »")
+    elif k == "timeline":
+        n = min(len(v.get("items") or []), 4)
+        span = 880 / max(n - 1, 1)
+        for d in (v.get("items") or [])[:4]:
+            f = shrink(d.get("t", ""), 40, 700, span * 0.92)
+            if f < 0.82:
+                issues.append(f"{tag}: jalon frise réduit x{f:.2f} « {d.get('t','')} »")
+    elif k == "funnel":
+        for i, d in enumerate((v.get("items") or [])[:3]):
+            bw = 470 - i * 90
+            f = shrink(d.get("t", ""), 46, 700, bw - 80)
+            if f < 0.82:
+                issues.append(f"{tag}: étage entonnoir réduit x{f:.2f} « {d.get('t','')} »")
+            if d.get("display"):
+                f = shrink(d["display"], 36, 700, bw - 80)
+                if f < 0.82:
+                    issues.append(f"{tag}: valeur entonnoir réduite x{f:.2f} « {d['display']} »")
+    elif k == "rank":
+        for d in (v.get("items") or [])[:4]:
+            f = shrink(d.get("t", ""), 46, 700, 600)
+            if f < 0.82:
+                issues.append(f"{tag}: ligne classement réduite x{f:.2f} « {d.get('t','')} »")
+        for d in (v.get("items") or [])[:4]:
+            if d.get("badge"):
+                f = shrink(d["badge"], 32, 800, 110)
+                if f < 0.82:
+                    issues.append(f"{tag}: badge classement réduit x{f:.2f} « {d['badge']} »")
+    elif k == "browser3d":
+        if v.get("url"):
+            f = shrink(v["url"], 30, 600, 500)
+            if f < 0.82:
+                issues.append(f"{tag}: url navigateur réduite x{f:.2f} « {v['url']} »")
+        if v.get("tag"):
+            f = shrink(v["tag"], 64, 800, 980)
+            if f < 0.82:
+                issues.append(f"{tag}: tag navigateur réduit x{f:.2f} « {v['tag']} »")
+    elif k == "phone":
+        for d in (v.get("items") or [])[:3]:
+            f = shrink(d.get("t", ""), 38, 700, 280)
+            if f < 0.82:
+                issues.append(f"{tag}: titre notif téléphone réduit x{f:.2f} « {d.get('t','')} »")
+            if d.get("s"):
+                f = shrink(d["s"], 30, 600, 280)
+                if f < 0.82:
+                    issues.append(f"{tag}: sous-titre notif téléphone réduit x{f:.2f} « {d['s']} »")
+    elif k == "ring":
+        n = len((v.get("prefix") or "") + fmt(v.get("value", 100)) + (v.get("suffix") or "%"))
+        f = shrink("0" * max(n, 3), 130, 800, 380)
+        if f < 0.82:
+            issues.append(f"{tag}: valeur jauge anneau réduite x{f:.2f}")
+        if v.get("label"):
+            f = shrink(v["label"], 44, 700, 380)
+            if f < 0.82:
+                issues.append(f"{tag}: label anneau réduit x{f:.2f} « {v['label']} »")
+    elif k == "gauge":
+        n = len((v.get("prefix") or "") + fmt(v.get("value", 80)) + (v.get("suffix") or ""))
+        f = shrink("0" * max(n, 3), 96, 800, 560)
+        if f < 0.82:
+            issues.append(f"{tag}: valeur compteur réduite x{f:.2f}")
+        if v.get("label"):
+            f = shrink(v["label"], 44, 700, 560)
+            if f < 0.82:
+                issues.append(f"{tag}: label compteur réduit x{f:.2f} « {v['label']} »")
+    elif k == "network":
+        for t in (v.get("labels") or [])[:4]:
+            f = shrink(t, 36, 700, 230)
+            if f < 0.82:
+                issues.append(f"{tag}: label nœud réduit x{f:.2f} « {t} »")
+    elif k == "notif":
+        for d in (v.get("items") or [])[:3]:
+            f = shrink(d.get("t", ""), 42, 700, 340)
+            if f < 0.82:
+                issues.append(f"{tag}: titre notif réduit x{f:.2f} « {d.get('t','')} »")
+            if d.get("s"):
+                f = shrink(d["s"], 34, 600, 340)
+                if f < 0.82:
+                    issues.append(f"{tag}: sous-titre notif réduit x{f:.2f} « {d['s']} »")
 
 
 def audit(path):

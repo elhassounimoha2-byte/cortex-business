@@ -125,7 +125,7 @@
     },
     {
       "t_s": 10.2,
-      "slug": "pop-4",
+      "slug": "pop-3",
       "type_evenement": "apparition",
       "description": "visuel icon",
       "scene": 4,
@@ -149,7 +149,7 @@
     },
     {
       "t_s": 13.65,
-      "slug": "pop-5",
+      "slug": "pop-4",
       "type_evenement": "apparition",
       "description": "carte counter",
       "scene": 5,
@@ -205,7 +205,7 @@
     },
     {
       "t_s": 20.6,
-      "slug": "pop-3",
+      "slug": "pop-2",
       "type_evenement": "apparition",
       "description": "visuel icon",
       "scene": 7,
@@ -253,7 +253,7 @@
     },
     {
       "t_s": 25.8,
-      "slug": "pop-4",
+      "slug": "pop-3",
       "type_evenement": "apparition",
       "description": "bloc instagram",
       "scene": 8,

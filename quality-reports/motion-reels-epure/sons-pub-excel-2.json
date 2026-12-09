@@ -36,12 +36,52 @@
       "gain_db": -9.0
     },
     {
-      "t_s": 3.4,
-      "slug": "pop-3",
+      "t_s": 3.5,
+      "slug": "tick-4",
       "type_evenement": "apparition",
-      "description": "visuel icon",
+      "description": "case 1",
       "scene": 2,
-      "gain_db": -10.0
+      "gain_db": -12.0
+    },
+    {
+      "t_s": 3.68,
+      "slug": "tick-5",
+      "type_evenement": "apparition",
+      "description": "case 2",
+      "scene": 2,
+      "gain_db": -12.0
+    },
+    {
+      "t_s": 3.86,
+      "slug": "tick-6",
+      "type_evenement": "apparition",
+      "description": "case 3",
+      "scene": 2,
+      "gain_db": -12.0
+    },
+    {
+      "t_s": 4.04,
+      "slug": "tick-7",
+      "type_evenement": "apparition",
+      "description": "case 4",
+      "scene": 2,
+      "gain_db": -12.0
+    },
+    {
+      "t_s": 4.22,
+      "slug": "tick-8",
+      "type_evenement": "apparition",
+      "description": "case 5",
+      "scene": 2,
+      "gain_db": -12.0
+    },
+    {
+      "t_s": 4.4,
+      "slug": "tick-9",
+      "type_evenement": "apparition",
+      "description": "case 6",
+      "scene": 2,
+      "gain_db": -12.0
     },
     {
       "t_s": 6.45,
@@ -53,7 +93,7 @@
     },
     {
       "t_s": 6.6,
-      "slug": "pop-4",
+      "slug": "pop-3",
       "type_evenement": "apparition",
       "description": "visuel icon",
       "scene": 3,
@@ -69,7 +109,7 @@
     },
     {
       "t_s": 10.05,
-      "slug": "pop-1",
+      "slug": "pop-5",
       "type_evenement": "apparition",
       "description": "pastille 1",
       "scene": 4,
@@ -77,7 +117,7 @@
     },
     {
       "t_s": 10.32,
-      "slug": "tick-6",
+      "slug": "tick-12",
       "type_evenement": "apparition",
       "description": "texte « pas à pas. »",
       "scene": 4,
@@ -85,7 +125,7 @@
     },
     {
       "t_s": 10.75,
-      "slug": "pop-3",
+      "slug": "pop-2",
       "type_evenement": "apparition",
       "description": "pastille 3",
       "scene": 4,
@@ -93,7 +133,7 @@
     },
     {
       "t_s": 11.1,
-      "slug": "pop-4",
+      "slug": "pop-3",
       "type_evenement": "apparition",
       "description": "pastille 4",
       "scene": 4,
@@ -109,7 +149,7 @@
     },
     {
       "t_s": 13.2,
-      "slug": "pop-1",
+      "slug": "pop-5",
       "type_evenement": "apparition",
       "description": "visuel icon",
       "scene": 5,
@@ -117,7 +157,7 @@
     },
     {
       "t_s": 13.72,
-      "slug": "tick-8",
+      "slug": "tick-2",
       "type_evenement": "apparition",
       "description": "texte « est corrigé. »",
       "scene": 5,
@@ -132,34 +172,10 @@
       "gain_db": -9.0
     },
     {
-      "t_s": 16.75,
-      "slug": "glide-1",
-      "type_evenement": "glissement",
-      "description": "courbe qui se trace",
-      "scene": 6,
-      "gain_db": -8.0
-    },
-    {
-      "t_s": 16.95,
-      "slug": "pop-2",
-      "type_evenement": "surlignage",
-      "description": "surligneur « zéro »",
-      "scene": 6,
-      "gain_db": -10.0
-    },
-    {
-      "t_s": 17.4,
-      "slug": "tick-11",
+      "t_s": 16.82,
+      "slug": "tick-3",
       "type_evenement": "apparition",
-      "description": "point de courbe 1",
-      "scene": 6,
-      "gain_db": -12.0
-    },
-    {
-      "t_s": 17.9,
-      "slug": "tick-12",
-      "type_evenement": "apparition",
-      "description": "point de courbe 2",
+      "description": "texte « De zéro »",
       "scene": 6,
       "gain_db": -12.0
     },
@@ -173,7 +189,7 @@
     },
     {
       "t_s": 20.2,
-      "slug": "pop-4",
+      "slug": "pop-3",
       "type_evenement": "apparition",
       "description": "visuel icon",
       "scene": 7,
@@ -181,7 +197,7 @@
     },
     {
       "t_s": 20.72,
-      "slug": "tick-2",
+      "slug": "tick-6",
       "type_evenement": "apparition",
       "description": "texte « Maîtriser Excel »",
       "scene": 7,
@@ -189,7 +205,7 @@
     },
     {
       "t_s": 20.85,
-      "slug": "pop-3",
+      "slug": "pop-2",
       "type_evenement": "surlignage",
       "description": "surligneur « texte »",
       "scene": 7,
@@ -197,7 +213,7 @@
     },
     {
       "t_s": 21.02,
-      "slug": "tick-4",
+      "slug": "tick-8",
       "type_evenement": "apparition",
       "description": "texte « 20 chapitres · exercices corri »",
       "scene": 7,
@@ -221,7 +237,7 @@
     },
     {
       "t_s": 24.6,
-      "slug": "tick-5",
+      "slug": "tick-9",
       "type_evenement": "apparition",
       "description": "titre CTA",
       "scene": 8,
@@ -229,7 +245,7 @@
     },
     {
       "t_s": 25.4,
-      "slug": "pop-5",
+      "slug": "pop-4",
       "type_evenement": "apparition",
       "description": "bloc instagram",
       "scene": 8,

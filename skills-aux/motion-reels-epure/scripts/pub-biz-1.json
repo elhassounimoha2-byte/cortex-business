@@ -41,7 +41,7 @@
         }
       ],
       "visual": {
-        "kind": "bars",
+        "kind": "bars3d",
         "items": [
           {
             "label": "Dépensé",
@@ -72,7 +72,7 @@
       ],
       "visual": {
         "kind": "icon",
-        "formes": "euro"
+        "name": "coins"
       }
     },
     {

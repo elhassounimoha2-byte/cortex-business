@@ -100,10 +100,10 @@
       "gain_db": -9.0
     },
     {
-      "t_s": 10.0,
+      "t_s": 10.25,
       "slug": "pop-1",
       "type_evenement": "apparition",
-      "description": "visuel icon",
+      "description": "colonne gauche",
       "scene": 4,
       "gain_db": -10.0
     },
@@ -122,6 +122,14 @@
       "description": "surligneur « mieux »",
       "scene": 4,
       "gain_db": -10.0
+    },
+    {
+      "t_s": 10.8,
+      "slug": "impact-2",
+      "type_evenement": "evenement",
+      "description": "colonne droite",
+      "scene": 4,
+      "gain_db": -6.0
     },
     {
       "t_s": 13.25,
@@ -172,34 +180,10 @@
       "gain_db": -9.0
     },
     {
-      "t_s": 16.95,
-      "slug": "glide-1",
-      "type_evenement": "glissement",
-      "description": "courbe qui se trace",
-      "scene": 6,
-      "gain_db": -8.0
-    },
-    {
       "t_s": 17.32,
       "slug": "tick-2",
       "type_evenement": "apparition",
       "description": "texte « par te montrer. »",
-      "scene": 6,
-      "gain_db": -12.0
-    },
-    {
-      "t_s": 17.6,
-      "slug": "tick-3",
-      "type_evenement": "apparition",
-      "description": "point de courbe 1",
-      "scene": 6,
-      "gain_db": -12.0
-    },
-    {
-      "t_s": 18.1,
-      "slug": "tick-4",
-      "type_evenement": "apparition",
-      "description": "point de courbe 2",
       "scene": 6,
       "gain_db": -12.0
     },
@@ -221,7 +205,7 @@
     },
     {
       "t_s": 20.62,
-      "slug": "tick-6",
+      "slug": "tick-4",
       "type_evenement": "apparition",
       "description": "texte « Référencer son site »",
       "scene": 7,
@@ -229,7 +213,7 @@
     },
     {
       "t_s": 21.22,
-      "slug": "tick-7",
+      "slug": "tick-5",
       "type_evenement": "apparition",
       "description": "texte « sur Google de A à Z »",
       "scene": 7,
@@ -261,7 +245,7 @@
     },
     {
       "t_s": 24.8,
-      "slug": "tick-9",
+      "slug": "tick-7",
       "type_evenement": "apparition",
       "description": "titre CTA",
       "scene": 8,

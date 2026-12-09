@@ -3,13 +3,13 @@
   "erreurs": [],
   "frames": 894,
   "duree_attendue_s": 29.8,
-  "poses_sonores": 32,
+  "poses_sonores": 29,
   "normalisation_boost_db": 2.5,
   "video": "video/cortex-business-pub-biz-3-9x16.mp4",
   "mp3": "video/cortex-business-pub-biz-3-sfx.mp3",
   "duree_reelle_s": 29.8,
   "mesures_audio": {
-    "lufs_integre": -24.8,
+    "lufs_integre": -24.9,
     "pic_dbfs": -5.9,
     "sans_saturation": true
   },

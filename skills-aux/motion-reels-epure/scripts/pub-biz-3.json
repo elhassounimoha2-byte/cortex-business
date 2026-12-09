@@ -118,12 +118,21 @@
         }
       ],
       "visual": {
-        "kind": "curve",
-        "labels": [
-          "0 abonné",
-          "audience"
-        ],
-        "tag": "croissance organique"
+        "kind": "notif",
+        "items": [
+          {
+            "t": "+1 abonné",
+            "s": "il y a 2 min"
+          },
+          {
+            "t": "Commentaire",
+            "s": "« bravo ! »"
+          },
+          {
+            "t": "3 partages",
+            "s": "cette semaine"
+          }
+        ]
       },
       "pulse": true
     },

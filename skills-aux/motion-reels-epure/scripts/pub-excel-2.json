@@ -24,7 +24,7 @@
    ],
    "visual": {
     "kind": "icon",
-    "formes": "euro"
+    "name": "wallet"
    },
    "pulse": true
   },
@@ -38,8 +38,9 @@
     }
    ],
    "visual": {
-    "kind": "icon",
-    "formes": "panier"
+    "kind": "grid",
+    "mode": "table",
+    "highlight": 4
    }
   },
   {
@@ -53,7 +54,7 @@
    ],
    "visual": {
     "kind": "icon",
-    "formes": "colis"
+    "name": "trend"
    }
   },
   {
@@ -114,12 +115,10 @@
     }
    ],
    "visual": {
-    "kind": "curve",
-    "labels": [
-     "débutant",
-     "autonome"
-    ],
-    "tag": "chapitres 1 → 20"
+    "kind": "ring",
+    "value": 100,
+    "suffix": "%",
+    "label": "autonomie"
    },
    "pulse": true
   },

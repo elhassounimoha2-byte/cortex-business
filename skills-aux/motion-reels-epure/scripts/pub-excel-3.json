@@ -64,7 +64,7 @@
       ],
       "visual": {
         "kind": "icon",
-        "formes": "calcul"
+        "name": "fx"
       }
     },
     {
@@ -105,7 +105,7 @@
       ],
       "visual": {
         "kind": "icon",
-        "name": "trophy"
+        "name": "medal"
       }
     },
     {

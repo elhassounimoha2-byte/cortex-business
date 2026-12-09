@@ -57,8 +57,21 @@
         }
       ],
       "visual": {
-        "kind": "icon",
-        "formes": "livre"
+        "kind": "timeline",
+        "items": [
+          {
+            "t": "Accroche"
+          },
+          {
+            "t": "Histoire"
+          },
+          {
+            "t": "Démonstration"
+          },
+          {
+            "t": "CTA"
+          }
+        ]
       }
     },
     {
@@ -77,8 +90,7 @@
       ],
       "visual": {
         "kind": "icon",
-        "name": "photo",
-        "formes": "photo"
+        "name": "camera"
       }
     },
     {

@@ -439,6 +439,48 @@ ICONS = {
     "mail": [["rect", -185, -125, 370, 250, 30, "white", 18], ["path", "M-170 -105 L0 30 L170 -105", "none", 18], ["circle", 150, -115, 42, "accent", 12]],
     "magnet": [["path", "M-140 -150 L-140 20 C-140 210 140 210 140 20 L140 -150 L60 -150 L60 20 C60 100 -60 100 -60 20 L-60 -150 Z", "dark", 12], ["rect", -140, -175, 80, 60, 8, "accent", 12], ["rect", 60, -175, 80, 60, 8, "accent", 12], ["path", "M178 -70 C235 0 235 80 178 150", "none", 12], ["path", "M-178 -70 C-235 0 -235 80 -178 150", "none", 12]],
     "trophy": [["path", "M-95 -140 C-190 -140 -170 -10 -80 -10 M95 -140 C190 -140 170 -10 80 -10", "none", 20], ["path", "M-100 -170 L100 -170 L90 -20 C70 70 -70 70 -90 -20 Z", "accent", 18], ["path", "M0 -140 L13 -112 L44 -108 L21 -87 L26 -57 L0 -71 L-26 -57 L-21 -87 L-44 -108 L-13 -112 Z", "white", 0], ["rect", -18, 55, 36, 70, 6, "dark", 0], ["rect", -90, 125, 180, 50, 16, "dark", 0], ["rect", -72, 138, 144, 11, 5, "accent", 0], ["path", "M150 -170 L172 -192 M172 -170 L150 -192 M-150 -170 L-172 -192 M-172 -170 L-150 -192", "none", 12]],
+    "globe": [["circle", 0, 0, 170, "white", 20], ["path", "M0 -170 C90 -115 90 115 0 170 C-90 115 -90 -115 0 -170 Z", "none", 14], ["path", "M-170 0 C-90 55 90 55 170 0 M-146 -86 C-60 -48 60 -48 146 -86 M-146 86 C-60 48 60 48 146 86", "none", 12], ["circle", 62, -62, 26, "accent", 0], ["circle", -74, 58, 20, "accent", 0]],
+    "eyeoff": [["path", "M-185 0 C-100 -125 100 -125 185 0 C100 125 -100 125 -185 0 Z", "white", 20], ["circle", 0, 0, 62, "accent", 0], ["circle", 0, 0, 24, "dark", 0], ["path", "M-155 150 L155 -150", "none", 24]],
+    "page": [["rect", -135, -185, 270, 370, 30, "white", 18], ["path", "M135 -185 L135 -100 L50 -185 Z", "dark", 0], ["path", "M-85 -40 L85 -40 M-85 30 L85 30 M-85 100 L15 100", "none", 14], ["circle", 95, 120, 40, "accent", 10]],
+    "checklist": [["rect", -140, -185, 280, 370, 32, "white", 18], ["rect", -62, -212, 124, 54, 16, "dark", 0], ["rect", -100, -120, 52, 52, 12, "accent", 0], ["path", "M-90 -94 L-76 -80 L-52 -108", "none", 10], ["path", "M-20 -94 L95 -94", "none", 14], ["rect", -100, -20, 52, 52, 12, "pale", 0], ["path", "M-20 6 L95 6", "none", 14]],
+    "cursor": [["path", "M-75 -185 L115 45 L25 55 L75 165 L15 188 L-35 80 L-75 135 Z", "accent", 14], ["circle", 138, -128, 12, "dark", 0], ["path", "M160 -180 L178 -198 M105 -204 L98 -226 M185 -118 L210 -122", "none", 12]],
+    "link": [["path", "M-45 -60 L-125 -60 C-200 -60 -200 60 -125 60 L-45 60", "none", 22], ["path", "M45 -60 L125 -60 C200 -60 200 60 125 60 L45 60", "none", 22], ["rect", -70, -20, 140, 40, 20, "accent", 0]],
+    "sitemap": [["rect", -70, -195, 140, 95, 20, "accent", 0], ["path", "M0 -100 L0 -55 M-115 -55 L115 -55 M-115 -55 L-115 -15 M115 -55 L115 -15", "none", 14], ["rect", -185, -15, 140, 95, 18, "white", 16], ["rect", 45, -15, 140, 95, 18, "white", 16]],
+    "robot": [["path", "M0 -105 L0 -165", "none", 14], ["circle", 0, -185, 20, "accent", 0], ["rect", -165, -105, 330, 250, 42, "white", 18], ["circle", -75, -5, 32, "dark", 0], ["circle", 75, -5, 32, "accent", 0], ["rect", -85, 80, 170, 28, 14, "pale", 0]],
+    "pin": [["path", "M0 185 C-55 95 -150 45 -150 -45 C-150 -160 150 -160 150 -45 C150 45 55 95 0 185 Z", "accent", 16], ["circle", 0, -45, 58, "white", 0], ["ellipse", 0, 208, 120, 22, "pale"]],
+    "compass": [["circle", 0, 0, 180, "white", 20], ["path", "M110 -110 L23 23 L-23 -23 Z", "accent", 0], ["path", "M-110 110 L23 23 L-23 -23 Z", "dark", 0], ["circle", 0, 0, 16, "white", 0]],
+    "trend": [["rect", -185, -145, 370, 310, 32, "white", 18], ["path", "M-135 115 L-55 15 L15 55 L140 -75", "none", 20], ["path", "M62 -78 L145 -78 L145 5", "none", 18], ["circle", -55, 15, 12, "accent", 0], ["circle", 15, 55, 12, "accent", 0]],
+    "ladder": [["path", "M-112 -190 L-68 190 M112 -190 L68 190", "none", 22], ["path", "M-104 -125 L104 -125 M-97 -45 L97 -45 M-90 35 L90 35 M-83 115 L83 115", "none", 18]],
+    "flag": [["path", "M-115 -195 L-115 195", "none", 22], ["path", "M-115 -170 C-35 -205 65 -135 150 -170 L150 -25 C65 10 -35 -60 -115 -25 Z", "accent", 14], ["ellipse", 0, 205, 110, 20, "pale"]],
+    "seed": [["path", "M0 -30 C0 -140 85 -195 145 -150 C155 -60 65 -15 0 -30 Z", "accent", 14], ["path", "M0 -30 C0 -95 -15 -140 -45 -175", "none", 16], ["path", "M-170 175 C-170 85 170 85 170 175 Z", "dark", 0]],
+    "pie": [["path", "M-24 24 L-24 -146 C70 -146 146 -70 146 24 C146 118 70 194 -24 194 C-118 194 -194 118 -194 24 Z", "white", 18], ["path", "M24 -24 L24 -172 C118 -172 194 -96 194 -24 Z", "accent", 12]],
+    "filter": [["path", "M-175 -110 L175 -110 M-175 0 L175 0 M-175 110 L175 110", "none", 18], ["circle", 60, -110, 34, "accent", 12], ["circle", -60, 0, 34, "accent", 12], ["circle", 90, 110, 34, "accent", 12]],
+    "funnel": [["path", "M-175 -175 L175 -175 L55 15 L55 130 L-55 175 L-55 15 Z", "accent", 14], ["path", "M-135 -125 L135 -125", "none", 12], ["circle", 0, 205, 16, "dark", 0]],
+    "sigma": [["path", "M115 -160 L-115 -160 L15 0 L-115 160 L115 160", "none", 28]],
+    "fx": [["path", "M55 -185 C10 -185 -20 -155 -20 -105 L-20 175 M-75 -60 L55 -60", "none", 26], ["path", "M25 30 L150 175 M150 30 L25 175", "none", 26]],
+    "table": [["rect", -185, -135, 370, 270, 24, "white", 18], ["rect", -185, -135, 370, 82, 24, "dark", 0], ["path", "M-62 -53 L-62 135 M62 -53 L62 135 M-185 40 L185 40", "none", 12], ["rect", 62, 40, 123, 95, 0, "accent", 0]],
+    "clipboard": [["rect", -150, -170, 300, 355, 30, "white", 18], ["rect", -62, -198, 124, 58, 16, "dark", 0], ["path", "M-100 -70 L100 -70 M-100 -5 L100 -5 M-100 60 L30 60", "none", 14], ["circle", 95, 125, 52, "accent", 12], ["path", "M72 125 L90 143 L122 105", "none", 12]],
+    "gear": [["path", "M0 -200 L0 -148 M142 -142 L106 -106 M200 0 L148 0 M142 142 L106 106 M0 200 L0 148 M-142 142 L-106 106 M-200 0 L-148 0 M-142 -142 L-106 -106", "none", 36], ["circle", 0, 0, 150, "accent", 16], ["circle", 0, 0, 62, "white", 0]],
+    "mouse": [["rect", -88, -185, 176, 370, 88, "white", 18], ["path", "M-88 -55 L88 -55", "none", 12], ["rect", -13, -145, 26, 75, 13, "accent", 0]],
+    "pen": [["rect", -52, -70, 104, 230, 20, "accent", 14], ["rect", -62, -180, 124, 95, 22, "dark", 0], ["path", "M-32 160 L0 215 L32 160 Z", "dark", 0], ["path", "M-30 120 L30 120", "none", 12]],
+    "medal": [["path", "M-72 -195 L-18 -58 L-72 -35 Z", "dark", 0], ["path", "M72 -195 L18 -58 L72 -35 Z", "dark", 0], ["circle", 0, 65, 120, "accent", 16], ["circle", 0, 65, 76, "white", 0], ["path", "M0 30 L13 58 L44 62 L21 83 L26 113 L0 99 L-26 113 L-21 83 L-44 62 L-13 58 Z", "dark", 0]],
+    "badge": [["circle", 0, -45, 145, "accent", 18], ["circle", 0, -45, 100, "white", 0], ["path", "M-42 -45 L-10 -13 L50 -75", "none", 18], ["path", "M-48 65 L-80 190 L-38 162 L-8 190 Z", "dark", 0], ["path", "M48 65 L80 190 L38 162 L8 190 Z", "dark", 0]],
+    "coins": [["ellipse", 0, 75, 135, 42, "pale"], ["path", "M-135 40 L-135 75 M135 40 L135 75", "none", 12], ["ellipse", 0, 15, 135, 42, "pale"], ["path", "M-135 -20 L-135 15 M135 -20 L135 15", "none", 12], ["ellipse", 0, -45, 135, 42, "accent", 0]],
+    "wallet": [["rect", -60, -175, 210, 110, 18, "white", 14], ["rect", -175, -85, 350, 240, 34, "accent", 16], ["rect", 55, 15, 120, 75, 22, "white", 0], ["circle", 140, 52, 16, "dark", 0]],
+    "receipt": [["path", "M-120 -185 L120 -185 L120 155 L88 188 L56 155 L24 188 L-8 155 L-40 188 L-72 155 L-104 188 L-120 155 Z", "white", 16], ["rect", -120, -185, 240, 34, 10, "accent", 0], ["path", "M-68 -105 L68 -105 M-68 -45 L68 -45 M-68 15 L8 15", "none", 12], ["path", "M-68 85 L40 85", "none", 14]],
+    "hourglass": [["rect", -135, -195, 270, 38, 16, "dark", 0], ["rect", -135, 157, 270, 38, 16, "dark", 0], ["path", "M-92 -157 L92 -157 C92 -70 18 -35 18 0 C18 35 92 70 92 157 L-92 157 C-92 70 -18 35 -18 0 C-18 -35 -92 -70 -92 -157 Z", "accent", 14], ["path", "M-58 -135 L58 -135 C58 -85 22 -60 12 -35 L-12 -35 C-22 -60 -58 -85 -58 -135 Z", "white", 0]],
+    "stopwatch": [["circle", 0, 40, 165, "white", 20], ["rect", -32, -180, 64, 42, 14, "dark", 0], ["path", "M0 -125 L0 -160 M128 -50 L152 -74 M-128 -50 L-152 -74", "none", 16], ["path", "M0 40 L0 -55 M0 40 L72 68", "none", 18], ["circle", 0, 40, 16, "accent", 0]],
+    "camera": [["path", "M-70 -95 L-50 -150 L55 -150 L78 -95 Z", "dark", 0], ["rect", -185, -95, 370, 260, 38, "dark", 0], ["circle", 0, 35, 82, "white", 14], ["circle", 0, 35, 46, "accent", 0], ["circle", 130, -55, 20, "accent", 0]],
+    "mic": [["rect", -72, -195, 144, 265, 72, "accent", 14], ["path", "M-45 -125 L45 -125 M-45 -65 L45 -65", "none", 10], ["path", "M-135 -25 C-135 115 135 115 135 -25", "none", 18], ["path", "M0 95 L0 160 M-75 165 L75 165", "none", 16]],
+    "film": [["rect", -190, -135, 380, 270, 24, "dark", 0], ["rect", -110, -98, 220, 196, 14, "white", 0], ["path", "M-22 -48 L48 0 L-22 48 Z", "accent", 0], ["circle", -152, -88, 13, "accent", 0], ["circle", -152, -29, 13, "accent", 0], ["circle", -152, 30, 13, "accent", 0], ["circle", -152, 89, 13, "accent", 0], ["circle", 152, -88, 13, "accent", 0], ["circle", 152, -29, 13, "accent", 0], ["circle", 152, 30, 13, "accent", 0], ["circle", 152, 89, 13, "accent", 0]],
+    "headset": [["path", "M-150 45 C-150 -165 150 -165 150 45", "none", 24], ["rect", -188, 25, 72, 130, 30, "accent", 0], ["rect", 116, 25, 72, 130, 30, "accent", 0], ["path", "M152 155 C100 215 10 215 -45 180", "none", 16], ["circle", -58, 176, 24, "accent", 0]],
+    "userplus": [["circle", -65, -85, 78, "accent", 0], ["path", "M-185 155 C-185 45 55 45 55 155 Z", "dark", 0], ["path", "M115 -45 L115 65 M60 10 L170 10", "none", 26]],
+    "users": [["circle", -90, -75, 62, "dark", 0], ["path", "M-190 145 C-190 48 10 48 10 145 Z", "dark", 0], ["circle", 80, -95, 55, "accent", 0], ["path", "M-5 145 C35 62 190 62 190 145 Z", "accent", 0]],
+    "handshake": [["path", "M-195 105 L-80 105 L-15 45", "none", 28], ["path", "M195 105 L80 105 L15 45", "none", 28], ["path", "M0 -75 L85 10 L0 95 L-85 10 Z", "accent", 0], ["path", "M-34 -6 L10 38 M-10 -30 L34 14", "none", 10]],
+    "thumbsup": [["rect", -150, -15, 105, 185, 20, "accent", 0], ["path", "M-45 40 C-15 15 5 -40 12 -95 C17 -135 60 -142 62 -100 C63 -62 52 -15 42 25 L125 25 C155 25 162 58 138 72 C158 84 150 112 126 118 C138 134 124 160 100 160 L-45 160 Z", "accent", 12]],
+    "layers": [["path", "M0 -160 L175 -75 L0 10 L-175 -75 Z", "accent", 16], ["path", "M-175 15 L0 100 L175 15", "none", 20], ["path", "M-175 85 L0 170 L175 85", "none", 20]],
+    "orbit": [["path", "M-235 0 C-235 52 235 52 235 0 C235 -52 -235 -52 -235 0 Z", "none", 18], ["circle", 0, 0, 92, "accent", 0], ["circle", -28, -30, 26, "white", 0], ["circle", 190, -88, 26, "white", 12]],
+    "branch": [["circle", -115, -125, 44, "dark", 0], ["circle", -115, 125, 44, "accent", 12], ["circle", 115, 55, 44, "dark", 0], ["path", "M-115 -81 L-115 81 M-115 -30 C-115 -110 115 -95 115 11", "none", 18]],
 }
 
 
@@ -556,6 +598,22 @@ def enter(cv, l, at, fn, rise=24, dur=0.3, ease=None):
     cv.restore()
 
 
+def enter3d(cv, l, at, fn, cx=0, cy=0, rise=20, dur=0.5):
+    """Entrée « carte 3D » : ouverture en largeur (kx 0.15 -> 1, overshoot)."""
+    p = (l - at) / dur
+    if p <= 0:
+        return
+    cv.save()
+    k = max(0.04, 0.15 + 0.85 * backC(clamp(p), 1.9))
+    cv.translate(cx, cy)
+    cv.scale(k, 1.0)
+    cv.translate(-cx, -cy)
+    cv.translate(0, rise * (1 - outC(p)))
+    cv.stack[-1] = (cv.st[0] * clamp(p * 1.7), *cv.st[1:])
+    fn()
+    cv.restore()
+
+
 def line_txt(cv, l, s, cy, size, at, x=540, w=700, hl=False, color=None,
              max=980, rise=24, weight=None, ease=None):
     if not s:
@@ -668,7 +726,7 @@ def vis_grid(cv, l, v):
                     -200, -232, 40, 600, "dark")
             if 0 < vu < 1 or (l % 1.0) < 0.5:
                 cv.box(-200 + tw * min(vu, 1.0) + 6, -268, 6, 44, 3, "accent")
-        enter(cv, l, 0, barre, rise=30, dur=0.4)
+        enter3d(cv, l, 0, barre, rise=26, dur=0.5)
         for i in range(3):
             y = -150 + i * 150
             star = (h // 3) == i
@@ -700,7 +758,7 @@ def vis_grid(cv, l, v):
         for k in range(1, c):
             cv.line(x0 + k * (s + gap) - gap / 2, y0 - gap - hd + 14,
                     x0 + k * (s + gap) - gap / 2, y0 - gap - 6, "pale", 3)
-    enter(cv, l, 0, entete, rise=20, dur=0.3)
+    enter3d(cv, l, 0, entete, rise=20, dur=0.45)
     for i in range(c * r):
         x = x0 + (i % c) * (s + gap)
         y = y0 + (i // c) * (s + gap)
@@ -828,7 +886,7 @@ def vis_curve(cv, l, v):
             cv.stack[-1] = (cv.st[0] * af, *cv.st[1:])
             cv.path("M120 -175 L188 -240 M188 -240 L152 -238 M188 -240 L186 -204", "accent", 10)
             cv.restore()
-    enter(cv, l, 0.02, fn, rise=30, dur=0.4)
+    enter3d(cv, l, 0, fn, rise=34, dur=0.55)
     if v.get("tag"):
         line_txt(cv, l, v["tag"], 355, 76, 0.9, x=0, w=800)
 
@@ -862,7 +920,7 @@ def vis_card(cv, l, v):
                 cv.scale(0.65)
                 icon(cv, v.get("icon"), v.get("shapes"))
             enter(cv, l, 0.9, fic, rise=20)
-    enter(cv, l, 0, fn, rise=50, dur=0.5)
+    enter3d(cv, l, 0, fn, rise=34, dur=0.55)
 
 
 def vis_list(cv, l, v):
@@ -909,7 +967,7 @@ def vis_compare(cv, l, v):
             cv.restore()
             line_txt(cv, l, d.get("title", ""), 105, 66, 0, x=x, w=800, rise=0, max=380)
             line_txt(cv, l, d.get("sub", ""), 190, 36, 0, x=x, w=600, rise=0, max=390)
-        enter(cv, l, at, fn, rise=44, dur=0.45, ease=("back", 1.9))
+        enter3d(cv, l, at, fn, cx=x, rise=30, dur=0.5)
 
 
 def stack_lines(lst, cy):
@@ -935,9 +993,420 @@ def draw_line(cv, l, x, y, at, x_pos=None, max=980, rise=24):
              hl=x.get("hl", False), max=max, rise=rise, ease=ease, **kw)
 
 
+def vis_bars3d(cv, l, v):
+    it = (v.get("items") or [])[:4]
+    n = len(it)
+    mx = max((d.get("value", 0) for d in it), default=1e-9)
+    gap = 230 if n > 2 else 300
+    ex, ey = 30, -30
+
+    def base():
+        cv.line(-452, 300, 472, 300, "dark", 4)
+        cv.path("M472 300 L446 288 L446 312 Z", "dark")
+
+    enter(cv, l, 0, base, rise=0)
+    for i, d in enumerate(it):
+        def fn(i=i, d=d):
+            at = 0.1 + i * 0.12
+            k = outC((l - at) / 0.9)
+            x = (i - (n - 1) / 2) * gap
+            h = 520 * (d.get("value", 0) / mx) * k
+            hi = i == v.get("highlight", -1)
+            if h >= 2:
+                cv.path(f"M{x + 60} 300 L{x + 60 + ex} {300 + ey} "
+                        f"L{x + 60 + ex} {300 + ey - h} L{x + 60} {300 - h} Z",
+                        "#6FC9BC" if hi else "#1C2736")
+                cv.path(f"M{x - 60} {300 - h} L{x - 60 + ex} {300 - h + ey} "
+                        f"L{x + 60 + ex} {300 - h + ey} L{x + 60} {300 - h} Z",
+                        "#C4F2EB" if hi else "#2E3E55")
+                cv.box(x - 60, 300 - h, 120, h, 0, "accent" if hi else "dark",
+                       None, 0, True)
+            line_txt(cv, l, d.get("display", ""), 300 - h - 66, 44, at + 0.45,
+                     x=x, w=800, rise=0, max=gap - 40)
+            line_txt(cv, l, d.get("label", ""), 364, 46, at, x=x, rise=0, max=gap - 40)
+        enter(cv, l, 0.1 + i * 0.12, fn, rise=44, dur=0.5, ease=("back", 1.7))
+
+
+def vis_podium(cv, l, v):
+    labels = v.get("labels") or ["2", "1", "3"]
+    steps = [(-290, 190, "dark"), (0, 300, "accent"), (290, 120, "dark")]
+    ex, ey = 30, -30
+
+    def base():
+        cv.line(-445, 300, 452, 300, "dark", 4)
+        cv.path("M452 300 L426 288 L426 312 Z", "dark")
+
+    enter(cv, l, 0, base, rise=0)
+
+    def fn(i, x, h, front):
+        at = 0.15 + i * 0.22
+        k = backC(clamp((l - at) / 0.55), 1.8)
+        hh = max(2, h * k)
+        cv.path(f"M{x + 120} 300 L{x + 120 + ex} {300 + ey} "
+                f"L{x + 120 + ex} {300 + ey - hh} L{x + 120} {300 - hh} Z",
+                "#6FC9BC" if front == "accent" else "#1C2736")
+        cv.path(f"M{x - 120} {300 - hh} L{x - 120 + ex} {300 - hh + ey} "
+                f"L{x + 120 + ex} {300 - hh + ey} L{x + 120} {300 - hh} Z",
+                "#C4F2EB" if front == "accent" else "#2E3E55")
+        cv.box(x - 120, 300 - hh, 240, hh, 0, front, None, 0, True)
+        line_txt(cv, l, labels[i] if i < len(labels) else str(i + 1),
+                 300 - hh / 2 + 26, 84, at + 0.2, x=x, w=800,
+                 color="dark" if front == "accent" else "white", rise=0)
+
+    for i, (x, h, front) in enumerate(steps):
+        enter(cv, l, 0.15 + i * 0.22,
+              lambda i=i, x=x, h=h, front=front: fn(i, x, h, front),
+              rise=0, dur=0.55, ease=("back", 1.8))
+
+    def win():
+        suit(cv, 0, 0, 0.62)
+        cv.save()
+        cv.translate(0, -310)
+        cv.scale(0.30)
+        icon(cv, "star")
+        cv.restore()
+
+    enter(cv, l, 0.9, win, rise=26, dur=0.5, ease=("back", 2.0))
+
+
+def vis_donut(cv, l, v):
+    pct = v.get("pct", 75)
+    R = 205
+
+    def arc(a0, a1, col, lw):
+        n = max(2, int(abs(a1 - a0) / 4))
+        pts = "M" + " L".join(
+            f"{R * math.cos(math.radians(a0 + (a1 - a0) * k / n)):.1f} "
+            f"{R * math.sin(math.radians(a0 + (a1 - a0) * k / n)):.1f}"
+            for k in range(n + 1))
+        cv.path(pts, None, lw, col)
+
+    def fn():
+        arc(-90, 270, "pale2", 62)
+        u = outC((l - 0.3) / 1.25)
+        if u > 0.004:
+            arc(-90, -90 + 360 * u, "accent", 62)
+
+    enter(cv, l, 0, fn, rise=30, dur=0.4)
+    line_txt(cv, l, (v.get("prefix") or "") + fmt(pct * outC((l - 0.4) / 1.2)) + "%",
+             -10, 128, 0.35, x=0, w=800, rise=0, max=300)
+    if v.get("label"):
+        line_txt(cv, l, v["label"], 92, 44, 0.8, x=0, rise=0, max=300)
+    legend = (v.get("legend") or [])[:2]
+    for i, t in enumerate(legend):
+        def fl(i=i, t=t):
+            x = -230 + i * 270
+            cv.box(x, 272, 40, 40, 10, "accent" if i == 0 else "pale")
+            line_txt(cv, l, t, 310, 38, 0.9 + i * 0.2, x=x + 62, rise=0, max=200)
+        enter(cv, l, 0.9 + i * 0.2, fl, rise=18)
+
+
+def vis_timeline(cv, l, v):
+    it = (v.get("items") or [])[:4]
+    n = len(it)
+    span = 880 / max(n - 1, 1)
+    u = outC((l - 0.15) / 1.1)
+    xe = -440 + span * (n - 1) * u
+    if xe > -438:
+        cv.line(-440, 0, xe, 0, "dark", 8)
+    if u > 0.97:
+        cv.path(f"M{xe + 26} 0 L{xe - 2} -13 L{xe - 2} 13 Z", "dark")
+    for i, d in enumerate(it):
+        x = -440 + i * span
+
+        def fn(i=i, d=d, x=x):
+            p = outC((l - 0.3 - i * 0.28) / 0.4)
+            if p <= 0:
+                return
+            up = 1 if i % 2 == 0 else -1
+            cv.line(x, 0, x, -44 * up, "pale2", 4)
+            cv.save()
+            cv.stack[-1] = (cv.st[0] * p, *cv.st[1:])
+            g = 0.6 + 0.4 * backC((l - 0.3 - i * 0.28) / 0.45, 2.0)
+            cv.translate(x, 0)
+            cv.scale(g)
+            cv.circle(0, 0, 26, "accent" if i == n - 1 else "white", 8)
+            cv.restore()
+            line_txt(cv, l, d.get("t", ""), -76 * up, 40, 0.3 + i * 0.28,
+                     x=x, rise=0, max=span * 0.92)
+        enter(cv, l, 0.3 + i * 0.28, fn, rise=0)
+
+
+def vis_funnel(cv, l, v):
+    it = (v.get("items") or [])[:3]
+    ex, ey = 30, -26
+    for i, d in enumerate(it):
+        def fn(i=i, d=d):
+            at = 0.15 + i * 0.42
+            k = backC(clamp((l - at) / 0.55), 1.7)
+            tw = (560 - i * 90) * k
+            bw = (470 - i * 90) * k
+            y = -300 + i * 200
+            h = 165
+            cv.path(f"M{tw / 2} {y} L{tw / 2 + ex} {y + ey} "
+                    f"L{bw / 2 + ex} {y + h + ey} L{bw / 2} {y + h} Z",
+                    "#6FC9BC" if i == 1 else "#1C2736")
+            cv.path(f"M{-tw / 2} {y} L{tw / 2} {y} L{bw / 2} {y + h} L{-bw / 2} {y + h} Z",
+                    "accent" if i == 1 else "dark")
+            col = "dark" if i == 1 else "white"
+            line_txt(cv, l, d.get("t", ""), y + h / 2 - 8, 46, at + 0.15, x=0, w=700,
+                     color=col, rise=0, max=bw - 80)
+            if d.get("display"):
+                line_txt(cv, l, d["display"], y + h / 2 + 44, 36, at + 0.3, x=0, w=700,
+                         color=col, rise=0, max=bw - 80)
+        enter(cv, l, 0.15 + i * 0.42, fn, rise=0, dur=0.55, ease=("back", 1.7))
+
+
+def vis_rank(cv, l, v):
+    it = (v.get("items") or [])[:4]
+    n = len(it)
+    hi = min(v.get("highlight", 2), n - 1)
+    swe = backC(clamp((l - 1.1) / 0.6), 1.6)
+    for i, d in enumerate(it):
+        def fn(i=i, d=d):
+            if i == hi:
+                y = -255 + 170 * hi * (1 - swe)
+                num = 1 + round(hi * (1 - swe))
+            elif i < hi:
+                y = -255 + 170 * (i + swe)
+                num = 1 + round(i + swe)
+            else:
+                y = -255 + 170 * i
+                num = i + 1
+            star = i == hi
+            cv.box(-420, y, 840, 140, 34, "accent" if star else "white",
+                   "dark" if star else "#a3a8ae", 4 if star else 3, True)
+            cv.circle(-352, y + 70, 34, "dark" if star else "pale")
+            line_txt(cv, l, str(num), y + 84, 40, 0, x=-352, w=800, rise=0)
+            line_txt(cv, l, d.get("t", ""), y + 70, 46, 0, x=-40, rise=0, max=600)
+            if star and d.get("badge"):
+                cv.box(250, y + 39, 130, 62, 31, "dark")
+                line_txt(cv, l, d["badge"], y + 82, 32, 1.15, x=315, w=800,
+                         color="white", rise=0, max=110)
+        enter(cv, l, 0.12 + i * 0.14, fn, rise=36, dur=0.4,
+              ease=("back", 1.8) if i == hi else None)
+
+
+def vis_browser3d(cv, l, v):
+    ex, ey = 34, -34
+
+    def fn():
+        cv.path(f"M370 -230 L{370 + ex} {-230 + ey} L{370 + ex} {214 + ey} L370 248 Z",
+                "#1C2736")
+        cv.path(f"M-370 -230 L{-370 + ex} {-230 + ey} L{370 + ex} {-230 + ey} L370 -230 Z",
+                "#2E3E55")
+        cv.box(-370, -230, 740, 478, 30, "white", "dark", 3, True)
+        cv.box(-370, -230, 740, 74, 30, "dark")
+        cv.box(-370, -186, 740, 30, 0, "dark")
+        for k, c in enumerate(["#6FC9BC", "pale", "pale"]):
+            cv.circle(-322 + k * 44, -193, 13, c)
+        cv.box(-230, -208, 520, 46, 23, "white")
+        if v.get("url"):
+            cv.save()
+            cv.translate(-206, -185)
+            cv.scale(0.16)
+            icon(cv, "lock")
+            cv.restore()
+            cv.text(v["url"], -160, -172, 30, 600, "dark")
+        cv.box(-330, -80, 280, 200, 20, "pale")
+        cv.save()
+        cv.translate(-190, 20)
+        cv.scale(0.42)
+        icon(cv, v.get("icon", "page"))
+        cv.restore()
+        for k, wbar in enumerate([420, 340, 380]):
+            p = outC((l - 0.6 - k * 0.18) / 0.3)
+            if p > 0:
+                cv.save()
+                cv.stack[-1] = (cv.st[0] * p, *cv.st[1:])
+                cv.box(10, -60 + k * 70, wbar * p, 30, 15,
+                       "dark" if k == 0 else "#B5BCC3")
+                cv.restore()
+        pb = outC((l - 1.25) / 0.3)
+        if pb > 0:
+            cv.save()
+            cv.stack[-1] = (cv.st[0] * pb, *cv.st[1:])
+            cv.box(10, 170, 300, 64, 32, "accent", "dark", 3)
+            cv.restore()
+
+    enter3d(cv, l, 0, fn, rise=34, dur=0.55)
+    if v.get("tag"):
+        line_txt(cv, l, v["tag"], 334, 64, 1.1, x=0, w=800)
+
+
+def vis_phone(cv, l, v):
+    it = (v.get("items") or [])[:3]
+
+    def fn():
+        cv.box(-320, -335, 224, 670, 46, "dark", None, 0, True)
+        cv.box(-298, -308, 180, 616, 30, "white")
+        cv.box(-230, -296, 46, 12, 6, "dark")
+        cv.save()
+        cv.translate(-210, 250)
+        cv.scale(0.34)
+        icon(cv, v.get("icon", "bell"))
+        cv.restore()
+        for k in range(3):
+            cv.box(-298, 236 + k * 62, 180, 12, 6, "pale2")
+
+    enter3d(cv, l, 0, fn, cx=-208, rise=34, dur=0.55)
+    for i, d in enumerate(it):
+        def fn2(i=i, d=d):
+            at = 0.7 + i * 0.45
+            k = backC(clamp((l - at) / 0.5), 1.7)
+            x = 560 - 580 * k
+            y = -190 + i * 150
+            cv.box(x, y, 450, 120, 30, "white", "dark", 3, True)
+            cv.circle(x + 56, y + 60, 26, "accent")
+            line_txt(cv, l, d.get("t", ""), y + 48, 38, at + 0.1, x=x + 104,
+                     rise=0, max=280)
+            if d.get("s"):
+                line_txt(cv, l, d["s"], y + 94, 30, at + 0.2, x=x + 104,
+                         rise=0, max=280)
+        enter(cv, l, 0.7 + i * 0.45, fn2, rise=0, dur=0.5)
+
+
+def vis_ring(cv, l, v):
+    R = 230
+    val = v.get("value", 80)
+
+    def arc(a0, a1, col, lw):
+        n = max(2, int(abs(a1 - a0) / 5))
+        pts = "M" + " L".join(
+            f"{R * math.cos(math.radians(a)):.1f} {R * math.sin(math.radians(a)):.1f}"
+            for a in [a0 + (a1 - a0) * k / n for k in range(n + 1)])
+        cv.path(pts, None, lw, col)
+
+    def fn():
+        for k in range(12):
+            a = math.radians(k * 30 - 90)
+            cv.line((R + 42) * math.cos(a), (R + 42) * math.sin(a),
+                    (R + 64) * math.cos(a), (R + 64) * math.sin(a), "pale2", 6)
+        arc(-90, 270, "pale", 26)
+        u = outC((l - 0.35) / 1.2)
+        if u > 0.004:
+            arc(-90, -90 + 360 * val / 100 * u, "accent", 26)
+
+    enter(cv, l, 0, fn, rise=30, dur=0.4)
+    line_txt(cv, l, (v.get("prefix") or "") + fmt(val * outC((l - 0.45) / 1.2))
+             + (v.get("suffix") or "%"), 24, 130, 0.4, x=0, w=800, rise=0, max=380)
+    if v.get("label"):
+        line_txt(cv, l, v["label"], 108, 44, 0.9, x=0, rise=0, max=380)
+
+
+def vis_gauge(cv, l, v):
+    val = v.get("value", 80)
+    cx, cy, R = 0, 130, 290
+
+    def pt(a, r):
+        return (cx + r * math.cos(math.radians(a)), cy - r * math.sin(math.radians(a)))
+
+    def fn():
+        n = 36
+        pts = "M" + " L".join(
+            f"{pt(180 - 180 * k / n, R)[0]:.1f} {pt(180 - 180 * k / n, R)[1]:.1f}"
+            for k in range(n + 1))
+        cv.path(pts, None, 30, "pale")
+        for k in range(7):
+            a = 180 - k * 30
+            cv.line(pt(a, R - 52)[0], pt(a, R - 52)[1], pt(a, R - 18)[0],
+                    pt(a, R - 18)[1], "pale2", 6)
+        u = backC(clamp((l - 0.4) / 1.2), 1.5)
+        m = 180 - 180 * val / 100 * u
+        if (180 - m) > 1:
+            nn = max(2, int((180 - m) / 5))
+            pts2 = "M" + " L".join(
+                f"{pt(180 - (180 - m) * k / nn, R)[0]:.1f} "
+                f"{pt(180 - (180 - m) * k / nn, R)[1]:.1f}" for k in range(nn + 1))
+            cv.path(pts2, None, 30, "accent")
+        a = 180 - 180 * val / 100 * u
+        cv.line(cx, cy, pt(a, R - 96)[0], pt(a, R - 96)[1], "dark", 16)
+        cv.circle(cx, cy, 30, "accent", 10)
+        line_txt(cv, l, "0", cy + 62, 34, 0.9, x=cx - R, rise=0)
+        line_txt(cv, l, "100", cy + 62, 34, 0.9, x=cx + R - 62, rise=0)
+
+    enter(cv, l, 0, fn, rise=30, dur=0.4)
+    line_txt(cv, l, (v.get("prefix") or "") + fmt(val * outC((l - 0.5) / 1.2))
+             + (v.get("suffix") or ""), cy + 118, 96, 0.5, x=0, w=800, rise=0, max=560)
+    if v.get("label"):
+        line_txt(cv, l, v["label"], cy + 186, 44, 1.0, x=0, rise=0, max=560)
+
+
+def vis_network(cv, l, v):
+    root = (0, -250)
+    mids = [(-220, -30), (220, -30)]
+    leaves = [(-330, 200), (-110, 200), (110, 200), (330, 200)]
+    labels = v.get("labels") or []
+
+    def wires():
+        for m in mids:
+            cv.line(root[0], root[1] + 40, m[0], m[1] - 40, "pale2", 6)
+        for mi, m in enumerate(mids):
+            for li in (2 * mi, 2 * mi + 1):
+                if li < len(leaves):
+                    cv.line(m[0], m[1] + 40, leaves[li][0], leaves[li][1] - 40,
+                            "pale2", 6)
+
+    enter(cv, l, 0, wires, rise=0, dur=0.5)
+
+    def node(x, y, r, col, at, lab=None):
+        def fnn():
+            p = outC((l - at) / 0.4)
+            if p <= 0:
+                return
+            cv.save()
+            cv.stack[-1] = (cv.st[0] * p, *cv.st[1:])
+            g = 0.5 + 0.5 * backC((l - at) / 0.5, 2.0)
+            cv.translate(x, y)
+            cv.scale(g)
+            cv.circle(0, 0, r, col, 10)
+            cv.restore()
+            if lab:
+                line_txt(cv, l, lab, y + r + 50, 36, at + 0.1, x=x, rise=0, max=230)
+        enter(cv, l, at, fnn, rise=0)
+
+    node(root[0], root[1], 52, "accent", 0.1)
+    for i, m in enumerate(mids):
+        node(m[0], m[1], 44, "dark", 0.35 + i * 0.2)
+    for i, lf in enumerate(leaves):
+        node(lf[0], lf[1], 38, "white", 0.75 + i * 0.16,
+             labels[i] if i < len(labels) else None)
+
+
+def vis_notif(cv, l, v):
+    it = (v.get("items") or [])[:3]
+
+    def fic():
+        cv.save()
+        cv.translate(-285, -180)
+        cv.scale(0.75)
+        icon(cv, "bell")
+        cv.restore()
+
+    enter(cv, l, 0.05, fic, rise=26, ease=("back", 2.0))
+    for i, d in enumerate(it):
+        def fn(i=i, d=d):
+            at = 0.55 + i * 0.45
+            k = backC(clamp((l - at) / 0.5), 1.6)
+            x = 560 - 680 * k
+            y = -250 + i * 190
+            cv.box(x, y, 560, 160, 36, "white", "dark", 3, True)
+            cv.circle(x + 70, y + 80, 30, "accent")
+            line_txt(cv, l, d.get("t", ""), y + 66, 42, at + 0.1, x=x + 128,
+                     rise=0, max=340)
+            if d.get("s"):
+                line_txt(cv, l, d["s"], y + 118, 34, at + 0.2, x=x + 128,
+                         rise=0, max=340)
+        enter(cv, l, 0.55 + i * 0.45, fn, rise=0, dur=0.5)
+
+
 VIS = {"icon": vis_icon, "grid": vis_grid, "crowd": vis_crowd, "counter": vis_counter,
        "bars": vis_bars, "curve": vis_curve, "slider": vis_slider, "card": vis_card,
-       "list": vis_list, "pills": vis_pills, "compare": vis_compare}
+       "list": vis_list, "pills": vis_pills, "compare": vis_compare,
+       "bars3d": vis_bars3d, "podium": vis_podium, "donut": vis_donut,
+       "timeline": vis_timeline, "funnel": vis_funnel, "rank": vis_rank,
+       "browser3d": vis_browser3d, "phone": vis_phone, "ring": vis_ring,
+       "gauge": vis_gauge, "network": vis_network, "notif": vis_notif}
 
 
 def sc_compose(cv, l, s):

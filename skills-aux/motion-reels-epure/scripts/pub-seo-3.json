@@ -80,8 +80,17 @@
     }
    ],
    "visual": {
-    "kind": "icon",
-    "name": "search"
+    "kind": "compare",
+    "left": {
+     "icon": "cross",
+     "title": "Eux",
+     "sub": "génériques"
+    },
+    "right": {
+     "icon": "check",
+     "title": "Toi",
+     "sub": "la vraie réponse"
+    }
    }
   },
   {
@@ -122,12 +131,10 @@
     }
    ],
    "visual": {
-    "kind": "curve",
-    "labels": [
-     "semaine 1",
-     "semaine 8"
-    ],
-    "tag": "position moyenne"
+    "kind": "browser3d",
+    "url": "ton-site.fr",
+    "icon": "page",
+    "tag": "visible sur Google"
    },
    "pulse": true
   },

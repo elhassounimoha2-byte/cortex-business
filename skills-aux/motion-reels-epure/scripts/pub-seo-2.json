@@ -23,8 +23,21 @@
         }
       ],
       "visual": {
-        "kind": "icon",
-        "formes": "horloge"
+        "kind": "timeline",
+        "items": [
+          {
+            "t": "Jour 15"
+          },
+          {
+            "t": "Jour 30"
+          },
+          {
+            "t": "Jour 60"
+          },
+          {
+            "t": "Jour 90"
+          }
+        ]
       },
       "layout": "center",
       "pulse": true
@@ -85,7 +98,7 @@
       ],
       "visual": {
         "kind": "icon",
-        "formes": "cle-molette"
+        "name": "gear"
       }
     },
     {
