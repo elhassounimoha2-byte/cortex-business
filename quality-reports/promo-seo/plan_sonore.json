@@ -1,501 +1,1265 @@
 {
- "evenements": [
-  {
-   "t_s": 0.45,
-   "type": "apparition",
-   "description": "entrée du texte « Ton site existe. »",
-   "scene": 1,
-   "source": "roteiro"
+  "version": "2-riche",
+  "note": "53 événements synchronisés. Alignement par pic acoustique (règle SFXMint). Sources : 4 fichiers SFXMint réels (CC0) + variantes DSP documentées dans sons-derives/manifest.json. Aucun son synthétisé, aucun son inventé.",
+  "evenements_visuels": [
+    {
+      "t_s": 0.3,
+      "type": "apparition",
+      "description": "texte « Ton site existe. »",
+      "scene": 1
+    },
+    {
+      "t_s": 1.0,
+      "type": "apparition",
+      "description": "mot-clé « Google »",
+      "scene": 1
+    },
+    {
+      "t_s": 1.6,
+      "type": "apparition",
+      "description": "texte « ne le trouve pas. »",
+      "scene": 1
+    },
+    {
+      "t_s": 2.1,
+      "type": "apparition",
+      "description": "pop carte recherche",
+      "scene": 1
+    },
+    {
+      "t_s": 2.9,
+      "type": "transition",
+      "description": "halo 1→2",
+      "scene": 1
+    },
+    {
+      "t_s": 3.9,
+      "type": "apparition",
+      "description": "texte « Tu cherches ton activité. »",
+      "scene": 2
+    },
+    {
+      "t_s": 5.15,
+      "type": "apparition",
+      "description": "pop carte résultats",
+      "scene": 2
+    },
+    {
+      "t_s": 5.35,
+      "type": "apparition",
+      "description": "résultat 1",
+      "scene": 2
+    },
+    {
+      "t_s": 5.57,
+      "type": "apparition",
+      "description": "résultat 2",
+      "scene": 2
+    },
+    {
+      "t_s": 5.79,
+      "type": "apparition",
+      "description": "résultat 3",
+      "scene": 2
+    },
+    {
+      "t_s": 6.05,
+      "type": "apparition",
+      "description": "mot-clé « pas ton site »",
+      "scene": 2
+    },
+    {
+      "t_s": 6.25,
+      "type": "apparition",
+      "description": "surligneur turquoise",
+      "scene": 2
+    },
+    {
+      "t_s": 7.3,
+      "type": "transition",
+      "description": "halo 2→3",
+      "scene": 2
+    },
+    {
+      "t_s": 8.3,
+      "type": "apparition",
+      "description": "texte « Côté visites : »",
+      "scene": 3
+    },
+    {
+      "t_s": 8.95,
+      "type": "apparition",
+      "description": "mot-clé « quasi rien »",
+      "scene": 3
+    },
+    {
+      "t_s": 9.55,
+      "type": "apparition",
+      "description": "pop carte stats",
+      "scene": 3
+    },
+    {
+      "t_s": 9.85,
+      "type": "glissement",
+      "description": "courbe plate qui se trace",
+      "scene": 3
+    },
+    {
+      "t_s": 11.3,
+      "type": "transition",
+      "description": "halo 3→4",
+      "scene": 3
+    },
+    {
+      "t_s": 12.3,
+      "type": "apparition",
+      "description": "texte « La méthode : »",
+      "scene": 4
+    },
+    {
+      "t_s": 13.45,
+      "type": "apparition",
+      "description": "étape 01",
+      "scene": 4
+    },
+    {
+      "t_s": 13.87,
+      "type": "apparition",
+      "description": "étape 02",
+      "scene": 4
+    },
+    {
+      "t_s": 14.29,
+      "type": "apparition",
+      "description": "étape 03",
+      "scene": 4
+    },
+    {
+      "t_s": 15.1,
+      "type": "transition",
+      "description": "halo 4→5",
+      "scene": 4
+    },
+    {
+      "t_s": 16.1,
+      "type": "apparition",
+      "description": "texte « Tu trouves ce que »",
+      "scene": 5
+    },
+    {
+      "t_s": 16.65,
+      "type": "apparition",
+      "description": "mot-clé « tes clients »",
+      "scene": 5
+    },
+    {
+      "t_s": 17.65,
+      "type": "apparition",
+      "description": "pop carte mots-clés",
+      "scene": 5
+    },
+    {
+      "t_s": 18.1,
+      "type": "apparition",
+      "description": "barre 1 (pitch ascendant)",
+      "scene": 5
+    },
+    {
+      "t_s": 18.36,
+      "type": "apparition",
+      "description": "barre 2 (pitch ascendant)",
+      "scene": 5
+    },
+    {
+      "t_s": 18.62,
+      "type": "apparition",
+      "description": "barre 3 (pitch ascendant)",
+      "scene": 5
+    },
+    {
+      "t_s": 19.5,
+      "type": "transition",
+      "description": "halo 5→6",
+      "scene": 5
+    },
+    {
+      "t_s": 20.5,
+      "type": "apparition",
+      "description": "texte « Tu réponds à une »",
+      "scene": 6
+    },
+    {
+      "t_s": 21.05,
+      "type": "apparition",
+      "description": "mot-clé « vraie question »",
+      "scene": 6
+    },
+    {
+      "t_s": 21.75,
+      "type": "apparition",
+      "description": "pop carte article",
+      "scene": 6
+    },
+    {
+      "t_s": 22.3,
+      "type": "validation",
+      "description": "check article",
+      "scene": 6
+    },
+    {
+      "t_s": 23.5,
+      "type": "transition",
+      "description": "halo 6→7",
+      "scene": 6
+    },
+    {
+      "t_s": 24.5,
+      "type": "apparition",
+      "description": "texte « Ta visibilité »",
+      "scene": 7
+    },
+    {
+      "t_s": 25.1,
+      "type": "apparition",
+      "description": "mot-clé « progresse »",
+      "scene": 7
+    },
+    {
+      "t_s": 25.8,
+      "type": "apparition",
+      "description": "pop carte progression",
+      "scene": 7
+    },
+    {
+      "t_s": 26.2,
+      "type": "glissement",
+      "description": "courbe qui monte",
+      "scene": 7
+    },
+    {
+      "t_s": 26.8,
+      "type": "apparition",
+      "description": "pointe de courbe 1",
+      "scene": 7
+    },
+    {
+      "t_s": 27.15,
+      "type": "apparition",
+      "description": "pointe de courbe 2",
+      "scene": 7
+    },
+    {
+      "t_s": 27.9,
+      "type": "transition",
+      "description": "halo 7→8",
+      "scene": 7
+    },
+    {
+      "t_s": 28.9,
+      "type": "apparition",
+      "description": "texte « Ton site »",
+      "scene": 8
+    },
+    {
+      "t_s": 29.45,
+      "type": "apparition",
+      "description": "mot-clé « apparaît »",
+      "scene": 8
+    },
+    {
+      "t_s": 30.15,
+      "type": "apparition",
+      "description": "pop carte recherche",
+      "scene": 8
+    },
+    {
+      "t_s": 30.6,
+      "type": "validation",
+      "description": "position #1",
+      "scene": 8
+    },
+    {
+      "t_s": 31.1,
+      "type": "validation",
+      "description": "confirmation résultat",
+      "scene": 8
+    },
+    {
+      "t_s": 31.7,
+      "type": "transition",
+      "description": "halo 8→9",
+      "scene": 8
+    },
+    {
+      "t_s": 32.65,
+      "type": "apparition",
+      "description": "texte « La formation : »",
+      "scene": 9
+    },
+    {
+      "t_s": 33.05,
+      "type": "apparition",
+      "description": "texte « Référencer son site »",
+      "scene": 9
+    },
+    {
+      "t_s": 33.45,
+      "type": "apparition",
+      "description": "mot-clé formation",
+      "scene": 9
+    },
+    {
+      "t_s": 33.95,
+      "type": "apparition",
+      "description": "pop carte modules",
+      "scene": 9
+    },
+    {
+      "t_s": 34.4,
+      "type": "validation",
+      "description": "check module 1 (pitch ascendant)",
+      "scene": 9
+    },
+    {
+      "t_s": 34.62,
+      "type": "validation",
+      "description": "check module 2 (pitch ascendant)",
+      "scene": 9
+    },
+    {
+      "t_s": 34.84,
+      "type": "validation",
+      "description": "check module 3 (pitch ascendant)",
+      "scene": 9
+    },
+    {
+      "t_s": 35.06,
+      "type": "validation",
+      "description": "check module 4 (pitch ascendant)",
+      "scene": 9
+    },
+    {
+      "t_s": 35.28,
+      "type": "validation",
+      "description": "check module 5 (pitch ascendant)",
+      "scene": 9
+    },
+    {
+      "t_s": 35.6,
+      "type": "validation",
+      "description": "modules validés",
+      "scene": 9
+    },
+    {
+      "t_s": 36.1,
+      "type": "transition",
+      "description": "halo 9→10",
+      "scene": 9
+    },
+    {
+      "t_s": 37.05,
+      "type": "apparition",
+      "description": "titre ligne 1",
+      "scene": 10
+    },
+    {
+      "t_s": 37.35,
+      "type": "apparition",
+      "description": "titre ligne 2",
+      "scene": 10
+    },
+    {
+      "t_s": 37.85,
+      "type": "transition",
+      "description": "trait turquoise",
+      "scene": 10
+    },
+    {
+      "t_s": 38.2,
+      "type": "apparition",
+      "description": "pastille lien",
+      "scene": 10
+    },
+    {
+      "t_s": 38.55,
+      "type": "apparition",
+      "description": "carte Instagram",
+      "scene": 10
+    },
+    {
+      "t_s": 39.5,
+      "type": "validation",
+      "description": "écran final marque",
+      "scene": 10
+    }
+  ],
+  "poses": [
+    {
+      "slug": "tick-1",
+      "t_evenement_s": 0.3,
+      "peak_ms": 3,
+      "depart_s": 0.297,
+      "gain_db": -12.0,
+      "type_evenement": "apparition",
+      "description": "texte « Ton site existe. »",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tick-2",
+      "t_evenement_s": 1.0,
+      "peak_ms": 2,
+      "depart_s": 0.998,
+      "gain_db": -12.0,
+      "type_evenement": "apparition",
+      "description": "mot-clé « Google »",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tick-3",
+      "t_evenement_s": 1.6,
+      "peak_ms": 3,
+      "depart_s": 1.597,
+      "gain_db": -12.0,
+      "type_evenement": "apparition",
+      "description": "texte « ne le trouve pas. »",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "pop-1",
+      "t_evenement_s": 2.1,
+      "peak_ms": 0,
+      "depart_s": 2.1,
+      "gain_db": -8.0,
+      "type_evenement": "apparition",
+      "description": "pop carte recherche",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "whoosh-A",
+      "t_evenement_s": 2.9,
+      "peak_ms": 180,
+      "depart_s": 2.72,
+      "gain_db": -6.0,
+      "type_evenement": "transition",
+      "description": "halo 1→2",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tick-4",
+      "t_evenement_s": 3.9,
+      "peak_ms": 2,
+      "depart_s": 3.898,
+      "gain_db": -12.0,
+      "type_evenement": "apparition",
+      "description": "texte « Tu cherches ton activité. »",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "pop-2",
+      "t_evenement_s": 5.15,
+      "peak_ms": 0,
+      "depart_s": 5.15,
+      "gain_db": -8.0,
+      "type_evenement": "apparition",
+      "description": "pop carte résultats",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tick-5",
+      "t_evenement_s": 5.35,
+      "peak_ms": 0,
+      "depart_s": 5.35,
+      "gain_db": -12.0,
+      "type_evenement": "apparition",
+      "description": "résultat 1",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tick-6",
+      "t_evenement_s": 5.57,
+      "peak_ms": 3,
+      "depart_s": 5.567,
+      "gain_db": -12.0,
+      "type_evenement": "apparition",
+      "description": "résultat 2",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tick-7",
+      "t_evenement_s": 5.79,
+      "peak_ms": 3,
+      "depart_s": 5.787,
+      "gain_db": -12.0,
+      "type_evenement": "apparition",
+      "description": "résultat 3",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "impact-1",
+      "t_evenement_s": 6.05,
+      "peak_ms": 230,
+      "depart_s": 5.82,
+      "gain_db": -5.0,
+      "type_evenement": "apparition",
+      "description": "mot-clé « pas ton site »",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tick-8",
+      "t_evenement_s": 6.25,
+      "peak_ms": 2,
+      "depart_s": 6.248,
+      "gain_db": -12.0,
+      "type_evenement": "apparition",
+      "description": "surligneur turquoise",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "whoosh-B",
+      "t_evenement_s": 7.3,
+      "peak_ms": 147,
+      "depart_s": 7.153,
+      "gain_db": -6.0,
+      "type_evenement": "transition",
+      "description": "halo 2→3",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tick-10",
+      "t_evenement_s": 8.3,
+      "peak_ms": 3,
+      "depart_s": 8.297,
+      "gain_db": -12.0,
+      "type_evenement": "apparition",
+      "description": "texte « Côté visites : »",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tick-11",
+      "t_evenement_s": 8.95,
+      "peak_ms": 3,
+      "depart_s": 8.947,
+      "gain_db": -12.0,
+      "type_evenement": "apparition",
+      "description": "mot-clé « quasi rien »",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "pop-3",
+      "t_evenement_s": 9.55,
+      "peak_ms": 0,
+      "depart_s": 9.55,
+      "gain_db": -8.0,
+      "type_evenement": "apparition",
+      "description": "pop carte stats",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "glide-1",
+      "t_evenement_s": 9.85,
+      "peak_ms": 194,
+      "depart_s": 9.656,
+      "gain_db": -7.0,
+      "type_evenement": "glissement",
+      "description": "courbe plate qui se trace",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "whoosh-C",
+      "t_evenement_s": 11.3,
+      "peak_ms": 188,
+      "depart_s": 11.112,
+      "gain_db": -6.0,
+      "type_evenement": "transition",
+      "description": "halo 3→4",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tick-12",
+      "t_evenement_s": 12.3,
+      "peak_ms": 0,
+      "depart_s": 12.3,
+      "gain_db": -12.0,
+      "type_evenement": "apparition",
+      "description": "texte « La méthode : »",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tick-1",
+      "t_evenement_s": 13.45,
+      "peak_ms": 3,
+      "depart_s": 13.447,
+      "gain_db": -12.0,
+      "type_evenement": "apparition",
+      "description": "étape 01",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tick-2",
+      "t_evenement_s": 13.87,
+      "peak_ms": 2,
+      "depart_s": 13.868,
+      "gain_db": -12.0,
+      "type_evenement": "apparition",
+      "description": "étape 02",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tick-3",
+      "t_evenement_s": 14.29,
+      "peak_ms": 3,
+      "depart_s": 14.287,
+      "gain_db": -12.0,
+      "type_evenement": "apparition",
+      "description": "étape 03",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "whoosh-A",
+      "t_evenement_s": 15.1,
+      "peak_ms": 180,
+      "depart_s": 14.92,
+      "gain_db": -6.0,
+      "type_evenement": "transition",
+      "description": "halo 4→5",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tick-4",
+      "t_evenement_s": 16.1,
+      "peak_ms": 2,
+      "depart_s": 16.098,
+      "gain_db": -12.0,
+      "type_evenement": "apparition",
+      "description": "texte « Tu trouves ce que »",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tick-5",
+      "t_evenement_s": 16.65,
+      "peak_ms": 0,
+      "depart_s": 16.65,
+      "gain_db": -12.0,
+      "type_evenement": "apparition",
+      "description": "mot-clé « tes clients »",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "pop-4",
+      "t_evenement_s": 17.65,
+      "peak_ms": 0,
+      "depart_s": 17.65,
+      "gain_db": -8.0,
+      "type_evenement": "apparition",
+      "description": "pop carte mots-clés",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "pop-3",
+      "t_evenement_s": 18.1,
+      "peak_ms": 0,
+      "depart_s": 18.1,
+      "gain_db": -8.0,
+      "type_evenement": "apparition",
+      "description": "barre 1 (pitch ascendant)",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "pop-1",
+      "t_evenement_s": 18.36,
+      "peak_ms": 0,
+      "depart_s": 18.36,
+      "gain_db": -8.0,
+      "type_evenement": "apparition",
+      "description": "barre 2 (pitch ascendant)",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "pop-4",
+      "t_evenement_s": 18.62,
+      "peak_ms": 0,
+      "depart_s": 18.62,
+      "gain_db": -8.0,
+      "type_evenement": "apparition",
+      "description": "barre 3 (pitch ascendant)",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "whoosh-B",
+      "t_evenement_s": 19.5,
+      "peak_ms": 147,
+      "depart_s": 19.353,
+      "gain_db": -6.0,
+      "type_evenement": "transition",
+      "description": "halo 5→6",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tick-6",
+      "t_evenement_s": 20.5,
+      "peak_ms": 3,
+      "depart_s": 20.497,
+      "gain_db": -12.0,
+      "type_evenement": "apparition",
+      "description": "texte « Tu réponds à une »",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tick-7",
+      "t_evenement_s": 21.05,
+      "peak_ms": 3,
+      "depart_s": 21.047,
+      "gain_db": -12.0,
+      "type_evenement": "apparition",
+      "description": "mot-clé « vraie question »",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "pop-5",
+      "t_evenement_s": 21.75,
+      "peak_ms": 0,
+      "depart_s": 21.75,
+      "gain_db": -8.0,
+      "type_evenement": "apparition",
+      "description": "pop carte article",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "success-A",
+      "t_evenement_s": 22.3,
+      "peak_ms": 162,
+      "depart_s": 22.138,
+      "gain_db": -9.0,
+      "type_evenement": "validation",
+      "description": "check article",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "whoosh-C",
+      "t_evenement_s": 23.5,
+      "peak_ms": 188,
+      "depart_s": 23.312,
+      "gain_db": -6.0,
+      "type_evenement": "transition",
+      "description": "halo 6→7",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tick-8",
+      "t_evenement_s": 24.5,
+      "peak_ms": 2,
+      "depart_s": 24.498,
+      "gain_db": -12.0,
+      "type_evenement": "apparition",
+      "description": "texte « Ta visibilité »",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tick-10",
+      "t_evenement_s": 25.1,
+      "peak_ms": 3,
+      "depart_s": 25.097,
+      "gain_db": -12.0,
+      "type_evenement": "apparition",
+      "description": "mot-clé « progresse »",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "pop-1",
+      "t_evenement_s": 25.8,
+      "peak_ms": 0,
+      "depart_s": 25.8,
+      "gain_db": -8.0,
+      "type_evenement": "apparition",
+      "description": "pop carte progression",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "glide-2",
+      "t_evenement_s": 26.2,
+      "peak_ms": 357,
+      "depart_s": 25.843,
+      "gain_db": -7.0,
+      "type_evenement": "glissement",
+      "description": "courbe qui monte",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tick-11",
+      "t_evenement_s": 26.8,
+      "peak_ms": 3,
+      "depart_s": 26.797,
+      "gain_db": -12.0,
+      "type_evenement": "apparition",
+      "description": "pointe de courbe 1",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tick-12",
+      "t_evenement_s": 27.15,
+      "peak_ms": 0,
+      "depart_s": 27.15,
+      "gain_db": -12.0,
+      "type_evenement": "apparition",
+      "description": "pointe de courbe 2",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "whoosh-A",
+      "t_evenement_s": 27.9,
+      "peak_ms": 180,
+      "depart_s": 27.72,
+      "gain_db": -6.0,
+      "type_evenement": "transition",
+      "description": "halo 7→8",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tick-4",
+      "t_evenement_s": 28.9,
+      "peak_ms": 2,
+      "depart_s": 28.898,
+      "gain_db": -12.0,
+      "type_evenement": "apparition",
+      "description": "texte « Ton site »",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tick-6",
+      "t_evenement_s": 29.45,
+      "peak_ms": 3,
+      "depart_s": 29.447,
+      "gain_db": -12.0,
+      "type_evenement": "apparition",
+      "description": "mot-clé « apparaît »",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "pop-2",
+      "t_evenement_s": 30.15,
+      "peak_ms": 0,
+      "depart_s": 30.15,
+      "gain_db": -8.0,
+      "type_evenement": "apparition",
+      "description": "pop carte recherche",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "impact-2",
+      "t_evenement_s": 30.6,
+      "peak_ms": 202,
+      "depart_s": 30.398,
+      "gain_db": -5.0,
+      "type_evenement": "validation",
+      "description": "position #1",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "success-B",
+      "t_evenement_s": 31.1,
+      "peak_ms": 138,
+      "depart_s": 30.962,
+      "gain_db": -9.0,
+      "type_evenement": "validation",
+      "description": "confirmation résultat",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "whoosh-B",
+      "t_evenement_s": 31.7,
+      "peak_ms": 147,
+      "depart_s": 31.553,
+      "gain_db": -6.0,
+      "type_evenement": "transition",
+      "description": "halo 8→9",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tick-7",
+      "t_evenement_s": 32.65,
+      "peak_ms": 3,
+      "depart_s": 32.647,
+      "gain_db": -12.0,
+      "type_evenement": "apparition",
+      "description": "texte « La formation : »",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tick-8",
+      "t_evenement_s": 33.05,
+      "peak_ms": 2,
+      "depart_s": 33.048,
+      "gain_db": -12.0,
+      "type_evenement": "apparition",
+      "description": "texte « Référencer son site »",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tick-10",
+      "t_evenement_s": 33.45,
+      "peak_ms": 3,
+      "depart_s": 33.447,
+      "gain_db": -12.0,
+      "type_evenement": "apparition",
+      "description": "mot-clé formation",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "pop-3",
+      "t_evenement_s": 33.95,
+      "peak_ms": 0,
+      "depart_s": 33.95,
+      "gain_db": -8.0,
+      "type_evenement": "apparition",
+      "description": "pop carte modules",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tick-9",
+      "t_evenement_s": 34.4,
+      "peak_ms": 3,
+      "depart_s": 34.397,
+      "gain_db": -12.0,
+      "type_evenement": "validation",
+      "description": "check module 1 (pitch ascendant)",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tick-3",
+      "t_evenement_s": 34.62,
+      "peak_ms": 3,
+      "depart_s": 34.617,
+      "gain_db": -12.0,
+      "type_evenement": "validation",
+      "description": "check module 2 (pitch ascendant)",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tick-1",
+      "t_evenement_s": 34.84,
+      "peak_ms": 3,
+      "depart_s": 34.837,
+      "gain_db": -12.0,
+      "type_evenement": "validation",
+      "description": "check module 3 (pitch ascendant)",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tick-5",
+      "t_evenement_s": 35.06,
+      "peak_ms": 0,
+      "depart_s": 35.06,
+      "gain_db": -12.0,
+      "type_evenement": "validation",
+      "description": "check module 4 (pitch ascendant)",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tick-2",
+      "t_evenement_s": 35.28,
+      "peak_ms": 2,
+      "depart_s": 35.278,
+      "gain_db": -12.0,
+      "type_evenement": "validation",
+      "description": "check module 5 (pitch ascendant)",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "success-C",
+      "t_evenement_s": 35.6,
+      "peak_ms": 159,
+      "depart_s": 35.441,
+      "gain_db": -9.0,
+      "type_evenement": "validation",
+      "description": "modules validés",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "whoosh-C",
+      "t_evenement_s": 36.1,
+      "peak_ms": 188,
+      "depart_s": 35.912,
+      "gain_db": -6.0,
+      "type_evenement": "transition",
+      "description": "halo 9→10",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tick-11",
+      "t_evenement_s": 37.05,
+      "peak_ms": 3,
+      "depart_s": 37.047,
+      "gain_db": -12.0,
+      "type_evenement": "apparition",
+      "description": "titre ligne 1",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "tick-12",
+      "t_evenement_s": 37.35,
+      "peak_ms": 0,
+      "depart_s": 37.35,
+      "gain_db": -12.0,
+      "type_evenement": "apparition",
+      "description": "titre ligne 2",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "whoosh-D",
+      "t_evenement_s": 37.85,
+      "peak_ms": 369,
+      "depart_s": 37.481,
+      "gain_db": -6.0,
+      "type_evenement": "transition",
+      "description": "trait turquoise",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "pop-4",
+      "t_evenement_s": 38.2,
+      "peak_ms": 0,
+      "depart_s": 38.2,
+      "gain_db": -8.0,
+      "type_evenement": "apparition",
+      "description": "pastille lien",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "pop-5",
+      "t_evenement_s": 38.55,
+      "peak_ms": 0,
+      "depart_s": 38.55,
+      "gain_db": -8.0,
+      "type_evenement": "apparition",
+      "description": "carte Instagram",
+      "url_source": null,
+      "license": "CC0-1.0"
+    },
+    {
+      "slug": "logo-final",
+      "t_evenement_s": 39.5,
+      "peak_ms": 435,
+      "depart_s": 39.065,
+      "gain_db": -4.5,
+      "type_evenement": "validation",
+      "description": "écran final marque",
+      "url_source": null,
+      "license": "CC0-1.0"
+    }
+  ],
+  "mesures_mix": {
+    "lufs_integre": -27.0,
+    "pic_dbfs": -8.4,
+    "sans_saturation": true
   },
-  {
-   "t_s": 2.95,
-   "type": "transition",
-   "description": "halo transition scène 1 -> 2",
-   "scene": 1,
-   "source": "roteiro"
+  "etape4_inspection_audio": {
+    "saturation": 0,
+    "silences_anormaux": [
+      {
+        "inicio_s": 1.6,
+        "dur_s": 1.2
+      },
+      {
+        "inicio_s": 3.1,
+        "dur_s": 0.8
+      },
+      {
+        "inicio_s": 3.9,
+        "dur_s": 1.4
+      },
+      {
+        "inicio_s": 6.3,
+        "dur_s": 0.9
+      },
+      {
+        "inicio_s": 7.5,
+        "dur_s": 0.8
+      },
+      {
+        "inicio_s": 9.0,
+        "dur_s": 0.8
+      },
+      {
+        "inicio_s": 10.1,
+        "dur_s": 1.1
+      },
+      {
+        "inicio_s": 11.5,
+        "dur_s": 0.8
+      },
+      {
+        "inicio_s": 12.3,
+        "dur_s": 1.1
+      },
+      {
+        "inicio_s": 15.3,
+        "dur_s": 0.8
+      },
+      {
+        "inicio_s": 16.7,
+        "dur_s": 2.7
+      },
+      {
+        "inicio_s": 19.7,
+        "dur_s": 0.8
+      },
+      {
+        "inicio_s": 21.1,
+        "dur_s": 1.2
+      },
+      {
+        "inicio_s": 22.6,
+        "dur_s": 0.8
+      },
+      {
+        "inicio_s": 23.7,
+        "dur_s": 0.8
+      },
+      {
+        "inicio_s": 25.1,
+        "dur_s": 0.9
+      },
+      {
+        "inicio_s": 28.1,
+        "dur_s": 0.8
+      },
+      {
+        "inicio_s": 29.5,
+        "dur_s": 1.0
+      },
+      {
+        "inicio_s": 31.9,
+        "dur_s": 0.8
+      },
+      {
+        "inicio_s": 33.5,
+        "dur_s": 0.9
+      },
+      {
+        "inicio_s": 36.3,
+        "dur_s": 0.7
+      },
+      {
+        "inicio_s": 37.9,
+        "dur_s": 1.2
+      }
+    ],
+    "sauts_volume": [
+      {
+        "segundo": 6.0,
+        "de_lufs": -34.4,
+        "para_lufs": -43.9
+      },
+      {
+        "segundo": 14.4,
+        "de_lufs": -34.2,
+        "para_lufs": -45.3
+      },
+      {
+        "segundo": 18.2,
+        "de_lufs": -34.4,
+        "para_lufs": -46.3
+      },
+      {
+        "segundo": 20.5,
+        "de_lufs": -41.6,
+        "para_lufs": -35.1
+      },
+      {
+        "segundo": 22.6,
+        "de_lufs": -35.1,
+        "para_lufs": -44.4
+      },
+      {
+        "segundo": 24.2,
+        "de_lufs": -45.4,
+        "para_lufs": -33.9
+      },
+      {
+        "segundo": 34.8,
+        "de_lufs": -34.8,
+        "para_lufs": -49.1
+      },
+      {
+        "segundo": 36.7,
+        "de_lufs": -45.4,
+        "para_lufs": -33.9
+      },
+      {
+        "segundo": 40.2,
+        "de_lufs": -34.6,
+        "para_lufs": -27.1
+      }
+    ],
+    "lufs_integre": -27.0,
+    "pic_dbfs": -8.4
   },
-  {
-   "t_s": 5.25,
-   "type": "apparition",
-   "description": "pop de la carte résultats Google",
-   "scene": 2,
-   "source": "roteiro"
-  },
-  {
-   "t_s": 7.35,
-   "type": "transition",
-   "description": "halo transition scène 2 -> 3",
-   "scene": 2,
-   "source": "roteiro"
-  },
-  {
-   "t_s": 11.35,
-   "type": "transition",
-   "description": "halo transition scène 3 -> 4",
-   "scene": 3,
-   "source": "roteiro"
-  },
-  {
-   "t_s": 12.1,
-   "type": "transition",
-   "description": "halo vers la méthode (étape par étape)",
-   "scene": 4,
-   "source": "roteiro"
-  },
-  {
-   "t_s": 15.15,
-   "type": "transition",
-   "description": "halo transition scène 4 -> 5",
-   "scene": 4,
-   "source": "roteiro"
-  },
-  {
-   "t_s": 17.75,
-   "type": "apparition",
-   "description": "pop carte mots-clés + barres",
-   "scene": 5,
-   "source": "roteiro"
-  },
-  {
-   "t_s": 19.55,
-   "type": "transition",
-   "description": "halo transition scène 5 -> 6",
-   "scene": 5,
-   "source": "roteiro"
-  },
-  {
-   "t_s": 21.85,
-   "type": "apparition",
-   "description": "pop carte « QUESTION »",
-   "scene": 6,
-   "source": "roteiro"
-  },
-  {
-   "t_s": 23.55,
-   "type": "transition",
-   "description": "halo transition scène 6 -> 7",
-   "scene": 6,
-   "source": "roteiro"
-  },
-  {
-   "t_s": 26.300000000000004,
-   "type": "glissement",
-   "description": "tracé progressif de la courbe de progression",
-   "scene": 7,
-   "source": "roteiro"
-  },
-  {
-   "t_s": 27.95,
-   "type": "transition",
-   "description": "halo transition scène 7 -> 8",
-   "scene": 7,
-   "source": "roteiro"
-  },
-  {
-   "t_s": 29.6,
-   "type": "validation",
-   "description": "« Ton site apparaît. » — mot-clé validé",
-   "scene": 8,
-   "source": "roteiro"
-  },
-  {
-   "t_s": 31.75,
-   "type": "transition",
-   "description": "halo transition scène 8 -> 9",
-   "scene": 8,
-   "source": "roteiro"
-  },
-  {
-   "t_s": 32.5,
-   "type": "transition",
-   "description": "halo vers la présentation de la formation",
-   "scene": 9,
-   "source": "roteiro"
-  },
-  {
-   "t_s": 36.15,
-   "type": "transition",
-   "description": "halo transition scène 9 -> 10",
-   "scene": 9,
-   "source": "roteiro"
-  },
-  {
-   "t_s": 37.0,
-   "type": "apparition",
-   "description": "carte finale CTA Le Cortex Business",
-   "scene": 10,
-   "source": "roteiro"
-  },
-  {
-   "t_s": 39.4,
-   "type": "validation",
-   "description": "branding final site + Instagram",
-   "scene": 10,
-   "source": "roteiro"
+  "etape5_controle": {
+    "ok": true,
+    "erreurs": [],
+    "avertissements": []
   }
- ],
- "plan": [
-  {
-   "t_s": 0.45,
-   "type": "apparition",
-   "description": "entrée du texte « Ton site existe. »",
-   "scene": 1,
-   "source": "roteiro",
-   "statut": "PROPOSE",
-   "slug": "ui-click-08",
-   "titre": "Soft Pop UI Element Appear 02",
-   "mp3_ecoute": "https://sfxmint.com/dl/ui-element-appear-02.mp3",
-   "wav_url": "https://sfxmint.com/dl/ui-click-08.wav",
-   "license": "CC0",
-   "alternatives": [
-    "ui-pop-68",
-    "checkmark-02"
-   ],
-   "gain_db": -10.0,
-   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
-  },
-  {
-   "t_s": 2.95,
-   "type": "transition",
-   "description": "halo transition scène 1 -> 2",
-   "scene": 1,
-   "source": "roteiro",
-   "statut": "PROPOSE",
-   "slug": "short-video-whoosh-04",
-   "titre": "Short Video Swoosh 01",
-   "mp3_ecoute": "https://sfxmint.com/dl/short-video-swoosh-01.mp3",
-   "wav_url": "https://sfxmint.com/dl/short-video-whoosh-04.wav",
-   "license": "CC0",
-   "alternatives": [
-    "water-whoosh-02",
-    "enemy-encounter-07"
-   ],
-   "gain_db": -12.0,
-   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
-  },
-  {
-   "t_s": 5.25,
-   "type": "apparition",
-   "description": "pop de la carte résultats Google",
-   "scene": 2,
-   "source": "roteiro",
-   "statut": "PROPOSE",
-   "slug": "ui-click-08",
-   "titre": "Soft Menu Pop 68",
-   "mp3_ecoute": "https://sfxmint.com/dl/ui-pop-68.mp3",
-   "wav_url": "https://sfxmint.com/dl/ui-click-08.wav",
-   "license": "CC0",
-   "alternatives": [
-    "ui-pop-68",
-    "checkmark-02"
-   ],
-   "gain_db": -10.0,
-   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
-  },
-  {
-   "t_s": 7.35,
-   "type": "transition",
-   "description": "halo transition scène 2 -> 3",
-   "scene": 2,
-   "source": "roteiro",
-   "statut": "PROPOSE",
-   "slug": "short-video-whoosh-04",
-   "titre": "Rain Gust Water Whoosh 02",
-   "mp3_ecoute": "https://sfxmint.com/dl/water-whoosh-02.mp3",
-   "wav_url": "https://sfxmint.com/dl/short-video-whoosh-04.wav",
-   "license": "CC0",
-   "alternatives": [
-    "water-whoosh-02",
-    "enemy-encounter-07"
-   ],
-   "gain_db": -12.0,
-   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
-  },
-  {
-   "t_s": 11.35,
-   "type": "transition",
-   "description": "halo transition scène 3 -> 4",
-   "scene": 3,
-   "source": "roteiro",
-   "statut": "PROPOSE",
-   "slug": "short-video-whoosh-04",
-   "titre": "Soft Air Whoosh Transition 44",
-   "mp3_ecoute": "https://sfxmint.com/dl/transition-whoosh-44.mp3",
-   "wav_url": "https://sfxmint.com/dl/short-video-whoosh-04.wav",
-   "license": "CC0",
-   "alternatives": [
-    "enemy-encounter-07",
-    "transition-whoosh-44"
-   ],
-   "gain_db": -12.0,
-   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
-  },
-  {
-   "t_s": 12.1,
-   "type": "transition",
-   "description": "halo vers la méthode (étape par étape)",
-   "scene": 4,
-   "source": "roteiro",
-   "statut": "PROPOSE",
-   "slug": "short-video-whoosh-04",
-   "titre": "Short Video Whoosh 03",
-   "mp3_ecoute": "https://sfxmint.com/dl/short-video-whoosh-03.mp3",
-   "wav_url": "https://sfxmint.com/dl/short-video-whoosh-04.wav",
-   "license": "CC0",
-   "alternatives": [
-    "water-whoosh-02",
-    "enemy-encounter-07"
-   ],
-   "gain_db": -12.0,
-   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
-  },
-  {
-   "t_s": 15.15,
-   "type": "transition",
-   "description": "halo transition scène 4 -> 5",
-   "scene": 4,
-   "source": "roteiro",
-   "statut": "PROPOSE",
-   "slug": "short-video-whoosh-04",
-   "titre": "Short Video Swoosh 01",
-   "mp3_ecoute": "https://sfxmint.com/dl/short-video-swoosh-01.mp3",
-   "wav_url": "https://sfxmint.com/dl/short-video-whoosh-04.wav",
-   "license": "CC0",
-   "alternatives": [
-    "water-whoosh-02",
-    "enemy-encounter-07"
-   ],
-   "gain_db": -12.0,
-   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
-  },
-  {
-   "t_s": 17.75,
-   "type": "apparition",
-   "description": "pop carte mots-clés + barres",
-   "scene": 5,
-   "source": "roteiro",
-   "statut": "PROPOSE",
-   "slug": "ui-click-08",
-   "titre": "Small Pop Checkmark 02",
-   "mp3_ecoute": "https://sfxmint.com/dl/checkmark-02.mp3",
-   "wav_url": "https://sfxmint.com/dl/ui-click-08.wav",
-   "license": "CC0",
-   "alternatives": [
-    "ui-pop-68",
-    "checkmark-02"
-   ],
-   "gain_db": -10.0,
-   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
-  },
-  {
-   "t_s": 19.55,
-   "type": "transition",
-   "description": "halo transition scène 5 -> 6",
-   "scene": 5,
-   "source": "roteiro",
-   "statut": "PROPOSE",
-   "slug": "short-video-whoosh-04",
-   "titre": "Short Video Swoosh 01",
-   "mp3_ecoute": "https://sfxmint.com/dl/short-video-swoosh-01.mp3",
-   "wav_url": "https://sfxmint.com/dl/short-video-whoosh-04.wav",
-   "license": "CC0",
-   "alternatives": [
-    "water-whoosh-02",
-    "enemy-encounter-07"
-   ],
-   "gain_db": -12.0,
-   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
-  },
-  {
-   "t_s": 21.85,
-   "type": "apparition",
-   "description": "pop carte « QUESTION »",
-   "scene": 6,
-   "source": "roteiro",
-   "statut": "PROPOSE",
-   "slug": "ui-click-08",
-   "titre": "One Star Star Rating 10",
-   "mp3_ecoute": "https://sfxmint.com/dl/star-rating-10.mp3",
-   "wav_url": "https://sfxmint.com/dl/ui-click-08.wav",
-   "license": "CC0",
-   "alternatives": [
-    "ui-pop-68",
-    "checkmark-02"
-   ],
-   "gain_db": -10.0,
-   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
-  },
-  {
-   "t_s": 23.55,
-   "type": "transition",
-   "description": "halo transition scène 6 -> 7",
-   "scene": 6,
-   "source": "roteiro",
-   "statut": "PROPOSE",
-   "slug": "short-video-whoosh-04",
-   "titre": "Rain Gust Water Whoosh 02",
-   "mp3_ecoute": "https://sfxmint.com/dl/water-whoosh-02.mp3",
-   "wav_url": "https://sfxmint.com/dl/short-video-whoosh-04.wav",
-   "license": "CC0",
-   "alternatives": [
-    "water-whoosh-02",
-    "enemy-encounter-07"
-   ],
-   "gain_db": -12.0,
-   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
-  },
-  {
-   "t_s": 26.300000000000004,
-   "type": "glissement",
-   "description": "tracé progressif de la courbe de progression",
-   "scene": 7,
-   "source": "roteiro",
-   "statut": "PROPOSE",
-   "slug": "logo-reveal-03",
-   "titre": "Keycard Swipe Access Granted 01",
-   "mp3_ecoute": "https://sfxmint.com/dl/access-granted-01.mp3",
-   "wav_url": "https://sfxmint.com/dl/logo-reveal-03.wav",
-   "license": "CC0",
-   "alternatives": [
-    "eraser-08",
-    "ui-swipe-05"
-   ],
-   "gain_db": -14.0,
-   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
-  },
-  {
-   "t_s": 27.95,
-   "type": "transition",
-   "description": "halo transition scène 7 -> 8",
-   "scene": 7,
-   "source": "roteiro",
-   "statut": "PROPOSE",
-   "slug": "short-video-whoosh-04",
-   "titre": "Battle Swoosh Enemy Encounter 07",
-   "mp3_ecoute": "https://sfxmint.com/dl/enemy-encounter-07.mp3",
-   "wav_url": "https://sfxmint.com/dl/short-video-whoosh-04.wav",
-   "license": "CC0",
-   "alternatives": [
-    "water-whoosh-02",
-    "enemy-encounter-07"
-   ],
-   "gain_db": -12.0,
-   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
-  },
-  {
-   "t_s": 29.6,
-   "type": "validation",
-   "description": "« Ton site apparaît. » — mot-clé validé",
-   "scene": 8,
-   "source": "roteiro",
-   "statut": "PROPOSE",
-   "slug": "feedback-success-51",
-   "titre": "Success Chime Checkmark 03",
-   "mp3_ecoute": "https://sfxmint.com/dl/checkmark-03.mp3",
-   "wav_url": "https://sfxmint.com/dl/feedback-success-51.wav",
-   "license": "CC0",
-   "alternatives": [
-    "feedback-success-01",
-    "xylophone-note-04"
-   ],
-   "gain_db": -9.0,
-   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
-  },
-  {
-   "t_s": 31.75,
-   "type": "transition",
-   "description": "halo transition scène 8 -> 9",
-   "scene": 8,
-   "source": "roteiro",
-   "statut": "PROPOSE",
-   "slug": "short-video-whoosh-04",
-   "titre": "Soft Air Whoosh Transition 44",
-   "mp3_ecoute": "https://sfxmint.com/dl/transition-whoosh-44.mp3",
-   "wav_url": "https://sfxmint.com/dl/short-video-whoosh-04.wav",
-   "license": "CC0",
-   "alternatives": [
-    "water-whoosh-02",
-    "enemy-encounter-07"
-   ],
-   "gain_db": -12.0,
-   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
-  },
-  {
-   "t_s": 32.5,
-   "type": "transition",
-   "description": "halo vers la présentation de la formation",
-   "scene": 9,
-   "source": "roteiro",
-   "statut": "PROPOSE",
-   "slug": "short-video-whoosh-04",
-   "titre": "Rain Gust Water Whoosh 02",
-   "mp3_ecoute": "https://sfxmint.com/dl/water-whoosh-02.mp3",
-   "wav_url": "https://sfxmint.com/dl/short-video-whoosh-04.wav",
-   "license": "CC0",
-   "alternatives": [
-    "water-whoosh-02",
-    "enemy-encounter-07"
-   ],
-   "gain_db": -12.0,
-   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
-  },
-  {
-   "t_s": 36.15,
-   "type": "transition",
-   "description": "halo transition scène 9 -> 10",
-   "scene": 9,
-   "source": "roteiro",
-   "statut": "PROPOSE",
-   "slug": "short-video-whoosh-04",
-   "titre": "Soft Air Whoosh Transition 44",
-   "mp3_ecoute": "https://sfxmint.com/dl/transition-whoosh-44.mp3",
-   "wav_url": "https://sfxmint.com/dl/short-video-whoosh-04.wav",
-   "license": "CC0",
-   "alternatives": [
-    "enemy-encounter-07",
-    "transition-whoosh-44"
-   ],
-   "gain_db": -12.0,
-   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
-  },
-  {
-   "t_s": 37.0,
-   "type": "apparition",
-   "description": "carte finale CTA Le Cortex Business",
-   "scene": 10,
-   "source": "roteiro",
-   "statut": "PROPOSE",
-   "slug": "ui-click-08",
-   "titre": "Smoke Puff Summon Spell 08",
-   "mp3_ecoute": "https://sfxmint.com/dl/summon-spell-08.mp3",
-   "wav_url": "https://sfxmint.com/dl/ui-click-08.wav",
-   "license": "CC0",
-   "alternatives": [
-    "ui-pop-68",
-    "checkmark-02"
-   ],
-   "gain_db": -10.0,
-   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
-  },
-  {
-   "t_s": 39.4,
-   "type": "validation",
-   "description": "branding final site + Instagram",
-   "scene": 10,
-   "source": "roteiro",
-   "statut": "PROPOSE",
-   "slug": "feedback-success-51",
-   "titre": "Soft Rewarding Success Chime 01",
-   "mp3_ecoute": "https://sfxmint.com/dl/feedback-success-01.mp3",
-   "wav_url": "https://sfxmint.com/dl/feedback-success-51.wav",
-   "license": "CC0",
-   "alternatives": [
-    "feedback-success-01",
-    "xylophone-note-04"
-   ],
-   "gain_db": -9.0,
-   "note_provisoire": "pré-sélection avec les 4 sons SFXMint réels fournis dans le dépôt original — à remplacer par les sons choisis sur la page d'écoute (clé API gratuite requise pour télécharger)"
-  }
- ],
- "violations": []
 }

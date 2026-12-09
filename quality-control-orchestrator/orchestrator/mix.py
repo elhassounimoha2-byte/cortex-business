@@ -53,6 +53,8 @@ def mixer(video: Path, plan: list[dict], fichiers: dict[str, Path],
         filtres.append(f"[{i + 1}:a]volume={gain}dB,adelay={int(depart * 1000)}|{int(depart * 1000)}[s{i}]")
         poses.append({"slug": slug, "t_evenement_s": cue["t_s"], "peak_ms": pk,
                       "depart_s": round(depart, 3), "gain_db": gain,
+                      "type_evenement": cue.get("type_evenement"),
+                      "description": cue.get("description"),
                       "url_source": cue.get("wav_url") or cue.get("mp3_ecoute"),
                       "license": cue.get("license", "CC0-1.0")})
     if not filtres:
