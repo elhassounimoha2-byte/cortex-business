@@ -101,3 +101,9 @@ Règle inscrite dans le skill (v6, avec marque `CORTEX`/`BUSINESS` et accent `#9
 - **CTA finale inchangée** (dernière scène identique à 100 % sur les 9 scripts) et logo CORTEX/BUSINESS géré par le lecteur (`CFG.brand`).
 - Utilisation : ouvrir `motion-studio-2.html` → coller un JSON de `scripts-v2/` → « Appliquer le script » → « Exporter la vidéo ». Le lecteur génère lui-même les SFX (laisser la case SFX cochée, musique décochée).
 - L'ancien lecteur `motion-studio.html` (v7) et le pipeline Python (`scripts/` + `construire_reel.py`) restent inchangés.
+
+## v12.4 — rendu final des 9 pubs corrigées (voie Python)
+
+- **Conversion v2 → moteur** : `quality-reports/motion-reels-epure/convertir_v2_moteur.py` traduit chaque JSON v2 (`scripts-v2/`) vers le vocabulaire du moteur Python (`scripts/pub-*.json`) : mapping des icônes Phosphor → noms v11 (`eye-slash`→`eyeoff`, `chart-line-up`→`trend`, `mouse-simple`→`mouse`, `rocket-launch`→`rocket`…), `flow`→`timeline`, `icons`→`notif`, suppression des champs `energy`/`sound`/`transition` (gérés par le pipeline). Les narrations corrigées en v12.1–v12.3 sont conservées à l'identique.
+- **Rendu + QC 9/9 VALIDE** : `construire_reel.py` régénère les 18 livrables `video/cortex-business-pub-{seo,biz,excel}-{1,2,3}-9x16.mp4` + `-sfx.mp3` (SFX uniquement, aucune musique). Contrôles : frames, poses sonores, durée 28,6–34,6 s, pic -5,1 à -6,2 dBFS, LUFS -24,6 à -25,8.
+- Les JSON v2 de `scripts-v2/` restent la référence source et fonctionnent dans `motion-studio-2.html` (SFX coché, Musique décochée) ; les scripts moteur de `scripts/` sont désormais synchronisés avec eux.

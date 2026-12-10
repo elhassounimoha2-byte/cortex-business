@@ -1,182 +1,192 @@
 {
-  "brand": {
-    "word1": "CORTEX",
-    "word2": "BUSINESS"
-  },
-  "colors": {
-    "dark": "#0B121F",
-    "accent": "#9AE6DC"
-  },
-  "scenes": [
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
     {
-      "type": "compose",
-      "dur": 3.2,
-      "texts": [
-        {
-          "t": "Tu n'as pas besoin",
-          "size": "M"
-        },
-        {
-          "t": "de budget.",
-          "size": "XL",
-          "hl": "budget"
-        }
-      ],
-      "visual": {
-        "kind": "icon",
-        "name": "heart"
-      },
-      "pulse": true
+     "t": "Tu n'as pas besoin",
+     "size": "M"
     },
     {
-      "type": "compose",
-      "dur": 3.2,
-      "texts": [
-        {
-          "t": "Tu as besoin",
-          "size": "XL"
-        },
-        {
-          "t": "de gens.",
-          "size": "XL",
-          "hl": "gens"
-        }
-      ],
-      "visual": {
-        "kind": "crowd",
-        "highlight": true
-      }
-    },
-    {
-      "type": "compose",
-      "dur": 3.4,
-      "texts": [
-        {
-          "t": "Des vidéos qui parlent",
-          "size": "M"
-        },
-        {
-          "t": "vrai.",
-          "size": "XL",
-          "hl": "vrai"
-        }
-      ],
-      "visual": {
-        "kind": "icon",
-        "name": "chat"
-      }
-    },
-    {
-      "type": "compose",
-      "dur": 3.4,
-      "texts": [
-        {
-          "t": "Un contenu utile attire,",
-          "size": "M"
-        },
-        {
-          "t": "sans forcer.",
-          "size": "L",
-          "hl": "sans forcer"
-        }
-      ],
-      "visual": {
-        "kind": "icon",
-        "name": "magnet"
-      }
-    },
-    {
-      "type": "compose",
-      "dur": 3.4,
-      "texts": [
-        {
-          "t": "Ce que la pub ne fait pas :",
-          "size": "M"
-        }
-      ],
-      "visual": {
-        "kind": "pills",
-        "items": [
-          "Ta voix",
-          "Ton histoire",
-          "Tes clients"
-        ]
-      }
-    },
-    {
-      "type": "compose",
-      "dur": 3.6,
-      "texts": [
-        {
-          "t": "Ça commence à zéro,",
-          "size": "M",
-          "hl": "zéro"
-        },
-        {
-          "t": "comme tout le monde.",
-          "size": "L"
-        }
-      ],
-      "visual": {
-        "kind": "notif",
-        "items": [
-          {
-            "t": "+1 abonné",
-            "s": "il y a 2 min"
-          },
-          {
-            "t": "Commentaire",
-            "s": "« bravo ! »"
-          },
-          {
-            "t": "3 partages",
-            "s": "cette semaine"
-          }
-        ]
-      },
-      "pulse": true
-    },
-    {
-      "type": "compose",
-      "dur": 3.6,
-      "texts": [
-        {
-          "t": "Formation",
-          "size": "M"
-        },
-        {
-          "t": "Développer",
-          "size": "L"
-        },
-        {
-          "t": "son business",
-          "size": "L"
-        },
-        {
-          "t": "sans publicité",
-          "size": "XL",
-          "hl": true
-        },
-        {
-          "t": "marketing organique · vidéo",
-          "size": "S"
-        }
-      ],
-      "visual": {
-        "kind": "icon",
-        "name": "star"
-      }
-    },
-    {
-      "type": "cta",
-      "dur": 6,
-      "pulse": true,
-      "title": "Le Cortex Business",
-      "siteLabel": "SITE WEB",
-      "url": "le-cortex-business.netlify.app",
-      "socialLabel": "INSTAGRAM",
-      "handle": "@le_cortex_business",
-      "badge": "IG"
+     "t": "de budget.",
+     "size": "XL",
+     "hl": "budget"
     }
-  ]
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "heart"
+   },
+   "layout": "top",
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "Tu as besoin",
+     "size": "M"
+    },
+    {
+     "t": "d'audience.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "crowd",
+    "highlight": true
+   },
+   "layout": "top"
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "Des vidéos qui parlent",
+     "size": "M"
+    },
+    {
+     "t": "vrai.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "chat"
+   },
+   "layout": "top"
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "texts": [
+    {
+     "t": "Un contenu utile attire,",
+     "size": "M"
+    },
+    {
+     "t": "sans forcer.",
+     "size": "L",
+     "hl": "sans forcer"
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "Attirer"
+     },
+     {
+      "t": "Fidéliser"
+     }
+    ]
+   },
+   "layout": "top"
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "La pub ne fait pas ça :",
+     "size": "M"
+    }
+   ],
+   "visual": {
+    "kind": "pills",
+    "items": [
+     "Ta voix",
+     "Ton histoire",
+     "Tes clients"
+    ]
+   },
+   "layout": "top"
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "Ça commence à zéro,",
+     "size": "M"
+    },
+    {
+     "t": "comme tout le monde.",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "notif",
+    "items": [
+     {
+      "t": "+1 abonné"
+     },
+     {
+      "t": "Commentaire"
+     },
+     {
+      "t": "3 partages"
+     }
+    ]
+   },
+   "layout": "top",
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Développer",
+     "size": "L"
+    },
+    {
+     "t": "son business",
+     "size": "L"
+    },
+    {
+     "t": "sans publicité",
+     "size": "L",
+     "hl": true
+    },
+    {
+     "t": "vidéo · contenu · communauté",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "rocket"
+   },
+   "layout": "top"
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
 }

@@ -10,34 +10,36 @@
  "scenes": [
   {
    "type": "compose",
-   "dur": 3.2,
+   "dur": 3,
    "texts": [
     {
-     "t": "Elle tape :",
-     "size": "S"
+     "t": "Un client tape :",
+     "size": "M"
     },
     {
-     "t": "« cordonnier près",
-     "size": "L"
+     "t": "« cordonnier",
+     "size": "XL",
+     "hl": true
     },
     {
-     "t": "de chez moi »",
-     "size": "L",
-     "hl": "chez moi"
+     "t": "près de chez moi »",
+     "size": "M"
     }
    ],
    "visual": {
-    "kind": "map",
-    "tag": "Trouvé près de chez moi"
+    "kind": "icon",
+    "name": "pin"
    },
-   "pulse": true
+   "layout": "bottom",
+   "pulse": true,
+   "rings": true
   },
   {
    "type": "compose",
-   "dur": 3.4,
+   "dur": 4,
    "texts": [
     {
-     "t": "Google répond avant toi :",
+     "t": "Google répond sans toi.",
      "size": "M"
     }
    ],
@@ -48,26 +50,32 @@
      "des avis",
      "des horaires"
     ]
-   }
+   },
+   "layout": "top"
   },
   {
    "type": "compose",
-   "dur": 3.2,
+   "dur": 3,
    "texts": [
     {
-     "t": "Ton site ? Absent.",
+     "t": "Ton site ?",
+     "size": "M"
+    },
+    {
+     "t": "Absent.",
      "size": "XL",
-     "hl": "Absent"
+     "hl": true
     }
    ],
    "visual": {
     "kind": "icon",
     "name": "cross"
-   }
+   },
+   "layout": "bottom"
   },
   {
    "type": "compose",
-   "dur": 3.4,
+   "dur": 4,
    "texts": [
     {
      "t": "Pourtant, ton métier",
@@ -91,20 +99,21 @@
      "title": "Toi",
      "sub": "la vraie réponse"
     }
-   }
+   },
+   "layout": "top"
   },
   {
    "type": "compose",
-   "dur": 3.4,
+   "dur": 3,
    "texts": [
     {
-     "t": "La solution : répondre",
+     "t": "Réponds aux vraies",
      "size": "M"
     },
     {
-     "t": "aux vraies questions.",
-     "size": "L",
-     "hl": "vraies questions"
+     "t": "questions.",
+     "size": "XL",
+     "hl": true
     }
    ],
    "visual": {
@@ -114,11 +123,12 @@
      "réponses utiles",
      "mots-clés justes"
     ]
-   }
+   },
+   "layout": "top"
   },
   {
    "type": "compose",
-   "dur": 3.6,
+   "dur": 3,
    "texts": [
     {
      "t": "Et Google finit",
@@ -131,12 +141,12 @@
     }
    ],
    "visual": {
-    "kind": "browser3d",
-    "url": "ton-site.fr",
-    "icon": "page",
-    "tag": "visible sur Google"
+    "kind": "grid",
+    "cols": 3,
+    "rows": 3,
+    "highlight": 0
    },
-   "pulse": true
+   "layout": "top"
   },
   {
    "type": "compose",
@@ -147,23 +157,28 @@
      "size": "M"
     },
     {
-     "t": "Référencer son site",
+     "t": "Référencer",
      "size": "L"
     },
     {
-     "t": "sur Google de A à Z",
-     "size": "L",
-     "hl": "de A à Z"
+     "t": "son site",
+     "size": "L"
     },
     {
-     "t": "7 modules · projet guidé",
+     "t": "sur Google",
+     "size": "XL",
+     "hl": true
+    },
+    {
+     "t": "de A à Z · 7 modules",
      "size": "S"
     }
    ],
    "visual": {
     "kind": "icon",
-    "name": "rocket"
-   }
+    "name": "trophy"
+   },
+   "layout": "top"
   },
   {
    "type": "cta",

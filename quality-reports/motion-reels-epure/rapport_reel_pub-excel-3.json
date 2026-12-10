@@ -1,16 +1,16 @@
 {
   "script": "skills-aux/motion-reels-epure/scripts/pub-excel-3.json",
   "erreurs": [],
-  "frames": 876,
-  "duree_attendue_s": 29.2,
-  "poses_sonores": 33,
-  "normalisation_boost_db": 2.9,
+  "frames": 918,
+  "duree_attendue_s": 30.6,
+  "poses_sonores": 35,
+  "normalisation_boost_db": 2.7,
   "video": "video/cortex-business-pub-excel-3-9x16.mp4",
   "mp3": "video/cortex-business-pub-excel-3-sfx.mp3",
-  "duree_reelle_s": 29.21,
+  "duree_reelle_s": 30.61,
   "mesures_audio": {
-    "lufs_integre": -24.5,
-    "pic_dbfs": -5.8,
+    "lufs_integre": -24.7,
+    "pic_dbfs": -5.7,
     "sans_saturation": true
   },
   "scan_frames": {

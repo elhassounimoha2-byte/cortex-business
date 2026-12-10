@@ -1,178 +1,197 @@
 {
-  "brand": {
-    "word1": "CORTEX",
-    "word2": "BUSINESS"
-  },
-  "colors": {
-    "dark": "#0B121F",
-    "accent": "#9AE6DC"
-  },
-  "scenes": [
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
     {
-      "type": "compose",
-      "dur": 3.2,
-      "texts": [
-        {
-          "t": "Une vidéo chaque semaine,",
-          "size": "M"
-        },
-        {
-          "t": "impossible ?",
-          "size": "XL",
-          "hl": "impossible ?"
-        }
-      ],
-      "visual": {
-        "kind": "icon",
-        "name": "video"
-      },
-      "pulse": true
+     "t": "Une vidéo par semaine,",
+     "size": "M"
     },
     {
-      "type": "compose",
-      "dur": 3.2,
-      "texts": [
-        {
-          "t": "D'abord l'idée.",
-          "size": "L",
-          "hl": "l'idée"
-        }
-      ],
-      "visual": {
-        "kind": "icon",
-        "name": "bulb"
-      }
-    },
-    {
-      "type": "compose",
-      "dur": 3.2,
-      "texts": [
-        {
-          "t": "Puis le script :",
-          "size": "M"
-        },
-        {
-          "t": "accroche · histoire · CTA",
-          "size": "S"
-        }
-      ],
-      "visual": {
-        "kind": "timeline",
-        "items": [
-          {
-            "t": "Accroche"
-          },
-          {
-            "t": "Histoire"
-          },
-          {
-            "t": "Démonstration"
-          },
-          {
-            "t": "CTA"
-          }
-        ]
-      }
-    },
-    {
-      "type": "compose",
-      "dur": 3.2,
-      "texts": [
-        {
-          "t": "La vidéo, sans",
-          "size": "M"
-        },
-        {
-          "t": "matériel pro.",
-          "size": "L",
-          "hl": "matériel pro"
-        }
-      ],
-      "visual": {
-        "kind": "icon",
-        "name": "camera"
-      }
-    },
-    {
-      "type": "compose",
-      "dur": 3.6,
-      "texts": [
-        {
-          "t": "Pas du talent :",
-          "size": "M"
-        },
-        {
-          "t": "un système.",
-          "size": "XL",
-          "hl": "un système"
-        }
-      ],
-      "visual": {
-        "kind": "list",
-        "items": [
-          "1 idée → 3 vidéos",
-          "10 scripts prêts à tourner",
-          "Un calendrier de 30 jours"
-        ]
-      }
-    },
-    {
-      "type": "compose",
-      "dur": 3.4,
-      "texts": [
-        {
-          "t": "Et ton audience arrive.",
-          "size": "L",
-          "hl": "arrive"
-        }
-      ],
-      "visual": {
-        "kind": "crowd",
-        "highlight": true
-      },
-      "pulse": true
-    },
-    {
-      "type": "compose",
-      "dur": 3.6,
-      "texts": [
-        {
-          "t": "Formation",
-          "size": "M"
-        },
-        {
-          "t": "Développer",
-          "size": "L"
-        },
-        {
-          "t": "son business",
-          "size": "L"
-        },
-        {
-          "t": "sans publicité",
-          "size": "XL",
-          "hl": true
-        },
-        {
-          "t": "marketing organique · vidéo",
-          "size": "S"
-        }
-      ],
-      "visual": {
-        "kind": "icon",
-        "name": "video"
-      }
-    },
-    {
-      "type": "cta",
-      "dur": 6,
-      "pulse": true,
-      "title": "Le Cortex Business",
-      "siteLabel": "SITE WEB",
-      "url": "le-cortex-business.netlify.app",
-      "socialLabel": "INSTAGRAM",
-      "handle": "@le_cortex_business",
-      "badge": "IG"
+     "t": "impossible ?",
+     "size": "XL",
+     "hl": true
     }
-  ]
+   ],
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "D'abord l'idée.",
+     "size": "L",
+     "hl": "l'idée"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "bulb"
+   },
+   "layout": "bottom"
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "texts": [
+    {
+     "t": "Puis le script :",
+     "size": "M"
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "Accroche"
+     },
+     {
+      "t": "Histoire"
+     },
+     {
+      "t": "Démo"
+     },
+     {
+      "t": "CTA"
+     }
+    ]
+   },
+   "layout": "top"
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "La vidéo, sans",
+     "size": "M"
+    },
+    {
+     "t": "matériel pro.",
+     "size": "L",
+     "hl": "matériel pro"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "camera"
+   },
+   "layout": "top"
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "texts": [
+    {
+     "t": "Ce n'est pas du talent :",
+     "size": "M"
+    },
+    {
+     "t": "un système.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "counter",
+    "from": 1,
+    "to": 3,
+    "label": "vidéos par idée",
+    "icon": "video"
+   },
+   "layout": "top"
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "Tout est prêt :",
+     "size": "M"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "10 scripts prêts",
+     "Un calendrier 30 jours"
+    ]
+   },
+   "layout": "top"
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "Et ton audience",
+     "size": "M"
+    },
+    {
+     "t": "arrive.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "crowd",
+    "highlight": true
+   },
+   "layout": "top",
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Développer",
+     "size": "L"
+    },
+    {
+     "t": "son business",
+     "size": "L"
+    },
+    {
+     "t": "sans publicité",
+     "size": "L",
+     "hl": true
+    },
+    {
+     "t": "vidéo · contenu · communauté",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "rocket"
+   },
+   "layout": "top"
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
 }

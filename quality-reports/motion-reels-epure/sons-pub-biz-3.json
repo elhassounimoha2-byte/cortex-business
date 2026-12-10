@@ -1,7 +1,7 @@
 {
   "note": "Plan de sound design automatique (SFX uniquement). Timings exacts du lecteur motion-studio.html. Sources : fichiers SFXMint réels CC0 1.0 + variantes DSP documentées (atrim/asetrate/areverse/lowpass/afade).",
   "script_source": "skills-aux/motion-reels-epure/scripts/pub-biz-3.json",
-  "duree_s": 29.8,
+  "duree_s": 28.6,
   "cues": [
     {
       "t_s": 0.12,
@@ -28,7 +28,7 @@
       "gain_db": -10.0
     },
     {
-      "t_s": 3.25,
+      "t_s": 3.05,
       "slug": "whoosh-A",
       "type_evenement": "transition",
       "description": "entree scene 2",
@@ -36,7 +36,7 @@
       "gain_db": -9.0
     },
     {
-      "t_s": 3.4,
+      "t_s": 3.2,
       "slug": "pop-4",
       "type_evenement": "apparition",
       "description": "visuel crowd",
@@ -44,15 +44,15 @@
       "gain_db": -10.0
     },
     {
-      "t_s": 3.92,
+      "t_s": 3.72,
       "slug": "tick-4",
       "type_evenement": "apparition",
-      "description": "texte « de gens. »",
+      "description": "texte « d'audience. »",
       "scene": 2,
       "gain_db": -12.0
     },
     {
-      "t_s": 6.45,
+      "t_s": 6.05,
       "slug": "whoosh-B",
       "type_evenement": "transition",
       "description": "entree scene 3",
@@ -60,7 +60,7 @@
       "gain_db": -9.0
     },
     {
-      "t_s": 6.6,
+      "t_s": 6.2,
       "slug": "pop-1",
       "type_evenement": "apparition",
       "description": "visuel icon",
@@ -68,7 +68,7 @@
       "gain_db": -10.0
     },
     {
-      "t_s": 7.12,
+      "t_s": 6.72,
       "slug": "tick-6",
       "type_evenement": "apparition",
       "description": "texte « vrai. »",
@@ -76,7 +76,7 @@
       "gain_db": -12.0
     },
     {
-      "t_s": 9.85,
+      "t_s": 9.05,
       "slug": "whoosh-C",
       "type_evenement": "transition",
       "description": "entree scene 4",
@@ -84,15 +84,7 @@
       "gain_db": -9.0
     },
     {
-      "t_s": 10.0,
-      "slug": "pop-3",
-      "type_evenement": "apparition",
-      "description": "visuel icon",
-      "scene": 4,
-      "gain_db": -10.0
-    },
-    {
-      "t_s": 10.52,
+      "t_s": 9.72,
       "slug": "tick-8",
       "type_evenement": "apparition",
       "description": "texte « sans forcer. »",
@@ -100,15 +92,7 @@
       "gain_db": -12.0
     },
     {
-      "t_s": 10.65,
-      "slug": "pop-2",
-      "type_evenement": "surlignage",
-      "description": "surligneur « sans forcer »",
-      "scene": 4,
-      "gain_db": -10.0
-    },
-    {
-      "t_s": 13.25,
+      "t_s": 13.05,
       "slug": "whoosh-D",
       "type_evenement": "transition",
       "description": "entree scene 5",
@@ -116,31 +100,31 @@
       "gain_db": -9.0
     },
     {
-      "t_s": 13.65,
-      "slug": "pop-4",
+      "t_s": 13.45,
+      "slug": "pop-3",
       "type_evenement": "apparition",
       "description": "pastille 1",
       "scene": 5,
       "gain_db": -10.0
     },
     {
-      "t_s": 14.0,
-      "slug": "pop-5",
+      "t_s": 13.8,
+      "slug": "pop-4",
       "type_evenement": "apparition",
       "description": "pastille 2",
       "scene": 5,
       "gain_db": -10.0
     },
     {
-      "t_s": 14.35,
-      "slug": "pop-1",
+      "t_s": 14.15,
+      "slug": "pop-5",
       "type_evenement": "apparition",
       "description": "pastille 3",
       "scene": 5,
       "gain_db": -10.0
     },
     {
-      "t_s": 16.65,
+      "t_s": 16.05,
       "slug": "whoosh-A",
       "type_evenement": "transition",
       "description": "entree scene 6",
@@ -148,15 +132,15 @@
       "gain_db": -9.0
     },
     {
-      "t_s": 17.02,
-      "slug": "tick-10",
+      "t_s": 16.42,
+      "slug": "tick-11",
       "type_evenement": "apparition",
-      "description": "texte « Ça commence à zéro, »",
+      "description": "texte « comme tout le monde. »",
       "scene": 6,
       "gain_db": -12.0
     },
     {
-      "t_s": 20.25,
+      "t_s": 19.05,
       "slug": "whoosh-B",
       "type_evenement": "transition",
       "description": "entree scene 7",
@@ -164,15 +148,15 @@
       "gain_db": -9.0
     },
     {
-      "t_s": 20.4,
-      "slug": "pop-4",
+      "t_s": 19.2,
+      "slug": "pop-2",
       "type_evenement": "apparition",
       "description": "visuel icon",
       "scene": 7,
       "gain_db": -10.0
     },
     {
-      "t_s": 20.62,
+      "t_s": 19.42,
       "slug": "tick-1",
       "type_evenement": "apparition",
       "description": "texte « Développer »",
@@ -180,7 +164,7 @@
       "gain_db": -12.0
     },
     {
-      "t_s": 20.92,
+      "t_s": 19.72,
       "slug": "tick-2",
       "type_evenement": "apparition",
       "description": "texte « son business »",
@@ -188,7 +172,7 @@
       "gain_db": -12.0
     },
     {
-      "t_s": 21.52,
+      "t_s": 20.32,
       "slug": "tick-3",
       "type_evenement": "apparition",
       "description": "texte « sans publicité »",
@@ -196,7 +180,7 @@
       "gain_db": -12.0
     },
     {
-      "t_s": 23.85,
+      "t_s": 22.65,
       "slug": "whoosh-C",
       "type_evenement": "transition",
       "description": "entree scene 8",
@@ -204,7 +188,7 @@
       "gain_db": -9.0
     },
     {
-      "t_s": 24.55,
+      "t_s": 23.35,
       "slug": "impact-1",
       "type_evenement": "evenement",
       "description": "barre turquoise",
@@ -212,7 +196,7 @@
       "gain_db": -6.0
     },
     {
-      "t_s": 24.8,
+      "t_s": 23.6,
       "slug": "tick-5",
       "type_evenement": "apparition",
       "description": "titre CTA",
@@ -220,15 +204,15 @@
       "gain_db": -12.0
     },
     {
-      "t_s": 25.6,
-      "slug": "pop-5",
+      "t_s": 24.4,
+      "slug": "pop-3",
       "type_evenement": "apparition",
       "description": "bloc instagram",
       "scene": 8,
       "gain_db": -10.0
     },
     {
-      "t_s": 26.1,
+      "t_s": 24.9,
       "slug": "logo-final",
       "type_evenement": "validation",
       "description": "ecran final marque",

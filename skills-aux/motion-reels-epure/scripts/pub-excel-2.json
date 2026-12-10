@@ -10,7 +10,7 @@
  "scenes": [
   {
    "type": "compose",
-   "dur": 3.2,
+   "dur": 3,
    "texts": [
     {
      "t": "Ton budget, enfin",
@@ -19,18 +19,19 @@
     {
      "t": "maîtrisé.",
      "size": "XL",
-     "hl": "maîtrisé"
+     "hl": true
     }
    ],
    "visual": {
     "kind": "icon",
     "name": "wallet"
    },
+   "layout": "top",
    "pulse": true
   },
   {
    "type": "compose",
-   "dur": 3.2,
+   "dur": 3,
    "texts": [
     {
      "t": "Ton stock sous contrôle.",
@@ -39,13 +40,15 @@
    ],
    "visual": {
     "kind": "grid",
-    "mode": "table",
+    "cols": 3,
+    "rows": 3,
     "highlight": 4
-   }
+   },
+   "layout": "top"
   },
   {
    "type": "compose",
-   "dur": 3.2,
+   "dur": 3,
    "texts": [
     {
      "t": "Tes ventes suivies.",
@@ -55,11 +58,12 @@
    "visual": {
     "kind": "icon",
     "name": "trend"
-   }
+   },
+   "layout": "top"
   },
   {
    "type": "compose",
-   "dur": 3.4,
+   "dur": 3,
    "texts": [
     {
      "t": "4 projets réels,",
@@ -79,11 +83,12 @@
      "Ventes",
      "Contacts"
     ]
-   }
+   },
+   "layout": "top"
   },
   {
    "type": "compose",
-   "dur": 3.4,
+   "dur": 4,
    "texts": [
     {
      "t": "Chaque exercice",
@@ -96,30 +101,43 @@
     }
    ],
    "visual": {
-    "kind": "icon",
-    "name": "check"
-   }
+    "kind": "card",
+    "icon": "check",
+    "fill": "accent",
+    "lines": [
+     {
+      "t": "Chaque exercice",
+      "size": "M"
+     },
+     {
+      "t": "corrigé",
+      "size": "L",
+      "hl": true
+     }
+    ]
+   },
+   "layout": "top"
   },
   {
    "type": "compose",
-   "dur": 3.6,
+   "dur": 3,
    "texts": [
     {
-     "t": "De zéro",
-     "size": "XL",
-     "hl": "zéro"
+     "t": "De zéro à",
+     "size": "M"
     },
     {
-     "t": "à l'autonomie complète.",
-     "size": "L"
+     "t": "l'autonomie.",
+     "size": "XL",
+     "hl": true
     }
    ],
    "visual": {
-    "kind": "ring",
+    "kind": "slider",
     "value": 100,
-    "suffix": "%",
-    "label": "autonomie"
+    "suffix": "%"
    },
+   "layout": "top",
    "pulse": true
   },
   {
@@ -132,22 +150,23 @@
     },
     {
      "t": "Maîtriser Excel",
-     "size": "XL",
-     "hl": true
+     "size": "L",
+     "hl": "Excel"
     },
     {
      "t": "de A à Z",
      "size": "L"
     },
     {
-     "t": "20 chapitres · exercices corrigés",
+     "t": "20 chapitres · corrigés",
      "size": "S"
     }
    ],
    "visual": {
     "kind": "icon",
-    "name": "target"
-   }
+    "name": "medal"
+   },
+   "layout": "top"
   },
   {
    "type": "cta",

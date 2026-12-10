@@ -1,16 +1,16 @@
 {
   "script": "skills-aux/motion-reels-epure/scripts/pub-biz-3.json",
   "erreurs": [],
-  "frames": 894,
-  "duree_attendue_s": 29.8,
-  "poses_sonores": 29,
-  "normalisation_boost_db": 2.5,
+  "frames": 858,
+  "duree_attendue_s": 28.6,
+  "poses_sonores": 27,
+  "normalisation_boost_db": 2.8,
   "video": "video/cortex-business-pub-biz-3-9x16.mp4",
   "mp3": "video/cortex-business-pub-biz-3-sfx.mp3",
-  "duree_reelle_s": 29.8,
+  "duree_reelle_s": 28.61,
   "mesures_audio": {
-    "lufs_integre": -24.9,
-    "pic_dbfs": -5.9,
+    "lufs_integre": -24.6,
+    "pic_dbfs": -5.7,
     "sans_saturation": true
   },
   "scan_frames": {

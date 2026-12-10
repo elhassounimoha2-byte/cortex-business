@@ -10,14 +10,14 @@
  "scenes": [
   {
    "type": "compose",
-   "dur": 3.2,
+   "dur": 3,
    "texts": [
     {
-     "t": "Ton site est en ligne.",
-     "size": "S"
+     "t": "Ton site est en ligne,",
+     "size": "M"
     },
     {
-     "t": "Mais invisible.",
+     "t": "et invisible.",
      "size": "XL",
      "hl": true
     }
@@ -26,18 +26,23 @@
     "kind": "icon",
     "name": "eyeoff"
    },
+   "layout": "top",
    "pulse": true
   },
   {
    "type": "compose",
-   "dur": 3.2,
+   "dur": 3,
    "texts": [
     {
-     "t": "Tu cherches ton métier.",
-     "size": "S"
+     "t": "On cherche ton métier,",
+     "size": "M"
     },
     {
-     "t": "Jamais toi.",
+     "t": "mais on trouve",
+     "size": "M"
+    },
+    {
+     "t": "tes rivaux.",
      "size": "XL",
      "hl": true
     }
@@ -45,20 +50,21 @@
    "visual": {
     "kind": "crowd",
     "highlight": true
-   }
+   },
+   "layout": "top"
   },
   {
    "type": "compose",
-   "dur": 3.6,
+   "dur": 4,
    "texts": [
     {
-     "t": "Des concurrents moins bons,",
+     "t": "Des sites moins bons,",
      "size": "M"
     },
     {
-     "t": "mieux placés.",
+     "t": "mais mieux placés.",
      "size": "L",
-     "hl": "mieux"
+     "hl": "mieux placés"
     }
    ],
    "visual": {
@@ -73,14 +79,15 @@
      "title": "Toi",
      "sub": "page 9"
     }
-   }
+   },
+   "layout": "top"
   },
   {
    "type": "compose",
-   "dur": 3.4,
+   "dur": 4,
    "texts": [
     {
-     "t": "Alors tu paies la pub.",
+     "t": "Alors tu paies la pub,",
      "size": "M"
     },
     {
@@ -90,7 +97,8 @@
     }
    ],
    "visual": {
-    "kind": "bars3d",
+    "kind": "bars",
+    "highlight": 1,
     "items": [
      {
       "label": "Pub",
@@ -101,16 +109,16 @@
       "label": "Google",
       "value": 0.06
      }
-    ],
-    "highlight": 1
-   }
+    ]
+   },
+   "layout": "top"
   },
   {
    "type": "compose",
-   "dur": 3.8,
+   "dur": 4,
    "texts": [
     {
-     "t": "La méthode, 4 étapes :",
+     "t": "La méthode en 4 étapes :",
      "size": "M"
     }
    ],
@@ -122,11 +130,12 @@
      "La technique",
      "Search Console"
     ]
-   }
+   },
+   "layout": "top"
   },
   {
    "type": "compose",
-   "dur": 3.6,
+   "dur": 4,
    "texts": [
     {
      "t": "30 mots-clés rattachés",
@@ -142,43 +151,34 @@
     "kind": "counter",
     "from": 0,
     "to": 30,
-    "suffix": "",
-    "label": "mots-clés"
-   }
+    "label": "mots-clés ciblés",
+    "icon": "search"
+   },
+   "layout": "top"
   },
   {
    "type": "compose",
-   "dur": 3.8,
+   "dur": 3,
    "texts": [
     {
-     "t": "Et ta visibilité progresse,",
+     "t": "Ta visibilité progresse,",
      "size": "M"
     },
     {
-     "t": "sans un euro de pub.",
+     "t": "sans dépenser 1 €.",
      "size": "L",
-     "hl": "sans un euro"
+     "hl": "sans dépenser"
     }
    ],
    "visual": {
-    "kind": "rank",
-    "items": [
-     {
-      "t": "Concurrent A"
-     },
-     {
-      "t": "Concurrent B"
-     },
-     {
-      "t": "Ton site",
-      "badge": "1"
-     },
-     {
-      "t": "Concurrent C"
-     }
+    "kind": "curve",
+    "labels": [
+     "jour 1",
+     "jour 90"
     ],
-    "highlight": 2
-   }
+    "tag": "SANS PUB"
+   },
+   "layout": "top"
   },
   {
    "type": "compose",
@@ -189,16 +189,20 @@
      "size": "M"
     },
     {
-     "t": "Référencer son site",
+     "t": "Référencer",
      "size": "L"
     },
     {
-     "t": "sur Google de A à Z",
-     "size": "L",
-     "hl": "de A à Z"
+     "t": "son site",
+     "size": "L"
     },
     {
-     "t": "7 modules · projet guidé",
+     "t": "sur Google",
+     "size": "XL",
+     "hl": true
+    },
+    {
+     "t": "de A à Z · 7 modules",
      "size": "S"
     }
    ],
@@ -206,7 +210,7 @@
     "kind": "icon",
     "name": "trophy"
    },
-   "pulse": true
+   "layout": "top"
   },
   {
    "type": "cta",
