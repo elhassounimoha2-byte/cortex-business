@@ -78,12 +78,12 @@ PUBS["pub-seo-1"] = racine([
         {"t": "Invisible.", "size": "XL", "hl": True},
     ], visual={"kind": "icon", "name": "eye-slash"}, layout="top", pulse=True),
     compose(3, [
-        {"t": "Tu cherches ton métier.", "size": "M"},
-        {"t": "Jamais toi.", "size": "XL", "hl": True},
+        {"t": "Tu tapes ton métier :", "size": "M"},
+        {"t": "jamais toi.", "size": "XL", "hl": True},
     ], visual={"kind": "crowd", "highlight": True}, layout="top"),
     compose(4, [
-        {"t": "Des concurrents moyens,", "size": "M"},
-        {"t": "mieux placés.", "size": "L", "hl": "mieux"},
+        {"t": "Moins bons que toi,", "size": "M"},
+        {"t": "mais mieux placés.", "size": "L", "hl": "mieux placés"},
     ], visual={"kind": "compare",
               "left": {"icon": "x-circle", "title": "Eux", "sub": "page 1"},
               "right": {"icon": "check-circle", "title": "Toi", "sub": "page 9"}}, layout="top"),
@@ -147,12 +147,12 @@ PUBS["pub-seo-2"] = racine([
 # ---- SEO 3 : la recherche locale ------------------------------------------
 PUBS["pub-seo-3"] = racine([
     compose(3, [
-        {"t": "Elle tape sur Google :", "size": "M"},
-        {"t": "cordonnier", "size": "XL", "hl": True},
+        {"t": "Un client tape :", "size": "M"},
+        {"t": "« cordonnier", "size": "XL", "hl": True},
         {"t": "près de chez moi »", "size": "M"},
     ], visual={"kind": "icon", "name": "map-pin"}, layout="bottom", pulse=True, rings=True),
     compose(4, [
-        {"t": "Google répond avant toi", "size": "M"},
+        {"t": "Google répond à ta place", "size": "M"},
     ], visual={"kind": "list", "items": [
         "3 concurrents", "des avis", "des horaires"]}, layout="top"),
     compose(3, [
@@ -268,7 +268,7 @@ PUBS["pub-biz-3"] = racine([
         {"icon": "magnet", "label": "Attirer"},
         {"icon": "heart", "label": "Fidéliser"}]}, layout="top"),
     compose(3, [
-        {"t": "Ce que la pub ne fait :", "size": "M"},
+        {"t": "La pub ne fait pas ça :", "size": "M"},
     ], visual={"kind": "pills", "items": [
         "Ta voix", "Ton histoire", "Tes clients"]}, layout="top"),
     compose(3, [
@@ -294,7 +294,7 @@ PUBS["pub-excel-1"] = racine([
         "#REF!", "Liens cassés", "Tout à refaire"]}, layout="top"),
     compose(3, [
         {"t": "Excel, ça s'apprend", "size": "M"},
-        {"t": "par la main.", "size": "L", "hl": "la main"},
+        {"t": "par la pratique.", "size": "L", "hl": "pratique"},
     ], visual={"kind": "icon", "name": "mouse-simple"}, layout="top"),
     compose(4, [
         {"t": "20 minutes", "size": "XL", "hl": True},
@@ -306,8 +306,8 @@ PUBS["pub-excel-1"] = racine([
     ], visual={"kind": "list", "items": [
         "Formules fiables", "Tableaux propres", "Recherches auto"]}, layout="top"),
     compose(3, [
-        {"t": "Puis les tableaux", "size": "M"},
-        {"t": "et les graphiques.", "size": "L", "hl": "graphiques"},
+        {"t": "Ensuite, les TCD,", "size": "M"},
+        {"t": "les graphiques.", "size": "L", "hl": "graphiques"},
     ], visual={"kind": "grid", "cols": 3, "rows": 3, "highlight": 4}, layout="top"),
     compose(4, [
         {"t": "Jusqu'au tableau de bord", "size": "M"},

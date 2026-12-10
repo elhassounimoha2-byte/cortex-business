@@ -40,11 +40,11 @@
    "dur": 3,
    "texts": [
     {
-     "t": "Tu cherches ton métier.",
+     "t": "Tu tapes ton métier :",
      "size": "M"
     },
     {
-     "t": "Jamais toi.",
+     "t": "jamais toi.",
      "size": "XL",
      "hl": true
     }
@@ -60,13 +60,13 @@
    "dur": 4,
    "texts": [
     {
-     "t": "Des concurrents moyens,",
+     "t": "Moins bons que toi,",
      "size": "M"
     },
     {
-     "t": "mieux placés.",
+     "t": "mais mieux placés.",
      "size": "L",
-     "hl": "mieux"
+     "hl": "mieux placés"
     }
    ],
    "visual": {

@@ -19,11 +19,11 @@
    "dur": 3,
    "texts": [
     {
-     "t": "Elle tape sur Google :",
+     "t": "Un client tape :",
      "size": "M"
     },
     {
-     "t": "cordonnier",
+     "t": "« cordonnier",
      "size": "XL",
      "hl": true
     },
@@ -45,7 +45,7 @@
    "dur": 4,
    "texts": [
     {
-     "t": "Google répond avant toi",
+     "t": "Google répond à ta place",
      "size": "M"
     }
    ],
