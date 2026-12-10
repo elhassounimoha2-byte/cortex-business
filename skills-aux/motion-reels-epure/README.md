@@ -88,3 +88,16 @@ Règle inscrite dans le skill (v6, avec marque `CORTEX`/`BUSINESS` et accent `#9
 - Coordonné par `cortex-skill-orchestrator` (inventaire : `quality-history/skills_inventory.json`).
 - Ne remplace ni Opus Motion Library ni les autres skills : le pipeline v7 est la voie de production « script JSON → vidéo finale » du système (rendu + son + QC en une commande).
 - Bibliothèque de représentations : `bibliotheque-representations.json` (v1.1 validée : 36 formes, 80 situations, règles moteur vérifiées automatiquement).
+
+## v12 — générateur v2 officiel (motion-studio-2.html)
+
+- **Nouveau lecteur officiel** : `motion-studio-2.html` (version 2 fournie par l'utilisateur) — 1 512 icônes Phosphor embarquées, moteur son interne (musique + SFX générés par le lecteur), transitions `zoom`/`swipe`/`push`/`circle` en cycle automatique, `energy: dynamique|calme`.
+- **Nouvelle spec** : `SKILL-v2.md` (le « SKILL 5 ») — limites de textes S≤30 / M≤24 / L≤18 / XL≤13 (1 XL max/scène, XL surligné), scènes 2,5-4 s, visuels `icon, grid, crowd, counter, bars, curve, slider, card, list, pills, compare, profile, orbit, flow, icons`.
+- **9 scripts v2** : `scripts-v2/pub-{seo,biz,excel}-{1,2,3}.json` — narrations v11 remises aux nouvelles limites, visuels remappés sur le vocabulaire v2 (bars3d→bars, rank→curve/grid, map→icon map-pin+rings, dashboard→bars, calendar30→counter, browser3d→icon, notif→icons, ring→slider, timeline→flow), icônes 100 % Phosphor (`eyeoff→eye-slash`, `fx→math-operations`, `trend→chart-line-up`, `mouse→mouse-simple`…), `energy:"dynamique"` et `sound:{mood:"energique",music:false,sfx:true}` (musique coupée : règle « SFX uniquement »).
+- **Validation** :
+  - `quality-reports/motion-reels-epure/valider_scripts_v2.py` — vérifie chaque JSON contre le lecteur réel (types SC/VIS extraits du HTML, noms d'icônes dans le dict Phosphor + alias, limites de caractères, dur, variété ≥5 visuels, pas de consécutifs, tutoiement, pulse, CTA exacte). 9/9 VALIDE, 0 erreur.
+  - `quality-reports/motion-reels-epure/test_lecteur_v2.js` — test headless Node : exécute le vrai lecteur (load + collectCues + render toutes les 0,25 s, comme le pré-contrôle du bouton « Appliquer le script ») sur les 9 scripts. 9/9 OK, zéro icône manquante.
+  - `quality-reports/motion-reels-epure/construire_scripts_v2.py` — générateur des 9 JSON avec contrôle des longueurs à la construction.
+- **CTA finale inchangée** (dernière scène identique à 100 % sur les 9 scripts) et logo CORTEX/BUSINESS géré par le lecteur (`CFG.brand`).
+- Utilisation : ouvrir `motion-studio-2.html` → coller un JSON de `scripts-v2/` → « Appliquer le script » → « Exporter la vidéo ». Le lecteur génère lui-même les SFX (laisser la case SFX cochée, musique décochée).
+- L'ancien lecteur `motion-studio.html` (v7) et le pipeline Python (`scripts/` + `construire_reel.py`) restent inchangés.

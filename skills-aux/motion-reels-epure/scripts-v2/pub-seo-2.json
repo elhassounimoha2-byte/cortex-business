@@ -1,0 +1,202 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 4,
+   "texts": [
+    {
+     "t": "Un site visible,",
+     "size": "M"
+    },
+    {
+     "t": "en 90 jours.",
+     "size": "XL",
+     "hl": "90 jours"
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "magnifying-glass",
+      "label": "Jour 15"
+     },
+     {
+      "icon": "pencil-simple",
+      "label": "Jour 30"
+     },
+     {
+      "icon": "gear",
+      "label": "Jour 60"
+     },
+     {
+      "icon": "chart-line-up",
+      "label": "Jour 90"
+     }
+    ]
+   },
+   "layout": "top",
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "texts": [
+    {
+     "t": "Jour 15 : le diagnostic.",
+     "size": "M"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Audit de départ",
+     "Tes mots-clés",
+     "Pages à corriger"
+    ]
+   },
+   "layout": "top"
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "Jour 30 : tes pages",
+     "size": "M"
+    },
+    {
+     "t": "parlent à Google.",
+     "size": "L",
+     "hl": "Google"
+    }
+   ],
+   "visual": {
+    "kind": "grid",
+    "cols": 3,
+    "rows": 3,
+    "highlight": 4
+   },
+   "layout": "top"
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "Jour 60 : la technique.",
+     "size": "M"
+    },
+    {
+     "t": "indexation · vitesse · mobile",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "gear"
+   },
+   "layout": "top"
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "texts": [
+    {
+     "t": "Jour 75 : contenu utile.",
+     "size": "M"
+    }
+   ],
+   "visual": {
+    "kind": "counter",
+    "from": 1,
+    "to": 9,
+    "label": "contenus publiés",
+    "icon": "pencil-simple"
+   },
+   "layout": "top"
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "Jour 90 : les données",
+     "size": "M"
+    },
+    {
+     "t": "confirment.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "départ",
+     "Google"
+    ],
+    "tag": "impressions · clics"
+   },
+   "layout": "top",
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Référencer",
+     "size": "L"
+    },
+    {
+     "t": "son site",
+     "size": "L"
+    },
+    {
+     "t": "sur Google",
+     "size": "XL",
+     "hl": true
+    },
+    {
+     "t": "de A à Z · 7 modules",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "trophy"
+   },
+   "layout": "top"
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}
