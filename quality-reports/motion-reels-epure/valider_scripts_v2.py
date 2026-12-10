@@ -137,6 +137,27 @@ def valider(chemin, noms_ph, alias):
         textes = s.get("texts", [])
         if len(textes) > 5:
             err(f"s{i} : {len(textes)} textes (>5)")
+        # contrôle grammatical : le bloc doit former une phrase complète
+        # (sauf blocs-titres commençant par « Formation » ; les lignes de
+        # mots-clés contenant « · » sont des sous-titres, pas des phrases)
+        if textes and t == "compose":
+            lignes = [tx.get("t", "").strip() for tx in textes]
+            if lignes and lignes[0] == "Formation":
+                pass
+            else:
+                core = list(lignes)
+                while len(core) > 1 and "·" in core[-1]:
+                    core.pop()
+                joined = " ".join(core)
+                if not joined:
+                    err(f"s{i} : scène sans texte")
+                elif joined[-1] not in ".!?:»":
+                    err(f"s{i} : phrase incomplète (pas de ponctuation finale) : {joined!r}")
+                for j in range(1, len(core)):
+                    prec = core[j - 1]
+                    suiv = core[j]
+                    if prec and prec[-1] in ".!?" and suiv and suiv[0].islower():
+                        err(f"s{i} : fragment après phrase finie : {prec!r} -> {suiv!r}")
         xl_scene = 0
         for tx in textes:
             sz = tx.get("size", "M")
