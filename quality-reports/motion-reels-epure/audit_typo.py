@@ -91,6 +91,18 @@ def vis_bbox(v):
         return (-380, -310, 380, 300)
     if k == "notif":
         return (-430, -260, 450, 300)
+    if k == "map":
+        return (-380, -300, 380, 400)
+    if k == "dashboard":
+        return (-440, -260, 440, 340)
+    if k == "calendar30":
+        return (-440, -300, 440, 370)
+    if k == "stairs":
+        return (-440, -260, 460, 310)
+    if k == "wave":
+        return (-440, -140, 440, 400)
+    if k == "chat":
+        return (-550, -260, 550, 310)
     return None
 
 
@@ -281,6 +293,57 @@ def audit_vis(tag, v, issues):
                 f = shrink(d["s"], 34, 600, 340)
                 if f < 0.82:
                     issues.append(f"{tag}: sous-titre notif réduit x{f:.2f} « {d['s']} »")
+    elif k == "map":
+        if v.get("tag"):
+            f = shrink(v["tag"], 64, 700, 980)
+            if f < 0.82:
+                issues.append(f"{tag}: tag carte réduit x{f:.2f} « {v['tag']} »")
+    elif k == "dashboard":
+        for d in (v.get("tiles") or [])[:3]:
+            f = shrink(d.get("label", ""), 34, 600, 210)
+            if f < 0.82:
+                issues.append(f"{tag}: label tuile réduit x{f:.2f} « {d.get('label','')} »")
+            if d.get("value"):
+                f = shrink(d["value"], 72, 800, 210)
+                if f < 0.82:
+                    issues.append(f"{tag}: valeur tuile réduite x{f:.2f} « {d['value']} »")
+            if d.get("display"):
+                f = shrink(d["display"], 32, 600, 210)
+                if f < 0.82:
+                    issues.append(f"{tag}: détail tuile réduit x{f:.2f} « {d['display']} »")
+        if v.get("tag"):
+            f = shrink(v["tag"], 62, 700, 980)
+            if f < 0.82:
+                issues.append(f"{tag}: tag tableau de bord réduit x{f:.2f} « {v['tag']} »")
+    elif k == "calendar30":
+        f = shrink(v.get("title", "Plan 30 jours"), 40, 700, 700)
+        if f < 0.82:
+            issues.append(f"{tag}: titre calendrier réduit x{f:.2f} « {v.get('title','')} »")
+        if v.get("tag"):
+            f = shrink(v["tag"], 58, 700, 980)
+            if f < 0.82:
+                issues.append(f"{tag}: tag calendrier réduit x{f:.2f} « {v['tag']} »")
+    elif k == "stairs":
+        n = min(v.get("steps", 4), 5)
+        mx = 780 / n - 60
+        for t in (v.get("labels") or [])[:n]:
+            f = shrink(t, 34, 700, mx)
+            if f < 0.82:
+                issues.append(f"{tag}: label marche réduit x{f:.2f} « {t} »")
+    elif k == "wave":
+        if v.get("tag"):
+            f = shrink(v["tag"], 66, 700, 980)
+            if f < 0.82:
+                issues.append(f"{tag}: tag onde réduit x{f:.2f} « {v['tag']} »")
+    elif k == "chat":
+        for d in (v.get("items") or [])[:3]:
+            f = shrink(d.get("t", ""), 40, 700, 520)
+            if f < 0.82:
+                issues.append(f"{tag}: message chat réduit x{f:.2f} « {d.get('t','')} »")
+            if d.get("s"):
+                f = shrink(d["s"], 32, 600, 520)
+                if f < 0.82:
+                    issues.append(f"{tag}: sous-texte chat réduit x{f:.2f} « {d['s']} »")
 
 
 def audit(path):

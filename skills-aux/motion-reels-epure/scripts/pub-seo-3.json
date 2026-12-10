@@ -27,8 +27,8 @@
     }
    ],
    "visual": {
-    "kind": "icon",
-    "formes": "smartphone"
+    "kind": "map",
+    "tag": "Trouvé près de chez moi"
    },
    "pulse": true
   },

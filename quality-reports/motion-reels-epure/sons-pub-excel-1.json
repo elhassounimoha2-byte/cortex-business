@@ -196,26 +196,10 @@
       "gain_db": -9.0
     },
     {
-      "t_s": 20.55,
-      "slug": "glide-2",
-      "type_evenement": "glissement",
-      "description": "courbe qui se trace",
-      "scene": 7,
-      "gain_db": -8.0
-    },
-    {
-      "t_s": 21.2,
-      "slug": "tick-11",
+      "t_s": 20.62,
+      "slug": "tick-10",
       "type_evenement": "apparition",
-      "description": "point de courbe 1",
-      "scene": 7,
-      "gain_db": -12.0
-    },
-    {
-      "t_s": 21.7,
-      "slug": "tick-12",
-      "type_evenement": "apparition",
-      "description": "point de courbe 2",
+      "description": "texte « budget · stock · ventes. »",
       "scene": 7,
       "gain_db": -12.0
     },
@@ -237,7 +221,7 @@
     },
     {
       "t_s": 24.52,
-      "slug": "tick-2",
+      "slug": "tick-12",
       "type_evenement": "apparition",
       "description": "texte « Maîtriser Excel »",
       "scene": 8,
@@ -245,7 +229,7 @@
     },
     {
       "t_s": 24.82,
-      "slug": "tick-4",
+      "slug": "tick-2",
       "type_evenement": "apparition",
       "description": "texte « 20 chapitres · exercices corri »",
       "scene": 8,
@@ -269,7 +253,7 @@
     },
     {
       "t_s": 28.4,
-      "slug": "tick-5",
+      "slug": "tick-3",
       "type_evenement": "apparition",
       "description": "titre CTA",
       "scene": 9,

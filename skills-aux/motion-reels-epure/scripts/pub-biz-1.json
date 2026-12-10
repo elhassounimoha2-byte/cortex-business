@@ -108,12 +108,9 @@
         }
       ],
       "visual": {
-        "kind": "list",
-        "items": [
-          "Un objectif clair",
-          "Des piliers de contenu",
-          "Un plan de 30 jours"
-        ]
+        "kind": "calendar30",
+        "title": "Plan 30 jours",
+        "done": 12
       }
     },
     {

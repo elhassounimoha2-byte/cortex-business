@@ -142,12 +142,27 @@
         }
       ],
       "visual": {
-        "kind": "curve",
-        "labels": [
-          "chapitre 1",
-          "chapitre 20"
+        "kind": "dashboard",
+        "tiles": [
+          {
+            "label": "Budget",
+            "bars": [
+              0.3,
+              0.55,
+              0.75,
+              1.0
+            ]
+          },
+          {
+            "label": "Stock",
+            "value": "−30 %"
+          },
+          {
+            "label": "Ventes",
+            "value": "+42 %"
+          }
         ],
-        "tag": "autonomie"
+        "tag": "Piloté en un coup d'œil"
       },
       "pulse": true
     },

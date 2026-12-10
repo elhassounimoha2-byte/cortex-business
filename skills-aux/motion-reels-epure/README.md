@@ -74,6 +74,14 @@ Règle inscrite dans le skill (v6, avec marque `CORTEX`/`BUSINESS` et accent `#9
 - `audit_typo.py` étendu aux 12 nouveaux VIS (zones texte internes + bbox pour les chevauchements).
 - Visuels redistribués dans les 9 pubs : zéro répétition par vidéo, chaque scène illustrée par la représentation la plus parlante.
 
+## v11 — 101 icônes + représentations contextuelles
+
+- **101 icônes** (38 nouvelles) : brain, calculator, database, server, cloud, wifi, monitor, laptop, key, map, code, refresh, download, upload, bookmark, tag, percent, cart, box, truck, gift, chart, dashboard, paperplane, scales, crown, eye, folder, trash, warning, info, question, quote, image, palette, scissors, play, puzzle.
+- **6 nouveaux VIS** : `map` (carte + routes + pins, pin accent pulsé), `dashboard` (3 tuiles label/valeur/détail/mini-barres), `calendar30` (grille 5×4 cochée progressivement), `stairs` (escalier 3D + personnage qui grimpe + drapeau), `wave` (3 sinusoïdes animées déphasées), `chat` (bulles alternées avec avatars, dernière en accent).
+- **Correctifs moteur** : `shapes()` accepte le format abrégé (dernier argument facultatif) et gère le type `ellipse` (ombres de pin/flag/coins/database désormais rendues) ; `parse_path` ne perd plus le point initial `M` de chaque sous-chemin (les remplissages « M + L » étaient amputés de leur premier sommet : triangle d'alerte, ailerons, étiquettes…).
+- `audit_typo.py` étendu aux 6 nouveaux VIS (bboxes + zones internes) ; `balayage_anticrash.py` ajouté : toutes les scènes × fractions 0,45/0,92 + 3 fractions globales, avec garde pixels sur les bords et signatures de bord validées en baseline.
+- Visuels v11 intégrés aux pubs : `map` (pub seo-3, recherche locale), `dashboard` (pub excel-1, pilotage budget/stock/ventes), `calendar30` (pub biz-1, plan 30 jours).
+
 ## Position dans le système
 
 - Style cohérent avec la référence propriétaire : fond #FEFEFE, navy #0B121F, accent #9AE6DC, Inter, logo `CORTEX` + pilule `BUSINESS` en haut à gauche, 1080×1920 @30 i/s.
