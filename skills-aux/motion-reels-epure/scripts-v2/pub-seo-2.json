@@ -117,8 +117,13 @@
    "dur": 4,
    "texts": [
     {
-     "t": "Jour 75 : contenu utile.",
+     "t": "Jour 75 : tu publies",
      "size": "M"
+    },
+    {
+     "t": "ce que les clients tapent.",
+     "size": "S",
+     "hl": "tapent"
     }
    ],
    "visual": {

@@ -74,27 +74,28 @@ PUBS = {}
 # ---- SEO 1 : invisible sur Google -> la méthode --------------------------
 PUBS["pub-seo-1"] = racine([
     compose(3, [
-        {"t": "Ton site est en ligne.", "size": "M"},
-        {"t": "Invisible.", "size": "XL", "hl": True},
+        {"t": "Ton site est en ligne,", "size": "M"},
+        {"t": "et invisible.", "size": "XL", "hl": True},
     ], visual={"kind": "icon", "name": "eye-slash"}, layout="top", pulse=True),
     compose(3, [
-        {"t": "Tu tapes ton métier :", "size": "M"},
-        {"t": "jamais toi.", "size": "XL", "hl": True},
+        {"t": "On cherche ton métier,", "size": "M"},
+        {"t": "mais on trouve", "size": "M"},
+        {"t": "tes rivaux.", "size": "XL", "hl": True},
     ], visual={"kind": "crowd", "highlight": True}, layout="top"),
     compose(4, [
-        {"t": "Moins bons que toi,", "size": "M"},
+        {"t": "Des sites moins bons,", "size": "M"},
         {"t": "mais mieux placés.", "size": "L", "hl": "mieux placés"},
     ], visual={"kind": "compare",
               "left": {"icon": "x-circle", "title": "Eux", "sub": "page 1"},
               "right": {"icon": "check-circle", "title": "Toi", "sub": "page 9"}}, layout="top"),
     compose(4, [
-        {"t": "Alors tu paies la pub.", "size": "M"},
+        {"t": "Alors tu paies la pub,", "size": "M"},
         {"t": "chaque mois.", "size": "L", "hl": "chaque mois"},
     ], visual={"kind": "bars", "highlight": 1, "items": [
         {"label": "Pub", "value": 0.95, "display": "300 €"},
         {"label": "Google", "value": 0.06}]}, layout="top"),
     compose(4, [
-        {"t": "La méthode, 4 étapes :", "size": "M"},
+        {"t": "La méthode en 4 étapes :", "size": "M"},
     ], visual={"kind": "list", "items": [
         "Les mots-clés", "Les pages", "La technique", "Search Console"]}, layout="top"),
     compose(4, [
@@ -104,7 +105,7 @@ PUBS["pub-seo-1"] = racine([
                "icon": "magnifying-glass"}, layout="top"),
     compose(3, [
         {"t": "Ta visibilité progresse,", "size": "M"},
-        {"t": "sans un euro.", "size": "L", "hl": "sans un euro"},
+        {"t": "sans dépenser 1 €.", "size": "L", "hl": "sans dépenser"},
     ], visual={"kind": "curve", "labels": ["jour 1", "jour 90"], "tag": "SANS PUB"}, layout="top",
         transition="circle"),
     FORMATION["seo"],
@@ -133,7 +134,8 @@ PUBS["pub-seo-2"] = racine([
         {"t": "indexation · vitesse · mobile", "size": "S"},
     ], visual={"kind": "icon", "name": "gear"}, layout="top"),
     compose(4, [
-        {"t": "Jour 75 : contenu utile.", "size": "M"},
+        {"t": "Jour 75 : tu publies", "size": "M"},
+        {"t": "ce que les clients tapent.", "size": "S", "hl": "tapent"},
     ], visual={"kind": "counter", "from": 1, "to": 9, "label": "contenus publiés",
                "icon": "pencil-simple"}, layout="top"),
     compose(3, [
@@ -152,7 +154,7 @@ PUBS["pub-seo-3"] = racine([
         {"t": "près de chez moi »", "size": "M"},
     ], visual={"kind": "icon", "name": "map-pin"}, layout="bottom", pulse=True, rings=True),
     compose(4, [
-        {"t": "Google répond à ta place", "size": "M"},
+        {"t": "Google répond sans toi.", "size": "M"},
     ], visual={"kind": "list", "items": [
         "3 concurrents", "des avis", "des horaires"]}, layout="top"),
     compose(3, [
@@ -183,7 +185,7 @@ PUBS["pub-seo-3"] = racine([
 PUBS["pub-biz-1"] = racine([
     compose(4, [
         {"t": "300 € de pub ce mois.", "size": "M"},
-        {"t": "et ensuite ?", "size": "XL", "hl": True},
+        {"t": "Et ensuite ?", "size": "XL", "hl": True},
     ], visual={"kind": "counter", "from": 0, "to": 300, "suffix": " €",
                "label": "budget publicité", "icon": "credit-card"}, layout="top", pulse=True),
     compose(4, [
@@ -192,14 +194,14 @@ PUBS["pub-biz-1"] = racine([
         {"label": "Dépensé", "value": 0.95, "display": "300 €"},
         {"label": "Revenu", "value": 0.07}]}, layout="top"),
     compose(3, [
-        {"t": "Le contenu organique,", "size": "M"},
+        {"t": "Le contenu organique", "size": "M"},
         {"t": "ne coûte rien.", "size": "L", "hl": "rien"},
     ], visual={"kind": "icon", "name": "coins"}, layout="top"),
     compose(3, [
         {"t": "3 plateformes, 0 € :", "size": "M"},
     ], visual={"kind": "pills", "items": ["TikTok", "Reels", "Shorts"]}, layout="top"),
     compose(4, [
-        {"t": "Pas du hasard :", "size": "M"},
+        {"t": "Ce n'est pas du hasard :", "size": "M"},
         {"t": "une stratégie.", "size": "L", "hl": "stratégie"},
     ], visual={"kind": "counter", "from": 0, "to": 30, "suffix": " jours",
                "label": "de contenu planifié", "icon": "calendar-check"}, layout="top"),
@@ -232,7 +234,7 @@ PUBS["pub-biz-2"] = racine([
         {"t": "matériel pro.", "size": "L", "hl": "matériel pro"},
     ], visual={"kind": "icon", "name": "camera"}, layout="top"),
     compose(4, [
-        {"t": "Pas du talent :", "size": "M"},
+        {"t": "Ce n'est pas du talent :", "size": "M"},
         {"t": "un système.", "size": "XL", "hl": True},
     ], visual={"kind": "counter", "from": 1, "to": 3, "label": "vidéos par idée",
                "icon": "copy"}, layout="top"),
@@ -255,7 +257,7 @@ PUBS["pub-biz-3"] = racine([
     ], visual={"kind": "icon", "name": "heart"}, layout="top", pulse=True),
     compose(3, [
         {"t": "Tu as besoin", "size": "M"},
-        {"t": "de gens.", "size": "XL", "hl": True},
+        {"t": "d'audience.", "size": "XL", "hl": True},
     ], visual={"kind": "crowd", "highlight": True}, layout="top"),
     compose(3, [
         {"t": "Des vidéos qui parlent", "size": "M"},
@@ -288,7 +290,7 @@ PUBS["pub-excel-1"] = racine([
         {"t": "pour rien.", "size": "XL", "hl": True},
     ], visual={"kind": "icon", "name": "hourglass-medium"}, layout="top", pulse=True),
     compose(4, [
-        {"t": "Un #REF! surgit,", "size": "M"},
+        {"t": "Un #REF! apparaît :", "size": "M"},
         {"t": "tout casse.", "size": "XL", "hl": True},
     ], visual={"kind": "list", "negative": True, "items": [
         "#REF!", "Liens cassés", "Tout à refaire"]}, layout="top"),
@@ -310,7 +312,8 @@ PUBS["pub-excel-1"] = racine([
         {"t": "les graphiques.", "size": "L", "hl": "graphiques"},
     ], visual={"kind": "grid", "cols": 3, "rows": 3, "highlight": 4}, layout="top"),
     compose(4, [
-        {"t": "Jusqu'au tableau de bord", "size": "M"},
+        {"t": "Et enfin, le tableau", "size": "M"},
+        {"t": "de bord complet.", "size": "L", "hl": "de bord"},
     ], visual={"kind": "bars", "highlight": 2, "items": [
         {"label": "Budget", "value": 0.8, "display": "OK"},
         {"label": "Stock", "value": 0.4, "display": "−30 %"},

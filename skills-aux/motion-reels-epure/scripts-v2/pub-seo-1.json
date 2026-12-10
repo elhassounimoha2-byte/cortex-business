@@ -19,11 +19,11 @@
    "dur": 3,
    "texts": [
     {
-     "t": "Ton site est en ligne.",
+     "t": "Ton site est en ligne,",
      "size": "M"
     },
     {
-     "t": "Invisible.",
+     "t": "et invisible.",
      "size": "XL",
      "hl": true
     }
@@ -40,11 +40,15 @@
    "dur": 3,
    "texts": [
     {
-     "t": "Tu tapes ton métier :",
+     "t": "On cherche ton métier,",
      "size": "M"
     },
     {
-     "t": "jamais toi.",
+     "t": "mais on trouve",
+     "size": "M"
+    },
+    {
+     "t": "tes rivaux.",
      "size": "XL",
      "hl": true
     }
@@ -60,7 +64,7 @@
    "dur": 4,
    "texts": [
     {
-     "t": "Moins bons que toi,",
+     "t": "Des sites moins bons,",
      "size": "M"
     },
     {
@@ -89,7 +93,7 @@
    "dur": 4,
    "texts": [
     {
-     "t": "Alors tu paies la pub.",
+     "t": "Alors tu paies la pub,",
      "size": "M"
     },
     {
@@ -120,7 +124,7 @@
    "dur": 4,
    "texts": [
     {
-     "t": "La méthode, 4 étapes :",
+     "t": "La méthode en 4 étapes :",
      "size": "M"
     }
    ],
@@ -167,9 +171,9 @@
      "size": "M"
     },
     {
-     "t": "sans un euro.",
+     "t": "sans dépenser 1 €.",
      "size": "L",
-     "hl": "sans un euro"
+     "hl": "sans dépenser"
     }
    ],
    "visual": {

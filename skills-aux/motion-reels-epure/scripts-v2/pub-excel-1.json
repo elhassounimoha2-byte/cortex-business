@@ -40,7 +40,7 @@
    "dur": 4,
    "texts": [
     {
-     "t": "Un #REF! surgit,",
+     "t": "Un #REF! apparaît :",
      "size": "M"
     },
     {
@@ -149,8 +149,13 @@
    "dur": 4,
    "texts": [
     {
-     "t": "Jusqu'au tableau de bord",
+     "t": "Et enfin, le tableau",
      "size": "M"
+    },
+    {
+     "t": "de bord complet.",
+     "size": "L",
+     "hl": "de bord"
     }
    ],
    "visual": {
