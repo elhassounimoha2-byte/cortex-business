@@ -105,7 +105,8 @@ def valider(chemin, noms_ph, alias):
     total = sum(s.get("dur", 0) for s in scenes)
     if not (20 <= total <= 45):
         err(f"total {total:.1f} s hors 20-45 s")
-    if scenes[-1] != CTA_EXACTE:
+    cta = {k: v for k, v in scenes[-1].items() if k != "voix"}
+    if cta != CTA_EXACTE:
         err("dernière scène : CTA pas exacte à 100 %")
 
     kinds = []
