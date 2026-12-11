@@ -1,0 +1,227 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Tout le monde commence. Semaine trois, presque plus personne.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Semaine 3, tu",
+     "size": "M"
+    },
+    {
+     "t": "arrêtes.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "tree"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Ce n'est pas ta motivation qui manque.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Le problème n'est",
+     "size": "M"
+    },
+    {
+     "t": "pas ton énergie.",
+     "size": "L",
+     "hl": "énergie"
+    }
+   ],
+   "visual": {
+    "kind": "icons",
+    "items": [
+     {
+      "icon": "tree",
+      "label": "Jardins"
+     },
+     {
+      "icon": "camera",
+      "label": "Photos"
+     },
+     {
+      "icon": "instagram-logo",
+      "label": "Posts"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "C'est le plan qui manque, pas l'envie.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "L'envie reste,",
+     "size": "M"
+    },
+    {
+     "t": "le plan manque.",
+     "size": "L",
+     "hl": "plan"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Publier trop souvent",
+     "Puis plus rien",
+     "Aucun retour"
+    ],
+    "negative": true
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Un rythme tenable vaut mieux qu'un sprint.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Un rythme",
+     "size": "M"
+    },
+    {
+     "t": "tenable.",
+     "size": "L",
+     "hl": "tenable"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "calendar-check"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Un jardin se transforme en semaines, pas en coups d'éclat.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Semaine après",
+     "size": "M"
+    },
+    {
+     "t": "semaine.",
+     "size": "L",
+     "hl": "semaine"
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "camera",
+      "label": "Photo"
+     },
+     {
+      "icon": "pencil-simple",
+      "label": "Légende"
+     },
+     {
+      "icon": "calendar-check",
+      "label": "Rituel"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et en juillet, tes demandes de devis affluent.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Et les demandes",
+     "size": "M"
+    },
+    {
+     "t": "affluent.",
+     "size": "L",
+     "hl": "affluent"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "mars",
+     "juillet"
+    ],
+    "tag": "CHANTIERS"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Développer son business sans publicité te guide, pas à pas.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Développer",
+     "size": "L"
+    },
+    {
+     "t": "son business",
+     "size": "L"
+    },
+    {
+     "t": "sans publicité",
+     "size": "L",
+     "hl": true
+    },
+    {
+     "t": "vidéo · contenu · communauté",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "rocket-launch"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

@@ -1,0 +1,208 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Tes produits sont bons. Mais Google les cache en page 9.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Tes produits, en",
+     "size": "M"
+    },
+    {
+     "t": "page 9.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "shopping-cart"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "La faute à tes fiches : trop vides pour Google.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "La faute à tes",
+     "size": "M"
+    },
+    {
+     "t": "fiches produits.",
+     "size": "L",
+     "hl": "fiches"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Titre générique",
+     "Description absente",
+     "Aucun avis"
+    ],
+    "negative": true
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Chaque produit mérite sa propre phrase, ses propres mots.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Chaque produit,",
+     "size": "M"
+    },
+    {
+     "t": "sa phrase.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "pen"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Trois étapes par fiche : titre, mots, avis.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Trois étapes, par",
+     "size": "M"
+    },
+    {
+     "t": "fiche.",
+     "size": "L",
+     "hl": "fiche"
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "Titre"
+     },
+     {
+      "t": "Avis"
+     },
+     {
+      "t": "Mots-clés"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Trente requêtes ciblées, trente portes d'entrée.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "30 requêtes,",
+     "size": "M"
+    },
+    {
+     "t": "30 portes.",
+     "size": "L",
+     "hl": "portes"
+    }
+   ],
+   "visual": {
+    "kind": "counter",
+    "from": 0,
+    "to": 30,
+    "label": "requêtes ciblées",
+    "icon": "search"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et le panier moyen grandit, semaine après semaine.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Le panier moyen",
+     "size": "M"
+    },
+    {
+     "t": "grandit.",
+     "size": "L",
+     "hl": "grandit"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "semaine 1",
+     "semaine 12"
+    ],
+    "tag": "BOUTIQUE"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Référencer son site sur Google de A à Z te montre tout.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Référencer",
+     "size": "L"
+    },
+    {
+     "t": "son site",
+     "size": "L"
+    },
+    {
+     "t": "sur Google",
+     "size": "XL",
+     "hl": true
+    },
+    {
+     "t": "de A à Z · 7 modules",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "trophy"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

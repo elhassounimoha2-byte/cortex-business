@@ -1,0 +1,217 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Tu dresses les chiens. Mais ton compte, lui, n'obéit pas.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Tu publies,",
+     "size": "M"
+    },
+    {
+     "t": "au hasard.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "paw-print"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Publier au hasard, c'est crier dans le vide.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Au hasard, ça ne",
+     "size": "M"
+    },
+    {
+     "t": "mène nulle part.",
+     "size": "L",
+     "hl": "nulle part"
+    }
+   ],
+   "visual": {
+    "kind": "notif",
+    "items": [
+     {
+      "t": "Éducation"
+     },
+     {
+      "t": "Au hasard"
+     },
+     {
+      "t": "Zéro plan"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Trente jours, trente idées toutes prêtes.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Trente jours,",
+     "size": "M"
+    },
+    {
+     "t": "trente idées.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Un sujet par jour",
+     "Une question du client",
+     "Un exercice filmé"
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Un calendrier simple tient ta promesse.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Un calendrier,",
+     "size": "M"
+    },
+    {
+     "t": "un rythme.",
+     "size": "L",
+     "hl": "rythme"
+    }
+   ],
+   "visual": {
+    "kind": "counter",
+    "from": 0,
+    "to": 30,
+    "label": "jours de contenu",
+    "icon": "calendar"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Les propriétaires s'abonnent, puis réservent.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Les propriétaires",
+     "size": "M"
+    },
+    {
+     "t": "s'abonnent.",
+     "size": "L",
+     "hl": "s'abonnent"
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "Un conseil"
+     },
+     {
+      "t": "Une vidéo"
+     },
+     {
+      "t": "Des clients"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et ton compte obéit enfin, comme tes chiens.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ton compte",
+     "size": "M"
+    },
+    {
+     "t": "obéit enfin.",
+     "size": "L",
+     "hl": "enfin"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "jour 1",
+     "jour 30"
+    ],
+    "tag": "CONTENU"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Développer son business sans publicité te guide, pas à pas.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Développer",
+     "size": "L"
+    },
+    {
+     "t": "son business",
+     "size": "L"
+    },
+    {
+     "t": "sans publicité",
+     "size": "L",
+     "hl": true
+    },
+    {
+     "t": "vidéo · contenu · communauté",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "rocket"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

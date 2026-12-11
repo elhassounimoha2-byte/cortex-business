@@ -1,0 +1,214 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Ta journée est remplie. Ton Instagram, lui, est vide.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Ta journée, au",
+     "size": "M"
+    },
+    {
+     "t": "cordeau.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "sparkle"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Tu n'as pas le temps de créer du contenu.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Pas le temps",
+     "size": "M"
+    },
+    {
+     "t": "de publier ?",
+     "size": "L",
+     "hl": "temps"
+    }
+   ],
+   "visual": {
+    "kind": "notif",
+    "items": [
+     {
+      "t": "Soins"
+     },
+     {
+      "t": "Temps"
+     },
+     {
+      "t": "Compte"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Trois minutes par jour suffisent, vraiment.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Trois minutes",
+     "size": "M"
+    },
+    {
+     "t": "suffisent.",
+     "size": "L",
+     "hl": "suffisent"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Trois minutes",
+     "Pendant la journée",
+     "Direct depuis l'atelier"
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Filme pendant tes soins, sans mise en scène.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Filme pendant",
+     "size": "M"
+    },
+    {
+     "t": "les soins.",
+     "size": "L",
+     "hl": "soins"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "camera"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Un rituel court, et ton compte vit enfin.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ton compte vit,",
+     "size": "M"
+    },
+    {
+     "t": "sans effort.",
+     "size": "L",
+     "hl": "effort"
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "Filmer"
+     },
+     {
+      "t": "3 minutes"
+     },
+     {
+      "t": "Fidéliser"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et la semaine suivante se remplit toute seule.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Et la semaine",
+     "size": "M"
+    },
+    {
+     "t": "se remplit.",
+     "size": "L",
+     "hl": "remplit"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "lundi",
+     "vendredi"
+    ],
+    "tag": "RÉSERVATIONS"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Développer son business sans publicité te guide, pas à pas.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Développer",
+     "size": "L"
+    },
+    {
+     "t": "son business",
+     "size": "L"
+    },
+    {
+     "t": "sans publicité",
+     "size": "L",
+     "hl": true
+    },
+    {
+     "t": "vidéo · contenu · communauté",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "rocket"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

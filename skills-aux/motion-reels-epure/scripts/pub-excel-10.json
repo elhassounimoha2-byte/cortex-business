@@ -1,0 +1,211 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Tes factures dorment dans trois fichiers et ta tête.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Tes factures, dans",
+     "size": "M"
+    },
+    {
+     "t": "le flou.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "receipt"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Qui a payé ? Qui attend ? Tu vérifies à la main.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Qui a payé ?",
+     "size": "M"
+    },
+    {
+     "t": "Qui attend ?",
+     "size": "L",
+     "hl": "attend"
+    }
+   ],
+   "visual": {
+    "kind": "notif",
+    "items": [
+     {
+      "t": "Factures"
+     },
+     {
+      "t": "Relances"
+     },
+     {
+      "t": "Impayés"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Le vrai risque, c'est ton temps perdu.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Le risque, c'est",
+     "size": "M"
+    },
+    {
+     "t": "ton énergie.",
+     "size": "L",
+     "hl": "énergie"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Factures manuelles",
+     "Relances oubliées",
+     "TVA approximative"
+    ],
+    "negative": true
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Une ligne remplie, une facture prête.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Une ligne,",
+     "size": "M"
+    },
+    {
+     "t": "une facture.",
+     "size": "L",
+     "hl": "facture"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "lightning"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Facturée, relancée, encaissée : rien ne se perd.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Rien ne se",
+     "size": "M"
+    },
+    {
+     "t": "perd plus.",
+     "size": "L",
+     "hl": "plus"
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "Facture"
+     },
+     {
+      "t": "Relance"
+     },
+     {
+      "t": "Encaissé"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et ta trésorerie devient lisible d'un coup d'œil.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ta trésorerie",
+     "size": "M"
+    },
+    {
+     "t": "parle.",
+     "size": "L",
+     "hl": "parle"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "janvier",
+     "mars"
+    ],
+    "tag": "TRÉSORERIE"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Maîtriser Excel de A à Z t'apprend, par la pratique.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Maîtriser Excel",
+     "size": "L",
+     "hl": "Excel"
+    },
+    {
+     "t": "de A a Z",
+     "size": "L"
+    },
+    {
+     "t": "20 chapitres · corrigés",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "medal"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

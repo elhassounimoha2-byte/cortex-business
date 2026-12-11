@@ -1,0 +1,226 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Sous le capot, tu excelles. Sur Google, c'est autre chose.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Sous le capot, tu",
+     "size": "M"
+    },
+    {
+     "t": "excelles.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "wrench"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "En face, le concurrent affiche avis, photos, horaires.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Tandis qu'en face :",
+     "size": "M"
+    }
+   ],
+   "visual": {
+    "kind": "icons",
+    "items": [
+     {
+      "icon": "wrench",
+      "label": "Atelier"
+     },
+     {
+      "icon": "car",
+      "label": "Voitures"
+     },
+     {
+      "icon": "thumbs-up",
+      "label": "Confiance"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Lui, page 1. Toi, page 8. La comparaison fait mal.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "La comparaison",
+     "size": "M"
+    },
+    {
+     "t": "fait mal.",
+     "size": "L",
+     "hl": "mal"
+    }
+   ],
+   "visual": {
+    "kind": "compare",
+    "left": {
+     "icon": "x-circle",
+     "title": "Lui",
+     "sub": "page 1"
+    },
+    "right": {
+     "icon": "check-circle",
+     "title": "Toi",
+     "sub": "page 8"
+    }
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Être visible, ça s'apprend, comme ton métier.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Être visible,",
+     "size": "M"
+    },
+    {
+     "t": "ça s'apprend.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "eye"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Trois chantiers, dans l'ordre : mots, technique, trafic.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Trois chantiers,",
+     "size": "M"
+    },
+    {
+     "t": "dans l'ordre.",
+     "size": "L",
+     "hl": "ordre"
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "magnifying-glass",
+      "label": "Mots-clés"
+     },
+     {
+      "icon": "gear",
+      "label": "Technique"
+     },
+     {
+      "icon": "chart-line-up",
+      "label": "Trafic"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et le comptoir se remplit, tout seul.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Le comptoir se",
+     "size": "M"
+    },
+    {
+     "t": "remplit.",
+     "size": "L",
+     "hl": "remplit"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "avant",
+     "3 mois"
+    ],
+    "tag": "ATELIER"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Référencer son site sur Google de A à Z te montre tout.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Référencer",
+     "size": "L"
+    },
+    {
+     "t": "son site",
+     "size": "L"
+    },
+    {
+     "t": "sur Google",
+     "size": "XL",
+     "hl": true
+    },
+    {
+     "t": "de A à Z · 7 modules",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "trophy"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

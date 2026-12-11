@@ -1,0 +1,219 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Ton salon est plein le samedi. Ta page, elle, est morte.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Tes posts, zéro",
+     "size": "M"
+    },
+    {
+     "t": "like.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "scissors"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Le souci : tu publies sans raconter.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ta page ne dit",
+     "size": "M"
+    },
+    {
+     "t": "rien.",
+     "size": "L",
+     "hl": "rien"
+    }
+   ],
+   "visual": {
+    "kind": "notif",
+    "items": [
+     {
+      "t": "Salon"
+     },
+     {
+      "t": "J'aime"
+     },
+     {
+      "t": "Commentaires"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Un avant-après vaut mille conseils.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Un avant-après",
+     "size": "M"
+    },
+    {
+     "t": "raconte tout.",
+     "size": "L",
+     "hl": "tout"
+    }
+   ],
+   "visual": {
+    "kind": "compare",
+    "left": {
+     "icon": "cross",
+     "title": "Avant",
+     "sub": "ternes"
+    },
+    "right": {
+     "icon": "check",
+     "title": "Après",
+     "sub": "éclat"
+    }
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Le client aime voir la transformation.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Montre la",
+     "size": "M"
+    },
+    {
+     "t": "transformation.",
+     "size": "L",
+     "hl": "transformation"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "sparkle"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Réponds, montre, recommence : la communauté suit.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ta communauté",
+     "size": "M"
+    },
+    {
+     "t": "grandit.",
+     "size": "L",
+     "hl": "grandit"
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "Toujours filmer"
+     },
+     {
+      "t": "Répondre"
+     },
+     {
+      "t": "Fidéliser"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et la prochaine cliente réserve depuis ton profil.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Et le prochain",
+     "size": "M"
+    },
+    {
+     "t": "prend rendez-vous.",
+     "size": "L",
+     "hl": "rendez-vous"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "100",
+     "1 000"
+    ],
+    "tag": "ABONNÉS"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Développer son business sans publicité te guide, pas à pas.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Développer",
+     "size": "L"
+    },
+    {
+     "t": "son business",
+     "size": "L"
+    },
+    {
+     "t": "sans publicité",
+     "size": "L",
+     "hl": true
+    },
+    {
+     "t": "vidéo · contenu · communauté",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "rocket"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

@@ -1,118 +1,427 @@
 {
-  "description": "Bibliothèque créative Cortex Advertising Intelligence : une entrée par concept publicitaire. Consulter AVANT de créer une nouvelle pub — ne jamais recycler une accroche, un scénario ou une combinaison segment + angle + situation. Skill de référence : cortex-advertising-intelligence.",
-  "colonnes": ["date", "formation", "segment", "angle", "accroche", "resume_scenario", "statut", "raison"],
-  "entries": [
-    {
-      "date": "2026-12-08",
-      "formation": "Référencer son site sur Google de A à Z",
-      "segment": "Entrepreneur avec un site en ligne mais invisible sur Google",
-      "angle": "prise de conscience d'un problème",
-      "accroche": "Ton site est en ligne, et invisible.",
-      "resume_scenario": "Recherche du métier du spectateur sur Google : seuls les rivaux apparaissent ; sites moins bons mieux placés ; il paie la pub chaque mois ; la méthode 4 étapes (mots-clés, pages, technique, Search Console) ; 30 mots-clés rattachés aux pages ; visibilité sans dépenser 1 €.",
-      "statut": "accepté",
-      "raison": "Produite et validée par l'utilisateur (pub-seo-1, v12.4)"
-    },
-    {
-      "date": "2026-12-08",
-      "formation": "Référencer son site sur Google de A à Z",
-      "segment": "Entrepreneur prêt à s'investir sur 90 jours",
-      "angle": "démonstration d'une compétence",
-      "accroche": "Un site visible, en 90 jours.",
-      "resume_scenario": "Parcours daté jour par jour : diagnostic (audit, mots-clés, pages à corriger), pages optimisées pour Google, technique (indexation, vitesse, mobile), publication de contenus tapés par les clients, données Search Console qui confirment.",
-      "statut": "accepté",
-      "raison": "Produite et validée par l'utilisateur (pub-seo-2, v12.4)"
-    },
-    {
-      "date": "2026-12-08",
-      "formation": "Référencer son site sur Google de A à Z",
-      "segment": "Artisan / commerce local absent des résultats de recherche locale",
-      "angle": "situation où la formation devient utile",
-      "accroche": "Un client tape : « cordonnier près de chez moi »",
-      "resume_scenario": "Un client tape une recherche locale ; Google répond sans lui (concurrents, avis, horaires) ; son site est absent alors que son métier répond mieux ; répondre aux vraies questions avec les bons mots-clés jusqu'à ce que Google le montre.",
-      "statut": "accepté",
-      "raison": "Produite et validée par l'utilisateur (pub-seo-3, v12.4)"
-    },
-    {
-      "date": "2026-12-08",
-      "formation": "Développer son business sans publicité",
-      "segment": "Entrepreneur qui dépense en pub payante sans retour",
-      "angle": "limites d'une méthode actuelle et meilleure approche",
-      "accroche": "300 € de pub ce mois. Et ensuite ?",
-      "resume_scenario": "Budget pub 300 €, revenu quasi nul ; le contenu organique ne coûte rien (TikTok, Reels, Shorts) ; 30 jours de contenu planifié ; la pub s'arrête, l'audience reste.",
-      "statut": "accepté",
-      "raison": "Produite et validée par l'utilisateur (pub-biz-1, v12.4)"
-    },
-    {
-      "date": "2026-12-08",
-      "formation": "Développer son business sans publicité",
-      "segment": "Solo convaincu qu'il n'a pas le temps de faire des vidéos",
-      "angle": "curiosité",
-      "accroche": "Une vidéo par semaine, impossible ?",
-      "resume_scenario": "De l'idée au script (accroche, histoire, démo, CTA), vidéo sans matériel pro, 3 vidéos par idée, 10 scripts prêts + calendrier 30 jours, l'audience arrive.",
-      "statut": "accepté",
-      "raison": "Produite et validée par l'utilisateur (pub-biz-2, v12.4)"
-    },
-    {
-      "date": "2026-12-08",
-      "formation": "Développer son business sans publicité",
-      "segment": "Débutant qui croit qu'il faut un budget pour exister en ligne",
-      "angle": "idée reçue déconstruite",
-      "accroche": "Tu n'as pas besoin de budget.",
-      "resume_scenario": "Pas besoin de budget mais d'audience ; des vidéos qui parlent vrai ; un contenu utile attire sans forcer (attirer puis fidéliser) ; ce que la pub ne fait pas (ta voix, ton histoire, tes clients) ; on commence à zéro comme tout le monde.",
-      "statut": "accepté",
-      "raison": "Produite et validée par l'utilisateur (pub-biz-3, v12.4)"
-    },
-    {
-      "date": "2026-12-08",
-      "formation": "Maîtriser Excel de A à Z",
-      "segment": "Utilisateur qui bricole sur Excel et perd des heures",
-      "angle": "erreur fréquente",
-      "accroche": "Des heures sur Excel, pour rien.",
-      "resume_scenario": "#REF! et liens cassés qui font tout planter ; Excel s'apprend par la pratique ; 20 minutes par jour ; les bases (formules fiables, tableaux propres, recherches auto), les TCD et graphiques, le tableau de bord complet.",
-      "statut": "accepté",
-      "raison": "Produite et validée par l'utilisateur (pub-excel-1, v12.4)"
-    },
-    {
-      "date": "2026-12-08",
-      "formation": "Maîtriser Excel de A à Z",
-      "segment": "Travailleur qui veut piloter budget, stock et ventes",
-      "angle": "valeur pratique des connaissances",
-      "accroche": "Ton budget, enfin maîtrisé.",
-      "resume_scenario": "Budget maîtrisé, stock sous contrôle, ventes suivies ; 4 projets réels pas à pas (Budget, Stock, Ventes, Contacts) ; chaque exercice corrigé ; de zéro à l'autonomie (100 %).",
-      "statut": "accepté",
-      "raison": "Produite et validée par l'utilisateur (pub-excel-2, v12.4)"
-    },
-    {
-      "date": "2026-12-08",
-      "formation": "Maîtriser Excel de A à Z",
-      "segment": "Débutant complet qui veut un parcours structuré",
-      "angle": "démonstration d'une compétence",
-      "accroche": "Excel, en 4 parties.",
-      "resume_scenario": "Parcours complet en 4 parties (bases, calculer, analyser, projets) ; formules, logique, conditions, dates ; tri, filtres, TCD, tableaux de bord ; de zéro à ton propre projet ; plan sur 30 jours, 20 à 30 min par séance.",
-      "statut": "accepté",
-      "raison": "Produite et validée par l'utilisateur (pub-excel-3, v12.4)"
-    },
-    {
-      "date": "2026-12-07",
-      "formation": "Référencer son site sur Google de A à Z",
-      "segment": "Petite entreprise (Atelier Brume) qui veut être trouvée par ses clients",
-      "angle": "démonstration d'une compétence",
-      "accroche": "Une recherche Google, et tout ce qui se passe derrière.",
-      "resume_scenario": "Le parcours d'une recherche Google remonté à l'envers : mots-clés réels regroupés par besoin et rattachés aux pages, construction d'une page produit (titre, URL, description, images, liens), coulisses techniques (indexation, sitemap, mobile, vitesse), article utile + calendrier éditorial, Search Console (impressions, clics, requêtes), dossier SEO complet et plan 90 jours, retour à la recherche du début.",
-      "statut": "accepté",
-      "raison": "Produite et validée par l'utilisateur (vidéo longue « Le parcours d'une recherche Google »)"
-    },
-    {
-      "date": "2026-12-07",
-      "formation": "Référencer son site sur Google de A à Z",
-      "segment": "Entrepreneur dont le site ne sort pas dans les résultats",
-      "angle": "prise de conscience d'un problème",
-      "accroche": "Il tape le nom de son entreprise dans Google. Son site est introuvable.",
-      "resume_scenario": "Entrepreneur qui consulte son site, tape le nom de son entreprise dans Google : introuvable ; ses concurrents sortent avant lui ; statistiques désertes ; il découvre une méthode SEO (mots-clés et volumes, optimisation titre/description/sections, article de blog, Search Console, trafic organique progressif, comparaison avant/après) ; son site finit par apparaître ; modules de la formation puis plan 90 jours.",
-      "statut": "accepté",
-      "raison": "Première vidéo SEO produite, validée puis remplacée par les versions 9x16"
-    }
-  ],
-  "generated": "2026-12-10",
-  "note": "Pré-remplie à partir des vidéos réellement produites et validées par l'utilisateur. Ajouter une entrée par nouveau concept après chaque session (statut : proposé / accepté / refusé)."
+ "description": "Bibliothèque créative Cortex Advertising Intelligence : une entrée par concept publicitaire. Consulter AVANT de créer une nouvelle pub — ne jamais recycler une accroche, un scénario ou une combinaison segment + angle + situation. Skill de référence : cortex-advertising-intelligence.",
+ "colonnes": [
+  "date",
+  "formation",
+  "segment",
+  "angle",
+  "accroche",
+  "resume_scenario",
+  "statut",
+  "raison"
+ ],
+ "entries": [
+  {
+   "date": "2026-12-08",
+   "formation": "Référencer son site sur Google de A à Z",
+   "segment": "Entrepreneur avec un site en ligne mais invisible sur Google",
+   "angle": "prise de conscience d'un problème",
+   "accroche": "Ton site est en ligne, et invisible.",
+   "resume_scenario": "Recherche du métier du spectateur sur Google : seuls les rivaux apparaissent ; sites moins bons mieux placés ; il paie la pub chaque mois ; la méthode 4 étapes (mots-clés, pages, technique, Search Console) ; 30 mots-clés rattachés aux pages ; visibilité sans dépenser 1 €.",
+   "statut": "accepté",
+   "raison": "Produite et validée par l'utilisateur (pub-seo-1, v12.4)"
+  },
+  {
+   "date": "2026-12-08",
+   "formation": "Référencer son site sur Google de A à Z",
+   "segment": "Entrepreneur prêt à s'investir sur 90 jours",
+   "angle": "démonstration d'une compétence",
+   "accroche": "Un site visible, en 90 jours.",
+   "resume_scenario": "Parcours daté jour par jour : diagnostic (audit, mots-clés, pages à corriger), pages optimisées pour Google, technique (indexation, vitesse, mobile), publication de contenus tapés par les clients, données Search Console qui confirment.",
+   "statut": "accepté",
+   "raison": "Produite et validée par l'utilisateur (pub-seo-2, v12.4)"
+  },
+  {
+   "date": "2026-12-08",
+   "formation": "Référencer son site sur Google de A à Z",
+   "segment": "Artisan / commerce local absent des résultats de recherche locale",
+   "angle": "situation où la formation devient utile",
+   "accroche": "Un client tape : « cordonnier près de chez moi »",
+   "resume_scenario": "Un client tape une recherche locale ; Google répond sans lui (concurrents, avis, horaires) ; son site est absent alors que son métier répond mieux ; répondre aux vraies questions avec les bons mots-clés jusqu'à ce que Google le montre.",
+   "statut": "accepté",
+   "raison": "Produite et validée par l'utilisateur (pub-seo-3, v12.4)"
+  },
+  {
+   "date": "2026-12-08",
+   "formation": "Développer son business sans publicité",
+   "segment": "Entrepreneur qui dépense en pub payante sans retour",
+   "angle": "limites d'une méthode actuelle et meilleure approche",
+   "accroche": "300 € de pub ce mois. Et ensuite ?",
+   "resume_scenario": "Budget pub 300 €, revenu quasi nul ; le contenu organique ne coûte rien (TikTok, Reels, Shorts) ; 30 jours de contenu planifié ; la pub s'arrête, l'audience reste.",
+   "statut": "accepté",
+   "raison": "Produite et validée par l'utilisateur (pub-biz-1, v12.4)"
+  },
+  {
+   "date": "2026-12-08",
+   "formation": "Développer son business sans publicité",
+   "segment": "Solo convaincu qu'il n'a pas le temps de faire des vidéos",
+   "angle": "curiosité",
+   "accroche": "Une vidéo par semaine, impossible ?",
+   "resume_scenario": "De l'idée au script (accroche, histoire, démo, CTA), vidéo sans matériel pro, 3 vidéos par idée, 10 scripts prêts + calendrier 30 jours, l'audience arrive.",
+   "statut": "accepté",
+   "raison": "Produite et validée par l'utilisateur (pub-biz-2, v12.4)"
+  },
+  {
+   "date": "2026-12-08",
+   "formation": "Développer son business sans publicité",
+   "segment": "Débutant qui croit qu'il faut un budget pour exister en ligne",
+   "angle": "idée reçue déconstruite",
+   "accroche": "Tu n'as pas besoin de budget.",
+   "resume_scenario": "Pas besoin de budget mais d'audience ; des vidéos qui parlent vrai ; un contenu utile attire sans forcer (attirer puis fidéliser) ; ce que la pub ne fait pas (ta voix, ton histoire, tes clients) ; on commence à zéro comme tout le monde.",
+   "statut": "accepté",
+   "raison": "Produite et validée par l'utilisateur (pub-biz-3, v12.4)"
+  },
+  {
+   "date": "2026-12-08",
+   "formation": "Maîtriser Excel de A à Z",
+   "segment": "Utilisateur qui bricole sur Excel et perd des heures",
+   "angle": "erreur fréquente",
+   "accroche": "Des heures sur Excel, pour rien.",
+   "resume_scenario": "#REF! et liens cassés qui font tout planter ; Excel s'apprend par la pratique ; 20 minutes par jour ; les bases (formules fiables, tableaux propres, recherches auto), les TCD et graphiques, le tableau de bord complet.",
+   "statut": "accepté",
+   "raison": "Produite et validée par l'utilisateur (pub-excel-1, v12.4)"
+  },
+  {
+   "date": "2026-12-08",
+   "formation": "Maîtriser Excel de A à Z",
+   "segment": "Travailleur qui veut piloter budget, stock et ventes",
+   "angle": "valeur pratique des connaissances",
+   "accroche": "Ton budget, enfin maîtrisé.",
+   "resume_scenario": "Budget maîtrisé, stock sous contrôle, ventes suivies ; 4 projets réels pas à pas (Budget, Stock, Ventes, Contacts) ; chaque exercice corrigé ; de zéro à l'autonomie (100 %).",
+   "statut": "accepté",
+   "raison": "Produite et validée par l'utilisateur (pub-excel-2, v12.4)"
+  },
+  {
+   "date": "2026-12-08",
+   "formation": "Maîtriser Excel de A à Z",
+   "segment": "Débutant complet qui veut un parcours structuré",
+   "angle": "démonstration d'une compétence",
+   "accroche": "Excel, en 4 parties.",
+   "resume_scenario": "Parcours complet en 4 parties (bases, calculer, analyser, projets) ; formules, logique, conditions, dates ; tri, filtres, TCD, tableaux de bord ; de zéro à ton propre projet ; plan sur 30 jours, 20 à 30 min par séance.",
+   "statut": "accepté",
+   "raison": "Produite et validée par l'utilisateur (pub-excel-3, v12.4)"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Référencer son site sur Google de A à Z",
+   "segment": "Petite entreprise (Atelier Brume) qui veut être trouvée par ses clients",
+   "angle": "démonstration d'une compétence",
+   "accroche": "Une recherche Google, et tout ce qui se passe derrière.",
+   "resume_scenario": "Le parcours d'une recherche Google remonté à l'envers : mots-clés réels regroupés par besoin et rattachés aux pages, construction d'une page produit (titre, URL, description, images, liens), coulisses techniques (indexation, sitemap, mobile, vitesse), article utile + calendrier éditorial, Search Console (impressions, clics, requêtes), dossier SEO complet et plan 90 jours, retour à la recherche du début.",
+   "statut": "accepté",
+   "raison": "Produite et validée par l'utilisateur (vidéo longue « Le parcours d'une recherche Google »)"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Référencer son site sur Google de A à Z",
+   "segment": "Entrepreneur dont le site ne sort pas dans les résultats",
+   "angle": "prise de conscience d'un problème",
+   "accroche": "Il tape le nom de son entreprise dans Google. Son site est introuvable.",
+   "resume_scenario": "Entrepreneur qui consulte son site, tape le nom de son entreprise dans Google : introuvable ; ses concurrents sortent avant lui ; statistiques désertes ; il découvre une méthode SEO (mots-clés et volumes, optimisation titre/description/sections, article de blog, Search Console, trafic organique progressif, comparaison avant/après) ; son site finit par apparaître ; modules de la formation puis plan 90 jours.",
+   "statut": "accepté",
+   "raison": "Première vidéo SEO produite, validée puis remplacée par les versions 9x16"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Référencer son site sur Google de A à Z",
+   "segment": "Boulanger isolé sans présence locale",
+   "angle": "question choc sur la visibilité",
+   "accroche": "Les meilleurs croissants, inconnus.",
+   "resume_scenario": "Boulanger invisible sur Google alors que les clients tapent leurs envies ; méthode mots-clés, pages propres, positions ; ton nom sort en premier.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-seo-4.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Référencer son site sur Google de A à Z",
+   "segment": "Agent immobilier dépendant des portails",
+   "angle": "avant-après des canaux d'acquisition",
+   "accroche": "Tes biens, vendus vite.",
+   "resume_scenario": "Annonces dormantes au fond des portails ; l'acheteur tape son quartier sur Google ; comparaison invisible / en tête ; visites depuis Google sans payer le portail.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-seo-5.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Référencer son site sur Google de A à Z",
+   "segment": "Restaurateur absent de la liste locale",
+   "angle": "ce que voit le client",
+   "accroche": "Ta cuisine vaut le détour.",
+   "resume_scenario": "Le client voit trois concurrents avec avis et photos ; toi, absent ; fiche complète, avis répondus, photos fraîches ; la salle se remplit sans pub.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-seo-6.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Référencer son site sur Google de A à Z",
+   "segment": "Garagiste excellent mais invisible",
+   "angle": "comparaison de deux méthodes",
+   "accroche": "Sous le capot, tu excelles.",
+   "resume_scenario": "Le concurrent page 1, toi page 8 ; être visible s'apprend ; trois chantiers mots, technique, trafic ; le comptoir se remplit.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-seo-7.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Référencer son site sur Google de A à Z",
+   "segment": "Photographe au portfolio éparpillé",
+   "angle": "liste à cocher des devoirs",
+   "accroche": "Tes photos, vues nulle part.",
+   "resume_scenario": "Portfolio éparpillé donc invisible ; écrire ce que les futurs mariés tapent ; une page par spécialité et par ville ; le portfolio remonte en page 1.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-seo-8.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Référencer son site sur Google de A à Z",
+   "segment": "Salle de sport au site mobile défaillant",
+   "angle": "trois erreurs qui tuent",
+   "accroche": "Ton site, sur mobile ?",
+   "resume_scenario": "Pages lourdes, textes illisibles, contact invisible tuent les inscriptions ; site pensé pour le téléphone ; plein écran, pleine salle.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-seo-9.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Référencer son site sur Google de A à Z",
+   "segment": "Agence de voyage hors saison",
+   "angle": "et si l'été se préparait en hiver",
+   "accroche": "Hors saison, ton site dort.",
+   "resume_scenario": "L'été se prépare en hiver ; écrire les rêves des clients en articles ; un article par semaine ; les réservations arrivent dès le printemps.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-seo-10.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Référencer son site sur Google de A à Z",
+   "segment": "E-commerçant aux fiches produits vides",
+   "angle": "mode d'emploi en 3 étapes",
+   "accroche": "Tes produits, en page 9.",
+   "resume_scenario": "Fiches trop vides pour Google ; chaque produit mérite sa phrase ; titre, mots, avis ; 30 requêtes, 30 portes d'entrée ; le panier moyen grandit.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-seo-11.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Référencer son site sur Google de A à Z",
+   "segment": "Thérapeute invisible en ligne",
+   "angle": "réponse à une objection",
+   "accroche": "Tu apaises. Qui le sait ?",
+   "resume_scenario": "Le cabinet ne dit rien en ligne ; ils tapent leurs maux, pas ton nom ; répondre avec ses mots ; le bon patient prend rendez-vous.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-seo-12.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Référencer son site sur Google de A à Z",
+   "segment": "Artisan du bâtiment sans devis",
+   "angle": "mythe contre réalité",
+   "accroche": "Ton carnet de devis : vide.",
+   "resume_scenario": "Les appels qui dénichent les chantiers sont finis ; mythe du hasard, réalité de la méthode ; chaque chantier fini devient une page ; le carnet se remplit au printemps.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-seo-13.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Développer son business sans publicité",
+   "segment": "Coach sportif caché derrière la caméra",
+   "angle": "confidence directe",
+   "accroche": "Tu t'entraînes, en cachette.",
+   "resume_scenario": "Le frein n'est pas les séances mais la caméra ; sans contenu tu n'existes pas en ligne ; une vidéo par semaine crée la communauté ; les clients viennent sans pub.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-biz-5.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Développer son business sans publicité",
+   "segment": "Pâtissier qui croit n'avoir rien à publier",
+   "angle": "défi anti-excuse",
+   "accroche": "Tes gâteaux, encore invisibles.",
+   "resume_scenario": "L'excuse je n'ai rien à publier tombe : chaque commande cache trois idées ; filmer ses mains au travail ; les commandes arrivent seules.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-biz-6.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Développer son business sans publicité",
+   "segment": "Coiffeur au compte dormant",
+   "angle": "avant-après",
+   "accroche": "Tes posts, zéro like.",
+   "resume_scenario": "Le salon plein, la page morte ; publier sans raconter ; un avant-après vaut mille conseils ; la prochaine cliente réserve depuis le profil.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-biz-7.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Développer son business sans publicité",
+   "segment": "Éducateur canin qui publie au hasard",
+   "angle": "compte à rebours 30 jours",
+   "accroche": "Tu publies, au hasard.",
+   "resume_scenario": "Publier au hasard c'est crier dans le vide ; trente jours, trente idées ; un calendrier tient la promesse ; le compte obéit enfin.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-biz-8.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Développer son business sans publicité",
+   "segment": "Boutique de vêtements aux posts plats",
+   "angle": "ce que voit ta cliente",
+   "accroche": "Tes tenues, sans vie.",
+   "resume_scenario": "La cliente voit une photo, pas une envie ; habiller chaque tenue d'une histoire ; le bon angle change tout ; la boutique en ligne suit.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-biz-9.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Développer son business sans publicité",
+   "segment": "Paysagiste qui abandonne en semaine 3",
+   "angle": "mini histoire",
+   "accroche": "Semaine 3, tu arrêtes.",
+   "resume_scenario": "L'envie reste, le plan manque ; un rythme tenable vaut mieux qu'un sprint ; transformer semaine après semaine ; en juillet les devis affluent.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-biz-10.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Développer son business sans publicité",
+   "segment": "Créateur à l'offre floue",
+   "angle": "et si une phrase changeait tout",
+   "accroche": "Ton offre reste floue.",
+   "resume_scenario": "Beaucoup de posts, aucune offre ; une promesse, une personne, un résultat ; dire non c'est vendre mieux ; l'offre devient évidente.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-biz-11.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Développer son business sans publicité",
+   "segment": "Auto-école au profil peu fiable",
+   "angle": "liste à cocher de confiance",
+   "accroche": "Ton profil paraît peu fiable.",
+   "resume_scenario": "L'élève vérifie avant d'appeler ; trois détails font fuir ; montrer visage, méthode, pédagogie ; le planning se remplit.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-biz-12.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Développer son business sans publicité",
+   "segment": "Esthéticienne sans temps pour publier",
+   "angle": "mini histoire de 3 minutes",
+   "accroche": "Ta journée, au cordeau.",
+   "resume_scenario": "Pas le temps de publier ; trois minutes par jour suffisent ; filmer pendant les soins ; la semaine suivante se remplit seule.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-biz-13.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Développer son business sans publicité",
+   "segment": "Formateur face à l'objection pourquoi toi",
+   "angle": "réponse à objection",
+   "accroche": "Ton savoir, sans élèves.",
+   "resume_scenario": "Toujours la même objection ; la preuve bat le discours ; témoignages et avis construisent la confiance ; les premiers élèves arrivent.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-biz-14.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Maîtriser Excel de A à Z",
+   "segment": "Commerçant au stock fantôme",
+   "angle": "question choc",
+   "accroche": "Ton stock, en vrai ?",
+   "resume_scenario": "Trois fichiers, zéro vérité ; les écarts coûtent cher ; une seule feuille à jour en direct ; l'alerte avant la panne ; stock fiable.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-excel-4.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Maîtriser Excel de A à Z",
+   "segment": "Assistant noyé dans les rapports",
+   "angle": "avant-après du lundi",
+   "accroche": "Ton rapport, des heures.",
+   "resume_scenario": "Copier coller revérifier chaque lundi ; le même rapport en 5 minutes ; une formule remplace des heures ; le lundi te revient.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-excel-5.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Maîtriser Excel de A à Z",
+   "segment": "Restaurateur à l'inventaire papier",
+   "angle": "comparaison papier / feuille",
+   "accroche": "Ton inventaire, sur papier ?",
+   "resume_scenario": "Papier, stylo, doublons ; le même bilan en 20 minutes ; chaque cellule calcule ; la marge par plat devient lisible.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-excel-6.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Maîtriser Excel de A à Z",
+   "segment": "Agent immobilier fâché avec Excel",
+   "angle": "mythe contre réalité",
+   "accroche": "Excel, c'est pas ton truc ?",
+   "resume_scenario": "Tout dort dans des tableaux ; mythe des comptables, réalité pour toi ; deux clics et les données parlent ; le portefeuille grandit.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-excel-7.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Maîtriser Excel de A à Z",
+   "segment": "E-commerçant éclaté sur 3 fichiers",
+   "angle": "mode d'emploi 3 étapes",
+   "accroche": "Tes ventes, dans 3 fichiers.",
+   "resume_scenario": "Clients éclatés, marges invisibles ; une seule base, des formules, un tableau de bord ; chaque décision devient claire.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-excel-8.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Maîtriser Excel de A à Z",
+   "segment": "Responsable au chiffres contradictoires",
+   "angle": "trois erreurs de réunion",
+   "accroche": "Ta réunion de lundi ment.",
+   "resume_scenario": "Fichiers disparates, formules cassées ; une seule source partagée ; les chiffres s'accordent ; lundi devient crédible.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-excel-9.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Maîtriser Excel de A à Z",
+   "segment": "Freelance aux factures dans le flou",
+   "angle": "liste à cocher facturation",
+   "accroche": "Tes factures, dans le flou.",
+   "resume_scenario": "Qui a payé, qui attend ; factures manuelles, relances oubliées ; une ligne une facture ; la trésorerie devient lisible.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-excel-10.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Maîtriser Excel de A à Z",
+   "segment": "Coach aux classeurs désordonnés",
+   "angle": "compte à rebours 30 jours",
+   "accroche": "Tes clients, tout éparpillés.",
+   "resume_scenario": "Trois classeurs, aucun suivi ; trente jours pour tout ranger, une étape par jour ; suivi automatique ; l'activité tient dans un fichier.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-excel-11.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Maîtriser Excel de A à Z",
+   "segment": "Boutique aux marges invisibles",
+   "angle": "et si tu vendais à perte",
+   "accroche": "Tes marges, à l'aveugle ?",
+   "resume_scenario": "Prix d'un côté, coûts de l'autre ; une formule révèle tout ; la sensation n'est pas un chiffre ; marges enfin nettes.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-excel-12.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Maîtriser Excel de A à Z",
+   "segment": "Dirigeant qui décide à l'instinct",
+   "angle": "confidence de dirigeant",
+   "accroche": "Tu décides, à l'instinct.",
+   "resume_scenario": "L'équipe exécute une intuition ; les chiffres existaient déjà ; une feuille, toute la vérité ; décider avec des preuves.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-excel-13.json",
+   "statut": "accepté"
+  }
+ ],
+ "generated": "2026-12-10",
+ "note": "Pré-remplie à partir des vidéos réellement produites et validées par l'utilisateur. Ajouter une entrée par nouveau concept après chaque session (statut : proposé / accepté / refusé)."
 }
