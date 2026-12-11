@@ -109,6 +109,15 @@ Règle inscrite dans le skill (v6, avec marque `CORTEX`/`BUSINESS` et accent `#9
 - **Différence importante avec la règle précédente** : la v3 ajoute la voix Tristan générée par le lecteur ; la musique reste **interdite** (décision de l'utilisateur, v12.6.1) — `sound:{mood, music:false, sfx:true}` toujours. Les 9 scripts v2 de `scripts-v2/` restent en SFX uniquement (sans voix) ; les nouvelles vidéos suivent la v3 avec voix Tristan et sans musique.
 - Les limites de textes, durées, visuels, icônes Phosphor et la CTA restent identiques à la v2.
 
+## v12.7 — nouveau skill `pub-video-autonome`
+
+- **Nouveau skill Mistral installé** : `pub-video-autonome` (v1, spec fournie par l'utilisateur, « SKILL 8 ») — copie du corpus : `pub-video-autonome/SKILL.md`.
+- **Rôle** : toute demande de pub, vidéo, reel ou idée de contenu **même sans sujet** (« Fais-moi une pub » suffit) : il invente seul l'idée (ligne « Idée : cible · problème · format »), le scénario et livre un script JSON complet pour Motion Studio.
+- **Fiche marque intégrée** : Le Cortex Business · le-cortex-business.netlify.app · @le_cortex_business — aucun prix, délai, chiffre, résultat, client ou témoignage non écrit dans la fiche ; les histoires sont des situations imaginées.
+- **Moteur d'idées** : cibles × problèmes × formats (20 × 14 × 15 combinaisons de départ, listes extensibles) ; jamais la même combinaison, la même accroche ni deux formats identiques de suite dans une conversation ; pour plusieurs pubs, liste des idées puis un script à la fois (« suite »).
+- **Son** : voix Tristan obligatoire + SFX, **AUCUNE musique** (`sound:{music:false,sfx:true}`), CTA finale avec nom/site/Instagram de la fiche marque — cohérent avec `motion-reels-epure` v8 et la règle v12.6.1.
+- Répartition : `motion-reels-epure` (v8) reste la spec de référence quand l'utilisateur fournit le sujet/cadrage ; `pub-video-autonome` prend le relais quand il veut une pub entièrement inventée ; `cortex-advertising-intelligence` reste mobilisé en amont pour le périmètre (formations uniquement) et la bibliothèque créative.
+
 ## v12.4 — rendu final des 9 pubs corrigées (voie Python)
 
 - **Conversion v2 → moteur** : `quality-reports/motion-reels-epure/convertir_v2_moteur.py` traduit chaque JSON v2 (`scripts-v2/`) vers le vocabulaire du moteur Python (`scripts/pub-*.json`) : mapping des icônes Phosphor → noms v11 (`eye-slash`→`eyeoff`, `chart-line-up`→`trend`, `mouse-simple`→`mouse`, `rocket-launch`→`rocket`…), `flow`→`timeline`, `icons`→`notif`, suppression des champs `energy`/`sound`/`transition` (gérés par le pipeline). Les narrations corrigées en v12.1–v12.3 sont conservées à l'identique.
