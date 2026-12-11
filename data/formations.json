@@ -147,7 +147,16 @@
           "lecons": []
         }
       ],
-      "apercu_images": [],
+      "apercu_images": [
+        {
+          "image": "/images/uploads/IMG_7509.png",
+          "legende": "Trouvez des clients sans payer de publicité."
+        },
+        {
+          "image": "/images/uploads/IMG_7510.png",
+          "legende": "12 modules, de la stratégie à la vidéo."
+        }
+      ],
       "comparateur": "profil",
       "apercu_video": "",
       "pour": [
