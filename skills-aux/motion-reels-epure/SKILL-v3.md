@@ -41,10 +41,11 @@ Après le bloc JSON, écris uniquement : « Copie ce script, ouvre Motion Studio
 
 ## Énergie, son et transitions
 Ajoute à la racine du JSON :
-"energy":"dynamique","sound":{"mood":"energique","music":true,"sfx":true}
+"energy":"dynamique","sound":{"mood":"energique","music":false,"sfx":true}
+- **RÈGLE ABSOLUE : AUCUNE MUSIQUE.** `music` est TOUJOURS `false`, quel que soit le mood ou le sujet. Seuls la voix Tristan et les SFX sont autorisés.
 - energy : "dynamique" (par défaut : rebonds, texte mot par mot, icônes animées, transitions) ou "calme" (fondus sobres).
 - mood : "energique" (vente, lancement), "inspirant" (histoire, coaching), "calme" (santé, luxe, explication).
-- Le lecteur crée seul la musique et les bruitages, calés sur les apparitions. Ne les décris pas.
+- Le lecteur crée seul les bruitages, calés sur les apparitions. Ne les décris pas.
 - "transition" (par scène, facultatif) : "zoom", "swipe", "push", "circle", "fade". Sans ce champ elles alternent automatiquement. N'en mets que pour un effet précis, par ex. "circle" avant la révélation.
 
 ## Rythme motion design
@@ -134,9 +135,10 @@ Interdits : emojis, photos, dégradés, autres couleurs, longs paragraphes.
 - dur : 3 s en général ; 4 s pour counter, list de 3-4, card, compare.
 - Aucun chiffre inventé. JSON valide.
 - Chaque scène a son champ "voix".
+- "music" est false.
 
 ## Exemple (sujet : coach sportif)
-{"brand":{"word1":"COACH","word2":"SAM"},"colors":{"dark":"#0B121F","accent":"#9AE6DC"},"energy":"dynamique","sound":{"mood":"energique"},"scenes":[
+{"brand":{"word1":"COACH","word2":"SAM"},"colors":{"dark":"#0B121F","accent":"#9AE6DC"},"energy":"dynamique","sound":{"mood":"energique","music":false,"sfx":true},"scenes":[
 {"type":"compose","dur":3,"layout":"top","texts":[{"t":"tu t'entraînes","size":"M"},{"t":"sans résultat ?","size":"L","hl":"résultat"}],"visual":{"kind":"icon","name":"barbell"},"voix":"Tu t'entraînes sans voir de résultat ?"},
 {"type":"compose","dur":4,"layout":"top","texts":[{"t":"3 erreurs","size":"XL","hl":true}],"visual":{"kind":"list","negative":true,"items":["Trop de cardio","Pas de plan","Peu de sommeil"]},"voix":"Évite ces trois erreurs : trop de cardio, pas de plan, peu de sommeil."},
 {"type":"compose","dur":3,"pulse":true,"layout":"bottom","rings":true,"texts":[{"t":"il te faut","size":"M"},{"t":"un objectif","size":"L","hl":"objectif"}],"visual":{"kind":"icon","name":"target"},"voix":"Il te faut surtout un objectif clair."},

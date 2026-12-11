@@ -106,7 +106,7 @@ Règle inscrite dans le skill (v6, avec marque `CORTEX`/`BUSINESS` et accent `#9
 
 - **Nouvelle spec** : `SKILL-v3.md` (fournie par l'utilisateur) — elle remplace la v2 pour les prochains scripts : champ **`voix` obligatoire sur chaque scène** (compose et cta, 5-18 mots, total 40-90 mots, voix française « Tristan » générée par Motion Studio), `at` pour caler une ligne sur la voix, `anim` (float/pulse/swing/spin) sur les visuels icône, `shapes` pour dessiner une icône absente de la bibliothèque, visuel `profile`, consigne de sortie « Coller le script puis Créer ma vidéo ».
 - Skill Mistral `motion-reels-epure` mis à jour vers cette version (v7 du skill) : c'est désormais la référence pour toute nouvelle vidéo.
-- **Différence importante avec la règle précédente** : la v3 active la musique et la voix générées par le lecteur (`sound` : mood + musique + SFX). Les 9 scripts v2 de `scripts-v2/` restent en SFX uniquement (sans voix) ; pour une nouvelle vidéo, appliquer la v3 telle quelle sauf demande contraire de l'utilisateur.
+- **Différence importante avec la règle précédente** : la v3 ajoute la voix Tristan générée par le lecteur ; la musique reste **interdite** (décision de l'utilisateur, v12.6.1) — `sound:{mood, music:false, sfx:true}` toujours. Les 9 scripts v2 de `scripts-v2/` restent en SFX uniquement (sans voix) ; les nouvelles vidéos suivent la v3 avec voix Tristan et sans musique.
 - Les limites de textes, durées, visuels, icônes Phosphor et la CTA restent identiques à la v2.
 
 ## v12.4 — rendu final des 9 pubs corrigées (voie Python)
