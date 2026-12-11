@@ -102,6 +102,13 @@ Règle inscrite dans le skill (v6, avec marque `CORTEX`/`BUSINESS` et accent `#9
 - Utilisation : ouvrir `motion-studio-2.html` → coller un JSON de `scripts-v2/` → « Appliquer le script » → « Exporter la vidéo ». Le lecteur génère lui-même les SFX (laisser la case SFX cochée, musique décochée).
 - L'ancien lecteur `motion-studio.html` (v7) et le pipeline Python (`scripts/` + `construire_reel.py`) restent inchangés.
 
+## v12.6 — spec v3 (SKILL-v3.md, voix off Tristan)
+
+- **Nouvelle spec** : `SKILL-v3.md` (fournie par l'utilisateur) — elle remplace la v2 pour les prochains scripts : champ **`voix` obligatoire sur chaque scène** (compose et cta, 5-18 mots, total 40-90 mots, voix française « Tristan » générée par Motion Studio), `at` pour caler une ligne sur la voix, `anim` (float/pulse/swing/spin) sur les visuels icône, `shapes` pour dessiner une icône absente de la bibliothèque, visuel `profile`, consigne de sortie « Coller le script puis Créer ma vidéo ».
+- Skill Mistral `motion-reels-epure` mis à jour vers cette version (v7 du skill) : c'est désormais la référence pour toute nouvelle vidéo.
+- **Différence importante avec la règle précédente** : la v3 active la musique et la voix générées par le lecteur (`sound` : mood + musique + SFX). Les 9 scripts v2 de `scripts-v2/` restent en SFX uniquement (sans voix) ; pour une nouvelle vidéo, appliquer la v3 telle quelle sauf demande contraire de l'utilisateur.
+- Les limites de textes, durées, visuels, icônes Phosphor et la CTA restent identiques à la v2.
+
 ## v12.4 — rendu final des 9 pubs corrigées (voie Python)
 
 - **Conversion v2 → moteur** : `quality-reports/motion-reels-epure/convertir_v2_moteur.py` traduit chaque JSON v2 (`scripts-v2/`) vers le vocabulaire du moteur Python (`scripts/pub-*.json`) : mapping des icônes Phosphor → noms v11 (`eye-slash`→`eyeoff`, `chart-line-up`→`trend`, `mouse-simple`→`mouse`, `rocket-launch`→`rocket`…), `flow`→`timeline`, `icons`→`notif`, suppression des champs `energy`/`sound`/`transition` (gérés par le pipeline). Les narrations corrigées en v12.1–v12.3 sont conservées à l'identique.
