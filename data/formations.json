@@ -196,7 +196,7 @@
       "texte_bouton": "Acheter"
     },
     {
-      "publie": false,
+      "publie": true,
       "titre": "Référencer son site sur Google de A à Z",
       "date": "2026-12-11",
       "categorie": "Marketing digital",
