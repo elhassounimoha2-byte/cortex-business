@@ -38,7 +38,20 @@
       ],
       "duree": "≈ 40h",
       "modules": [],
-      "apercu_images": [],
+      "apercu_images": [
+        {
+          "image": "/images/uploads/IMG_7513.png",
+          "legende": "De débutant à autonome sur Excel."
+        },
+        {
+          "image": "/images/uploads/IMG_7517.png",
+          "legende": "20 chapitres, des bases aux projets concrets."
+        },
+        {
+          "image": "/images/uploads/IMG_7518.png",
+          "legende": "Apprenez pas à pas, avec des schémas clairs."
+        }
+      ],
       "comparateur": "budget",
       "apercu_video": "",
       "pour": [
