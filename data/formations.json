@@ -197,54 +197,88 @@
     },
     {
       "publie": false,
-      "titre": "[EXEMPLE] Titre de votre formation",
-      "date": "2026-12-06",
-      "categorie": "Catégorie d’exemple",
+      "titre": "Référencer son site sur Google de A à Z",
+      "date": "2026-12-11",
+      "categorie": "Marketing digital",
       "niveau": "Débutant",
-      "accroche": "Exemple : une phrase qui résume la promesse de la formation.",
-      "resultat": "Exemple : ce que l’élève saura faire à la fin.",
+      "accroche": "Soyez trouvé sur Google grâce à une méthode pas à pas, sans dépendre de la publicité.",
+      "resultat": "À la fin, vous aurez optimisé votre propre site et construit votre plan d'action SEO sur 90 jours.",
       "couleur": "or",
       "couverture": "",
-      "description": "**Exemple de contenu — non publié.**\n\nDécrivez ici votre formation : à qui elle s’adresse, ce qu’elle apporte, comment elle est construite. Vous pouvez utiliser des **mots en gras**, des listes et des liens.\n\n- Premier point\n- Deuxième point",
+      "description": "\\*\\*Soyez trouvé sur Google, sans dépendre de la publicité.\\*\\*\n\nCette formation vous guide pas à pas, de la compréhension du fonctionnement de Google jusqu'à l'optimisation complète d'un vrai site : le vôtre. Aucun prérequis technique, aucun logiciel payant.\n\n\\*\\*À qui s'adresse-t-elle ?\\*\\*\n\nAux entrepreneurs, indépendants, commerçants, artisans, créateurs et responsables de petites structures qui possèdent un site (ou s'apprêtent à en créer un).\n\n\\*\\*Comment est-elle construite ?\\*\\*\n\n\\- 7 modules progressifs, de la compréhension de Google à la stratégie durable\n\n\\- Un projet fil rouge : à la fin de chaque module, vous produisez un livrable sur votre propre site\n\n\\- Un questionnaire de fin de module pour vérifier vos acquis\n\n\\- Des annexes : modèles de tableaux, checklist SEO en 22 points, programme d'application sur 30 jours, glossaire\n\n\\*\\*Ce que vous aurez produit à la fin\\*\\*\n\n\\- Un audit de départ chiffré\n\n\\- 30 mots-clés rattachés à des pages\n\n\\- 3 pages optimisées\n\n\\- Un audit technique en 10 points\n\n\\- 1 contenu publié et 8 sujets planifiés\n\n\\- Une propriété Google Search Console validée et un premier rapport\n\n\\- Un plan d'action SEO sur 90 jours\n\n\\*\\*Une méthode honnête\\*\\*\n\nLa formation s'appuie sur la documentation officielle de Google, vérifiée au 9 décembre 2026. Elle ne promet pas la première place : le référencement demande du temps et de la régularité.",
       "objectifs": [
-        "Exemple : comprendre les bases du sujet",
-        "Exemple : réaliser un premier projet complet"
+        "Expliquer comment Google explore, indexe et classe les pages",
+        "Distinguer les intentions de recherche et lire une page de résultats",
+        "Trouver les mots-clés de vos clients avec les outils gratuits de Google",
+        "Écrire des balises title et meta description efficaces"
       ],
       "formats": [
         {
-          "nom": "Vidéos",
-          "detail": "Exemple : 8 vidéos"
-        },
-        {
           "nom": "PDF",
-          "detail": "Exemple : un guide à télécharger"
+          "detail": "86 pages, 7 modules"
         }
       ],
       "duree": "Exemple : 2 h",
       "modules": [
         {
-          "titre": "Exemple : Les fondations",
-          "description": "Description du module.",
-          "lecons": [
-            "Leçon 1",
-            "Leçon 2"
-          ]
+          "titre": "Comprendre le référencement naturel",
+          "description": "Comprendre comment Google explore, indexe et classe les pages, et mesurer votre point de départ.",
+          "lecons": []
+        },
+        {
+          "titre": "Trouver les bons mots-clés",
+          "description": "Découvrir les mots que tapent vraiment vos clients et choisir ceux qui valent la peine.",
+          "lecons": []
+        },
+        {
+          "titre": "Optimiser les pages et les textes",
+          "description": "Rendre vos pages claires pour Google et pour vos visiteurs : title, titres, URL, contenu, images.",
+          "lecons": []
+        },
+        {
+          "titre": "Comprendre le référencement technique",
+          "description": "Vérifier que Google peut explorer, indexer et afficher correctement votre site.",
+          "lecons": []
+        },
+        {
+          "titre": "Créer du contenu qui répond aux recherches",
+          "description": "Transformer vos mots-clés en contenus utiles, avec ou sans l'aide de l'IA.",
+          "lecons": []
+        },
+        {
+          "titre": "Utiliser Google Search Console",
+          "description": "Suivre votre visibilité avec les vraies données de Google et repérer les opportunités.",
+          "lecons": []
+        },
+        {
+          "titre": "Construire une stratégie SEO durable",
+          "description": "Organiser vos priorités, mesurer ce qui compte et installer des routines sur le long terme.",
+          "lecons": []
+        },
+        {
+          "titre": "Annexes : ressources et modèles",
+          "description": "Les outils officiels, les modèles à recopier, une checklist complète et un glossaire pour garder la formation sous la main.",
+          "lecons": []
         }
       ],
       "apercu_images": [],
       "comparateur": "aucun",
       "apercu_video": "",
       "pour": [
-        "Exemple : vous débutez"
+        "Vous avez un site (ou vous allez en créer un) et vous voulez être trouvé sur Google",
+        "Vous débutez en SEO et voulez une méthode claire, étape par étape",
+        "Vous préférez comprendre ce que vous faites plutôt que tout déléguer"
       ],
       "pas_pour": [
-        "Exemple : vous maîtrisez déjà le sujet"
+        "Vous cherchez une promesse de première place rapide sur Google",
+        "Vous n'avez pas de site et ne comptez pas en avoir un",
+        "Vous êtes déjà expert en SEO : la formation s'adresse aux débutants"
       ],
-      "prix": 0,
+      "prix": 24.99,
       "prix_barre": 0,
       "fin_promo": "",
       "badge": "",
-      "lien_achat": "",
+      "lien_achat": "https://3802840921225.gumroad.com/l/wvedre",
       "texte_bouton": "Acheter"
     }
   ]
