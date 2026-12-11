@@ -1,0 +1,211 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Tu recopies tout, à la main ?",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Tu recopies",
+     "size": "M"
+    },
+    {
+     "t": "à la main.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "video"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Chaque copie manuelle est une erreur en attente.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Chaque copie,",
+     "size": "M"
+    },
+    {
+     "t": "une erreur.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "Source"
+     },
+     {
+      "t": "Formule"
+     },
+     {
+      "t": "Résultat"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Une formule fait le travail, sans faute.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Une formule",
+     "size": "M"
+    },
+    {
+     "t": "fait le travail.",
+     "size": "L",
+     "hl": "travail"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "lightning"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Les erreurs de copie disparaissent complètement.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Les erreurs",
+     "size": "M"
+    },
+    {
+     "t": "disparaissent.",
+     "size": "L",
+     "hl": "disparaissent"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Nom copié deux fois",
+     "Montant décalé",
+     "Onglet oublié"
+    ],
+    "negative": true
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Tu gagnes du temps et de la fiabilité.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Du temps",
+     "size": "M"
+    },
+    {
+     "t": "et fiabilité.",
+     "size": "L",
+     "hl": "fiabilité"
+    }
+   ],
+   "visual": {
+    "kind": "notif",
+    "items": [
+     {
+      "t": "Temps gagné"
+     },
+     {
+      "t": "Zéro faute"
+     },
+     {
+      "t": "Serein"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Ton fichier devient fiable, définitivement.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ton fichier",
+     "size": "M"
+    },
+    {
+     "t": "devient fiable.",
+     "size": "L",
+     "hl": "fiable"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "heures perdues",
+     "5 minutes"
+    ],
+    "tag": "FIABILITÉ"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Maîtriser Excel de A à Z t'apprend, par la pratique.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Maîtriser Excel",
+     "size": "L",
+     "hl": "Excel"
+    },
+    {
+     "t": "de A a Z",
+     "size": "L"
+    },
+    {
+     "t": "20 chapitres · corrigés",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "medal"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

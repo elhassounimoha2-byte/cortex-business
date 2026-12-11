@@ -1,0 +1,211 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Être visible sur Google, ça s'apprend, pas à pas.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Ta visibilité,",
+     "size": "M"
+    },
+    {
+     "t": "pas à pas.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "pin"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Trois gestes, toujours dans le même ordre.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Trois gestes,",
+     "size": "M"
+    },
+    {
+     "t": "dans l'ordre.",
+     "size": "L",
+     "hl": "ordre"
+    }
+   ],
+   "visual": {
+    "kind": "notif",
+    "items": [
+     {
+      "t": "1. Mots-clés"
+     },
+     {
+      "t": "2. Pages"
+     },
+     {
+      "t": "3. Suivi"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Comprendre Google, écrire les bonnes pages, mesurer.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Comprendre,",
+     "size": "M"
+    },
+    {
+     "t": "écrire, mesurer.",
+     "size": "L",
+     "hl": "mesurer"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Comprendre Google",
+     "Écrire les bonnes pages",
+     "Mesurer et ajuster"
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Chaque mois, ton site monte d'un cran.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Chaque mois,",
+     "size": "M"
+    },
+    {
+     "t": "un cran.",
+     "size": "L",
+     "hl": "cran"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "trend"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "La méthode complète, du premier mot au premier client.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "La méthode",
+     "size": "M"
+    },
+    {
+     "t": "complète.",
+     "size": "L",
+     "hl": "complète"
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "Mots"
+     },
+     {
+      "t": "Pages"
+     },
+     {
+      "t": "Résultats"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et ta visibilité passe sous ton contrôle.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ta visibilité,",
+     "size": "M"
+    },
+    {
+     "t": "sous contrôle.",
+     "size": "L",
+     "hl": "contrôle"
+    }
+   ],
+   "visual": {
+    "kind": "slider",
+    "value": 100,
+    "suffix": "%"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Référencer son site sur Google de A à Z te montre tout.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Référencer",
+     "size": "L"
+    },
+    {
+     "t": "son site",
+     "size": "L"
+    },
+    {
+     "t": "sur Google",
+     "size": "XL",
+     "hl": true
+    },
+    {
+     "t": "de A à Z · 7 modules",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "trophy"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

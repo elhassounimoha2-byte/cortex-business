@@ -1,0 +1,211 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Tu publies, tu espères, et il ne se passe rien.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Tu publies tout,",
+     "size": "M"
+    },
+    {
+     "t": "silence.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "chat-circle"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Parler dans le vide, ce n'est pas échanger.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Parler, ce n'est",
+     "size": "M"
+    },
+    {
+     "t": "pas échanger.",
+     "size": "L",
+     "hl": "échanger"
+    }
+   ],
+   "visual": {
+    "kind": "notif",
+    "items": [
+     {
+      "t": "Messages"
+     },
+     {
+      "t": "Vues"
+     },
+     {
+      "t": "Réactions"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "La règle est simple : donne d'abord, parle ensuite.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "La règle est",
+     "size": "M"
+    },
+    {
+     "t": "simple.",
+     "size": "L",
+     "hl": "simple"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Publier et disparaître",
+     "Ne jamais répondre",
+     "Attendre en silence"
+    ],
+    "negative": true
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Réponds à chacun, pose des questions.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Réponds à",
+     "size": "M"
+    },
+    {
+     "t": "chacun.",
+     "size": "L",
+     "hl": "chacun"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "heart"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Le dialogue crée l'envie, puis la confiance.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Le dialogue",
+     "size": "M"
+    },
+    {
+     "t": "crée l'envie.",
+     "size": "L",
+     "hl": "envie"
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "Donner"
+     },
+     {
+      "t": "Échanger"
+     },
+     {
+      "t": "Communauté"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et ta communauté commence à répondre, vraiment.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ta communauté",
+     "size": "M"
+    },
+    {
+     "t": "répond.",
+     "size": "L",
+     "hl": "répond"
+    }
+   ],
+   "visual": {
+    "kind": "crowd",
+    "highlight": true
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Développer son business sans publicité te guide, pas à pas.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Développer",
+     "size": "L"
+    },
+    {
+     "t": "son business",
+     "size": "L"
+    },
+    {
+     "t": "sans publicité",
+     "size": "L",
+     "hl": true
+    },
+    {
+     "t": "vidéo · contenu · communauté",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "rocket"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

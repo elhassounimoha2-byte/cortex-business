@@ -1,0 +1,209 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Tes tableaux te parlent vraiment ?",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Tes tableaux",
+     "size": "M"
+    },
+    {
+     "t": "te parlent ?",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "table"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Des chiffres partout, mais aucun sens qui ressort.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Des chiffres,",
+     "size": "M"
+    },
+    {
+     "t": "aucun sens.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "notif",
+    "items": [
+     {
+      "t": "Données"
+     },
+     {
+      "t": "Formules"
+     },
+     {
+      "t": "Sens ?"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Une formule résume tout, en une ligne.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Une formule",
+     "size": "M"
+    },
+    {
+     "t": "résume tout.",
+     "size": "L",
+     "hl": "tout"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "lightning"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Tes données deviennent enfin une décision claire.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Une décision",
+     "size": "M"
+    },
+    {
+     "t": "enfin claire.",
+     "size": "L",
+     "hl": "claire"
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "Données brutes"
+     },
+     {
+      "t": "Formule clé"
+     },
+     {
+      "t": "Décision"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Ton fichier passe de brouillard à clarté.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "De brouillard",
+     "size": "M"
+    },
+    {
+     "t": "à clarté.",
+     "size": "L",
+     "hl": "clarté"
+    }
+   ],
+   "visual": {
+    "kind": "counter",
+    "from": 0,
+    "to": 100,
+    "label": "% de clarté",
+    "icon": "gauge"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et tes tableaux te parlent, enfin.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Tes tableaux",
+     "size": "M"
+    },
+    {
+     "t": "te parlent.",
+     "size": "L",
+     "hl": "parlent"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "brouillard",
+     "clair"
+    ],
+    "tag": "SENS"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Maîtriser Excel de A à Z t'apprend, par la pratique.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Maîtriser Excel",
+     "size": "L",
+     "hl": "Excel"
+    },
+    {
+     "t": "de A a Z",
+     "size": "L"
+    },
+    {
+     "t": "20 chapitres · corrigés",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "medal"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

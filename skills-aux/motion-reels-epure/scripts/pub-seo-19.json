@@ -1,0 +1,219 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Tu es bon. Mais en ligne, tes concurrents passent devant.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Eux sortent",
+     "size": "M"
+    },
+    {
+     "t": "avant toi.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "users-three"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Ils ne sont pas meilleurs. Ils sont mieux organisés.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Pas plus forts,",
+     "size": "M"
+    },
+    {
+     "t": "mieux organisés.",
+     "size": "L",
+     "hl": "organisés"
+    }
+   ],
+   "visual": {
+    "kind": "notif",
+    "items": [
+     {
+      "t": "Concurrents"
+     },
+     {
+      "t": "Positions"
+     },
+     {
+      "t": "Toi ?"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "La différence, ce n'est pas le talent. C'est la méthode.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "La différence :",
+     "size": "M"
+    },
+    {
+     "t": "la méthode.",
+     "size": "L",
+     "hl": "méthode"
+    }
+   ],
+   "visual": {
+    "kind": "compare",
+    "left": {
+     "icon": "cross",
+     "title": "Toi",
+     "sub": "invisible"
+    },
+    "right": {
+     "icon": "check",
+     "title": "Eux",
+     "sub": "visibles"
+    }
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Regarde ce qu'ils font déjà, et fais-le mieux.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ce qu'ils",
+     "size": "M"
+    },
+    {
+     "t": "font déjà.",
+     "size": "L",
+     "hl": "déjà"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "eye"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Observe, adapte, puis dépasse-les, page après page.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Observe, adapte,",
+     "size": "M"
+    },
+    {
+     "t": "dépasse.",
+     "size": "L",
+     "hl": "dépasse"
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "Observer"
+     },
+     {
+      "t": "Adapter"
+     },
+     {
+      "t": "Dépasser"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et bientôt, c'est toi qu'on voit en premier.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Bientôt, c'est",
+     "size": "M"
+    },
+    {
+     "t": "toi devant.",
+     "size": "L",
+     "hl": "devant"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "derrière",
+     "devant"
+    ],
+    "tag": "CONCURRENTS"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Référencer son site sur Google de A à Z te montre tout.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Référencer",
+     "size": "L"
+    },
+    {
+     "t": "son site",
+     "size": "L"
+    },
+    {
+     "t": "sur Google",
+     "size": "XL",
+     "hl": true
+    },
+    {
+     "t": "de A à Z · 7 modules",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "trophy"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

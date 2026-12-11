@@ -420,6 +420,306 @@
    "resume_scenario": "L'équipe exécute une intuition ; les chiffres existaient déjà ; une feuille, toute la vérité ; décider avec des preuves.",
    "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-excel-13.json",
    "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Référencer son site sur Google de A à Z",
+   "segment": "générique · site invisible",
+   "angle": "silence de Google",
+   "accroche": "Ton site existe. Google l'ignore.",
+   "resume_scenario": "Site publié mais invisible ; silence total ; mots, pages, positions ; le site sort du silence.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-seo-14.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Référencer son site sur Google de A à Z",
+   "segment": "générique · introuvable",
+   "angle": "recherche client",
+   "accroche": "Personne ne te trouve.",
+   "resume_scenario": "Ce que les clients tapent ; 30 mots-clés ; être trouvé là où on cherche.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-seo-15.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Référencer son site sur Google de A à Z",
+   "segment": "générique · position",
+   "angle": "page 1 contre page 5",
+   "accroche": "La page 1 change tout.",
+   "resume_scenario": "Compare Page 5 / Page 1 ; observer, adapter, dépasser ; visibilité.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-seo-16.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Référencer son site sur Google de A à Z",
+   "segment": "générique · technique",
+   "angle": "vitesse du site",
+   "accroche": "Ton site est trop lent.",
+   "resume_scenario": "Gauge lenteur ; mobile ; compare avant lent / après fluide ; fluidité.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-seo-17.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Référencer son site sur Google de A à Z",
+   "segment": "générique · contenu",
+   "angle": "articles portes d'entrée",
+   "accroche": "Un article, une porte.",
+   "resume_scenario": "Questions réponses ; pills de sujets ; 50 articles ; chaque article attire.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-seo-18.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Référencer son site sur Google de A à Z",
+   "segment": "générique · concurrence",
+   "angle": "devancé par les autres",
+   "accroche": "Eux sortent avant toi.",
+   "resume_scenario": "Compare toi invisible / eux visibles ; observer-adapter-dépasser ; sortir avant.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-seo-19.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Référencer son site sur Google de A à Z",
+   "segment": "générique · plan",
+   "angle": "montée progressive",
+   "accroche": "90 jours pour remonter.",
+   "resume_scenario": "Plan en 3 temps ; counter 90 jours ; remontée pas à pas.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-seo-20.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Référencer son site sur Google de A à Z",
+   "segment": "générique · snippet",
+   "angle": "deux lignes décisives",
+   "accroche": "Google te juge en 2 lignes.",
+   "resume_scenario": "Titres et descriptions ; compare vague / net ; courbe de clics.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-seo-21.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Référencer son site sur Google de A à Z",
+   "segment": "générique · mécanique",
+   "angle": "recherche → apparition",
+   "accroche": "Ils tapent, tu apparais.",
+   "resume_scenario": "Bell de notification ; flow ils cherchent, trouvent, écrivent ; mécanique simple.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-seo-22.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Référencer son site sur Google de A à Z",
+   "segment": "générique · méthode",
+   "angle": "visibilité pas à pas",
+   "accroche": "Ta visibilité, pas à pas.",
+   "resume_scenario": "Trois gestes numérotés ; slider de progression ; méthode claire.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-seo-23.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Développer son business sans publicité",
+   "segment": "générique · zéro client",
+   "angle": "pub qui coûte rien",
+   "accroche": "Zéro pub, zéro client ?",
+   "resume_scenario": "Sans budget, sans visibilité ; contenu et bouche à oreille ; premiers clients.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-biz-15.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Développer son business sans publicité",
+   "segment": "générique · invisibilité",
+   "angle": "contenu ignoré",
+   "accroche": "Tout ton contenu, invisible.",
+   "resume_scenario": "Publications sans vues ; changer d'angle ; le contenu qui travaille.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-biz-16.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Développer son business sans publicité",
+   "segment": "générique · conversion",
+   "angle": "page muette",
+   "accroche": "Ta page ne vend rien.",
+   "resume_scenario": "Visiteurs qui repartent ; promesse claire ; page qui convertit.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-biz-17.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Développer son business sans publicité",
+   "segment": "générique · lancement",
+   "angle": "30 jours pour démarrer",
+   "accroche": "30 jours pour te lancer.",
+   "resume_scenario": "Counter 30 jours ; une étape par jour ; lancement structuré.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-biz-18.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Développer son business sans publicité",
+   "segment": "générique · bruit",
+   "angle": "publié dans le vide",
+   "accroche": "Tu publies tout, silence.",
+   "resume_scenario": "Crowd qui ignore ; cibler moins, mieux ; message entendu.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-biz-19.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Développer son business sans publicité",
+   "segment": "générique · surmenage",
+   "angle": "travail sans résultat",
+   "accroche": "Tu travailles trop, pour rien.",
+   "resume_scenario": "Hourglass ; efforts mal orientés ; prioriser ce qui rapporte.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-biz-20.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Développer son business sans publicité",
+   "segment": "générique · audience",
+   "angle": "abonnés sans achats",
+   "accroche": "Des abonnés, zéro vente.",
+   "resume_scenario": "Audience qui like ; passer de l'audience à la vente ; offre claire.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-biz-21.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Développer son business sans publicité",
+   "segment": "générique · plafond",
+   "angle": "bouche à oreille limité",
+   "accroche": "Le bouche à oreille, ses limites.",
+   "resume_scenario": "Le bon vieux réseau plafonne ; construire une visibilité qui déborde.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-biz-22.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Développer son business sans publicité",
+   "segment": "générique · organisation",
+   "angle": "journée qui déborde",
+   "accroche": "Ta journée déborde, encore.",
+   "resume_scenario": "Agenda saturé ; choisir les tâches qui font avancer ; journée maîtrisée.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-biz-23.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Développer son business sans publicité",
+   "segment": "générique · communauté",
+   "angle": "communauté moteur",
+   "accroche": "Ta communauté, ton moteur.",
+   "resume_scenario": "Sans un euro de pub ; la communauté fait tourner le business.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-biz-24.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Maîtriser Excel de A à Z",
+   "segment": "générique · sens des données",
+   "angle": "tableaux muets",
+   "accroche": "Tes tableaux te parlent ?",
+   "resume_scenario": "Données sans sens ; formule qui résume ; de brouillard à clarté.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-excel-14.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Maîtriser Excel de A à Z",
+   "segment": "générique · copie manuelle",
+   "angle": "erreurs de recopie",
+   "accroche": "Tu recopies tout, à la main.",
+   "resume_scenario": "Copies manuelles ; source, formule, résultat ; heures perdues → 5 minutes.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-excel-15.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Maîtriser Excel de A à Z",
+   "segment": "générique · fragilité",
+   "angle": "fichier qui casse",
+   "accroche": "Ton fichier casse, toujours.",
+   "resume_scenario": "Formules effacées ; lock-key protection ; pannes → stabilité.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-excel-16.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Maîtriser Excel de A à Z",
+   "segment": "générique · visualisation",
+   "angle": "deux clics un graphique",
+   "accroche": "Deux clics, un graphique.",
+   "resume_scenario": "Nombres illisibles vs clair ; tableau, graphique, décideur ; clarté.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-excel-17.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Maîtriser Excel de A à Z",
+   "segment": "générique · recherche",
+   "angle": "temps perdu à chercher",
+   "accroche": "Tu cherches, tu perds.",
+   "resume_scenario": "Ctrl+F sans fin ; formule qui trouve tout ; minutes → secondes.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-excel-18.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Maîtriser Excel de A à Z",
+   "segment": "générique · tri",
+   "angle": "filtrer pour décider",
+   "accroche": "Trie, filtre, décide vite.",
+   "resume_scenario": "Le tas vs le tri ; filtrer, visualiser, décider ; preuves, pas instinct.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-excel-19.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Maîtriser Excel de A à Z",
+   "segment": "générique · pilotage",
+   "angle": "tableau de bord 30 jours",
+   "accroche": "Ton tableau de bord, en 30 jours ?",
+   "resume_scenario": "Trois semaines de construction ; counter 30 jours ; piloter au quotidien.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-excel-20.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Maîtriser Excel de A à Z",
+   "segment": "générique · fiabilité",
+   "angle": "faute de saisie",
+   "accroche": "Une faute de saisie, un désastre ?",
+   "resume_scenario": "Montants inversés, doublons ; contrôles automatiques ; erreurs → fiabilité.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-excel-21.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Maîtriser Excel de A à Z",
+   "segment": "générique · potentiel",
+   "angle": "5 % d'Excel",
+   "accroche": "Tu connais 5 % d'Excel ?",
+   "resume_scenario": "Heures gagnables ; formules, croisés, raccourcis ; de 5 à 95 %.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-excel-22.json",
+   "statut": "accepté"
+  },
+  {
+   "date": "2026-12-07",
+   "formation": "Maîtriser Excel de A à Z",
+   "segment": "générique · parcours",
+   "angle": "Excel allié",
+   "accroche": "Excel, enfin ton allié ?",
+   "resume_scenario": "Vingt chapitres guidés ; exercices corrigés ; débutant → maître.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-excel-23.json",
+   "statut": "accepté"
   }
  ],
  "generated": "2026-12-10",

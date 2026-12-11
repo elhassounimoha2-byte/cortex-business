@@ -1,0 +1,222 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "En page 1, on te choisit. En page 5, on t'oublie.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "La page 1",
+     "size": "M"
+    },
+    {
+     "t": "change tout.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "chart-line-up"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Deux pages, deux vies pour le même site.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Deux pages, deux",
+     "size": "M"
+    },
+    {
+     "t": "destinées.",
+     "size": "L",
+     "hl": "destinées"
+    }
+   ],
+   "visual": {
+    "kind": "compare",
+    "left": {
+     "icon": "x-circle",
+     "title": "Page 5",
+     "sub": "oublié"
+    },
+    "right": {
+     "icon": "check-circle",
+     "title": "Page 1",
+     "sub": "choisi"
+    }
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Presque tous les clics vont à la première page.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "L'attention",
+     "size": "M"
+    },
+    {
+     "t": "se joue là.",
+     "size": "L",
+     "hl": "là"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "90 % des clics",
+     "Toute l'attention",
+     "Zéro clic en page 5"
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Monter, ça ne se paie pas. Ça s'apprend.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Monter, ça",
+     "size": "M"
+    },
+    {
+     "t": "s'apprend.",
+     "size": "L",
+     "hl": "s'apprend"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "trophy"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Choisir les mots, soigner les pages, mesurer.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Une méthode,",
+     "size": "M"
+    },
+    {
+     "t": "trois gestes.",
+     "size": "L",
+     "hl": "gestes"
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "magnifying-glass",
+      "label": "Choisir"
+     },
+     {
+      "icon": "pencil-simple",
+      "label": "Optimiser"
+     },
+     {
+      "icon": "chart-line-up",
+      "label": "Monter"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et ta montée commence dès aujourd'hui.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ta montée",
+     "size": "M"
+    },
+    {
+     "t": "commence.",
+     "size": "L",
+     "hl": "commence"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "page 5",
+     "page 1"
+    ],
+    "tag": "POSITION"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Référencer son site sur Google de A à Z te montre tout.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Référencer",
+     "size": "L"
+    },
+    {
+     "t": "son site",
+     "size": "L"
+    },
+    {
+     "t": "sur Google",
+     "size": "XL",
+     "hl": true
+    },
+    {
+     "t": "de A à Z · 7 modules",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "trophy"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

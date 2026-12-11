@@ -1,0 +1,226 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Ton entourage te connaît. Mais ton entourage est petit.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Le bouche à oreille,",
+     "size": "M"
+    },
+    {
+     "t": "ses limites.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "chats-circle"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Ton cercle est déjà saturé : il faut sortir de la salle.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ton cercle est",
+     "size": "M"
+    },
+    {
+     "t": "déjà saturé.",
+     "size": "L",
+     "hl": "saturé"
+    }
+   ],
+   "visual": {
+    "kind": "icons",
+    "items": [
+     {
+      "icon": "chats-circle",
+      "label": "Le cercle"
+     },
+     {
+      "icon": "users-three",
+      "label": "Limite"
+     },
+     {
+      "icon": "instagram-logo",
+      "label": "Ouverture"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Le plafond arrive vite, dès les premières semaines.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Le plafond",
+     "size": "M"
+    },
+    {
+     "t": "arrive vite.",
+     "size": "L",
+     "hl": "vite"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Les mêmes visages",
+     "Les mêmes recommandations",
+     "Un plafond rapide"
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Montre ton travail là où on ne te connaît pas.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Montre ton",
+     "size": "M"
+    },
+    {
+     "t": "travail.",
+     "size": "L",
+     "hl": "travail"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "instagram-logo"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Montrer, régulièrement, attire des têtes nouvelles.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "De nouvelles",
+     "size": "M"
+    },
+    {
+     "t": "têtes arrivent.",
+     "size": "L",
+     "hl": "têtes"
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "camera",
+      "label": "Montrer"
+     },
+     {
+      "icon": "calendar-check",
+      "label": "Régulièrement"
+     },
+     {
+      "icon": "users-three",
+      "label": "Nouvelles têtes"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et ton business grandit au-delà de ton cercle.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Au-delà du",
+     "size": "M"
+    },
+    {
+     "t": "cercle.",
+     "size": "L",
+     "hl": "cercle"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "10 connus",
+     "1 000 inconnus"
+    ],
+    "tag": "PORTÉE"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Développer son business sans publicité te guide, pas à pas.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Développer",
+     "size": "L"
+    },
+    {
+     "t": "son business",
+     "size": "L"
+    },
+    {
+     "t": "sans publicité",
+     "size": "L",
+     "hl": true
+    },
+    {
+     "t": "vidéo · contenu · communauté",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "rocket-launch"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

@@ -1,0 +1,214 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Imagine : ils tapent leur besoin, et c'est ton site qui sort.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Ils tapent,",
+     "size": "M"
+    },
+    {
+     "t": "tu apparais.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "search"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Le bon mot, au bon moment, devant la bonne personne.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Le bon mot,",
+     "size": "M"
+    },
+    {
+     "t": "au bon moment.",
+     "size": "L",
+     "hl": "moment"
+    }
+   ],
+   "visual": {
+    "kind": "notif",
+    "items": [
+     {
+      "t": "La recherche"
+     },
+     {
+      "t": "Ton site"
+     },
+     {
+      "t": "Le client"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Trois secondes de recherche, un nouveau client.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Trois secondes,",
+     "size": "M"
+    },
+    {
+     "t": "un nouveau client.",
+     "size": "L",
+     "hl": "client"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Une recherche",
+     "Une visite",
+     "Un premier contact"
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et ta sonnette se met à sonner, toute seule.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ta sonnette",
+     "size": "M"
+    },
+    {
+     "t": "sonne.",
+     "size": "L",
+     "hl": "sonne"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "bell"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Ils cherchent, ils te trouvent, ils t'écrivent.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Le cercle",
+     "size": "M"
+    },
+    {
+     "t": "se boucle.",
+     "size": "L",
+     "hl": "boucle"
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "Ils cherchent"
+     },
+     {
+      "t": "Ils te trouvent"
+     },
+     {
+      "t": "Ils t'écrivent"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et ton site vit enfin, sans un euro de pub.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ton site vit,",
+     "size": "M"
+    },
+    {
+     "t": "enfin.",
+     "size": "L",
+     "hl": "enfin"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "avant",
+     "aujourd'hui"
+    ],
+    "tag": "SITE"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Référencer son site sur Google de A à Z te montre tout.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Référencer",
+     "size": "L"
+    },
+    {
+     "t": "son site",
+     "size": "L"
+    },
+    {
+     "t": "sur Google",
+     "size": "XL",
+     "hl": true
+    },
+    {
+     "t": "de A à Z · 7 modules",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "trophy"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

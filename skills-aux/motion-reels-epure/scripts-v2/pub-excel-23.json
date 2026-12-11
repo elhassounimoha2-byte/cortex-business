@@ -1,0 +1,222 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Excel, enfin ton allié ?",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Excel, enfin",
+     "size": "M"
+    },
+    {
+     "t": "ton allié.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "medal"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Vingt chapitres guidés, du début à la maîtrise.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Vingt chapitres",
+     "size": "M"
+    },
+    {
+     "t": "guidés.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icons",
+    "items": [
+     {
+      "icon": "graduation-cap",
+      "label": "Apprendre"
+     },
+     {
+      "icon": "pencil-simple",
+      "label": "Pratiquer"
+     },
+     {
+      "icon": "check-circle",
+      "label": "Réussir"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Des exercices corrigés, des fichiers prêts.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Exercices",
+     "size": "M"
+    },
+    {
+     "t": "corrigés.",
+     "size": "L",
+     "hl": "corrigés"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "pencil-simple"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Tu progresses à ton rythme, sans jargon.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Tu progresses",
+     "size": "M"
+    },
+    {
+     "t": "sans jargon.",
+     "size": "L",
+     "hl": "jargon"
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "lightbulb",
+      "label": "Comprendre"
+     },
+     {
+      "icon": "pencil-simple",
+      "label": "S'exercer"
+     },
+     {
+      "icon": "chart-line-up",
+      "label": "Progresser"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Un parcours complet, pensé pour les autodidactes.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Un parcours",
+     "size": "M"
+    },
+    {
+     "t": "complet.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "20 chapitres guidés",
+     "Exercices corrigés",
+     "Fichiers prêts à l'emploi"
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et Excel devient enfin ton allié.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Excel devient",
+     "size": "M"
+    },
+    {
+     "t": "ton allié.",
+     "size": "L",
+     "hl": "allié"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "débutant",
+     "maître"
+    ],
+    "tag": "EXCEL"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Maîtriser Excel de A à Z t'apprend, par la pratique.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Maîtriser Excel",
+     "size": "L",
+     "hl": "Excel"
+    },
+    {
+     "t": "de A a Z",
+     "size": "L"
+    },
+    {
+     "t": "20 chapitres · corrigés",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "medal"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

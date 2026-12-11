@@ -1,0 +1,233 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Trois secondes d'attente, et ton visiteur est parti.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Ton site est",
+     "size": "M"
+    },
+    {
+     "t": "trop lent.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "gauge"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Sur téléphone, c'est encore pire : la moitié te quitte.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Sur téléphone,",
+     "size": "M"
+    },
+    {
+     "t": "c'est pire.",
+     "size": "L",
+     "hl": "pire"
+    }
+   ],
+   "visual": {
+    "kind": "icons",
+    "items": [
+     {
+      "icon": "gauge",
+      "label": "Lenteur"
+     },
+     {
+      "icon": "device-mobile",
+      "label": "Mobile"
+     },
+     {
+      "icon": "x-circle",
+      "label": "Départ"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Trois défauts, un même effet : personne ne reste.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Trois défauts,",
+     "size": "M"
+    },
+    {
+     "t": "un même effet.",
+     "size": "L",
+     "hl": "effet"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Images trop lourdes",
+     "Textes mal placés",
+     "Bouton contact caché"
+    ],
+    "negative": true
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Corrigé, ton site charge et retient enfin.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Un site fluide",
+     "size": "M"
+    },
+    {
+     "t": "retient.",
+     "size": "L",
+     "hl": "retient"
+    }
+   ],
+   "visual": {
+    "kind": "compare",
+    "left": {
+     "icon": "x-circle",
+     "title": "Avant",
+     "sub": "lent"
+    },
+    "right": {
+     "icon": "check-circle",
+     "title": "Après",
+     "sub": "fluide"
+    }
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Google mesure la vitesse, et il récompense.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Google adore",
+     "size": "M"
+    },
+    {
+     "t": "la vitesse.",
+     "size": "L",
+     "hl": "vitesse"
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "gear",
+      "label": "Vitesse"
+     },
+     {
+      "icon": "device-mobile",
+      "label": "Mobile"
+     },
+     {
+      "icon": "chart-line-up",
+      "label": "Visites"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et ton site devient rapide, pour tous les écrans.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ton site devient",
+     "size": "M"
+    },
+    {
+     "t": "rapide.",
+     "size": "L",
+     "hl": "rapide"
+    }
+   ],
+   "visual": {
+    "kind": "slider",
+    "value": 100,
+    "suffix": "%"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Référencer son site sur Google de A à Z te montre tout.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Référencer",
+     "size": "L"
+    },
+    {
+     "t": "son site",
+     "size": "L"
+    },
+    {
+     "t": "sur Google",
+     "size": "XL",
+     "hl": true
+    },
+    {
+     "t": "de A à Z · 7 modules",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "trophy"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

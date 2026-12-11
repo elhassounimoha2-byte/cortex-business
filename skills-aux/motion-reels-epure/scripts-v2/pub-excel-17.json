@@ -1,0 +1,227 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Deux clics, un graphique ?",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Deux clics,",
+     "size": "M"
+    },
+    {
+     "t": "un graphique.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "chart-pie"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Des nombres bruts, personne ne les lit.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Des nombres",
+     "size": "M"
+    },
+    {
+     "t": "illisibles.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "compare",
+    "left": {
+     "icon": "x-circle",
+     "title": "Nombres",
+     "sub": "illisibles"
+    },
+    "right": {
+     "icon": "check-circle",
+     "title": "Clair",
+     "sub": "d'un regard"
+    }
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Deux clics suffisent pour le créer.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Deux clics,",
+     "size": "M"
+    },
+    {
+     "t": "un graphique.",
+     "size": "L",
+     "hl": "graphique"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "chart-bar"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Ton lecteur comprend ta donnée en une seconde.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ta donnée",
+     "size": "M"
+    },
+    {
+     "t": "comprise.",
+     "size": "L",
+     "hl": "comprise"
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "table",
+      "label": "Tableau"
+     },
+     {
+      "icon": "chart-pie",
+      "label": "Graphique"
+     },
+     {
+      "icon": "person",
+      "label": "Décideur"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Tu choisis le graphique qui raconte ton chiffre.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Le graphique",
+     "size": "M"
+    },
+    {
+     "t": "qui raconte.",
+     "size": "L",
+     "hl": "raconte"
+    }
+   ],
+   "visual": {
+    "kind": "icons",
+    "items": [
+     {
+      "icon": "chart-pie",
+      "label": "Parts"
+     },
+     {
+      "icon": "chart-bar",
+      "label": "Volumes"
+     },
+     {
+      "icon": "chart-line-up",
+      "label": "Tendance"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et tes décisions gagnent en clarté.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Tes décisions",
+     "size": "M"
+    },
+    {
+     "t": "en clarté.",
+     "size": "L",
+     "hl": "clarté"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "tableaux",
+     "graphiques"
+    ],
+    "tag": "CLARTÉ"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Maîtriser Excel de A à Z t'apprend, par la pratique.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Maîtriser Excel",
+     "size": "L",
+     "hl": "Excel"
+    },
+    {
+     "t": "de A a Z",
+     "size": "L"
+    },
+    {
+     "t": "20 chapitres · corrigés",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "medal"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

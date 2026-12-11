@@ -1,0 +1,221 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Tu connais 5 % d'Excel ?",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Tu connais",
+     "size": "M"
+    },
+    {
+     "t": "5 % d'Excel.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "lightbulb"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Le reste te ferait gagner des heures chaque semaine.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Des heures",
+     "size": "M"
+    },
+    {
+     "t": "gagnées.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icons",
+    "items": [
+     {
+      "icon": "lightbulb",
+      "label": "Fonctions"
+     },
+     {
+      "icon": "clock",
+      "label": "Raccourcis"
+     },
+     {
+      "icon": "rocket-launch",
+      "label": "Rapidité"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Formules clés, tableaux croisés, raccourcis.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formules clés,",
+     "size": "M"
+    },
+    {
+     "t": "tableaux croisés.",
+     "size": "L",
+     "hl": "croisés"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "lightning"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Tu apprends en pratiquant, chapitre après chapitre.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Tu apprends",
+     "size": "M"
+    },
+    {
+     "t": "en pratiquant.",
+     "size": "L",
+     "hl": "pratiquant"
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "lightbulb",
+      "label": "Découvrir"
+     },
+     {
+      "icon": "pencil-simple",
+      "label": "Pratiquer"
+     },
+     {
+      "icon": "rocket-launch",
+      "label": "Maîtriser"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Vingt chapitres pour passer de 5 à 95 %.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "De 5 %",
+     "size": "M"
+    },
+    {
+     "t": "à 95 %.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "counter",
+    "from": 0,
+    "to": 95,
+    "label": "de ta maîtrise visée",
+    "icon": "chart-line-up"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et Excel devient ton meilleur outil.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ton meilleur",
+     "size": "M"
+    },
+    {
+     "t": "outil.",
+     "size": "L",
+     "hl": "outil"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "5 %",
+     "95 %"
+    ],
+    "tag": "MAÎTRISE"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Maîtriser Excel de A à Z t'apprend, par la pratique.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Maîtriser Excel",
+     "size": "L",
+     "hl": "Excel"
+    },
+    {
+     "t": "de A a Z",
+     "size": "L"
+    },
+    {
+     "t": "20 chapitres · corrigés",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "medal"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

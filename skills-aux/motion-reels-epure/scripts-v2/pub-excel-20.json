@@ -1,0 +1,225 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Ton tableau de bord, en 30 jours ?",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Ton tableau",
+     "size": "M"
+    },
+    {
+     "t": "de bord,",
+     "size": "L"
+    },
+    {
+     "t": "30 jours.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "gauge"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "En trois semaines, ton pilotage se construit.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ton pilotage",
+     "size": "M"
+    },
+    {
+     "t": "se construit.",
+     "size": "L",
+     "hl": "construit"
+    }
+   ],
+   "visual": {
+    "kind": "icons",
+    "items": [
+     {
+      "icon": "table",
+      "label": "Semaine 1"
+     },
+     {
+      "icon": "gear",
+      "label": "Semaine 2"
+     },
+     {
+      "icon": "gauge",
+      "label": "Semaine 3"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Chaque jour, une étape, rien de plus.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Chaque jour,",
+     "size": "M"
+    },
+    {
+     "t": "une étape.",
+     "size": "L",
+     "hl": "étape"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "calendar-check"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Tes données se transforment en tableau de bord.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Un tableau",
+     "size": "M"
+    },
+    {
+     "t": "de bord.",
+     "size": "L",
+     "hl": "bord"
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "table",
+      "label": "Données"
+     },
+     {
+      "icon": "lightning",
+      "label": "Formules"
+     },
+     {
+      "icon": "gauge",
+      "label": "Pilotage"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Trente jours pour piloter ton activité, vraiment.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Trente jours",
+     "size": "M"
+    },
+    {
+     "t": "pour piloter.",
+     "size": "L",
+     "hl": "piloter"
+    }
+   ],
+   "visual": {
+    "kind": "counter",
+    "from": 0,
+    "to": 30,
+    "label": "jours vers le pilotage",
+    "icon": "calendar-check"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et tu pilotes, enfin, au quotidien.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Tu pilotes,",
+     "size": "M"
+    },
+    {
+     "t": "au quotidien.",
+     "size": "L",
+     "hl": "quotidien"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "jour 1",
+     "jour 30"
+    ],
+    "tag": "PILOTAGE"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Maîtriser Excel de A à Z t'apprend, par la pratique.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Maîtriser Excel",
+     "size": "L",
+     "hl": "Excel"
+    },
+    {
+     "t": "de A a Z",
+     "size": "L"
+    },
+    {
+     "t": "20 chapitres · corrigés",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "medal"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}
