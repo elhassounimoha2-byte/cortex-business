@@ -63,7 +63,7 @@
       "categorie": "Marketing",
       "niveau": "Débutant",
       "accroche": "Développez votre activité, attirez vos premiers clients et gagnez en visibilité grâce au contenu organique, sans dépenser en publicité.",
-      "resultat": "À la fin de cette formation, vous serez capable de construire une stratégie de marketing organique, de choisir vos plateformes, de planifier vos contenus et de créer des vidéos courtes pour promouvoir votre activité sans publicité payante.",
+      "resultat": "À la fin de cette formation, vous serez capable de construire une stratégie de marketing organique.",
       "couleur": "or",
       "couverture": "",
       "description": "Découvrez comment développer votre business sans publicité grâce au marketing organique. Apprenez à créer du contenu attractif, utiliser les réseaux sociaux et l’intelligence artificielle pour attirer une audience, trouver des clients et faire grandir votre activité.",
@@ -149,12 +149,16 @@
       ],
       "apercu_images": [
         {
-          "image": "/images/uploads/IMG_7509.png",
+          "image": "/images/uploads/IMG_7513.png",
           "legende": "Trouvez des clients sans payer de publicité."
         },
         {
-          "image": "/images/uploads/IMG_7510.png",
+          "image": "/images/uploads/IMG_7514.png",
           "legende": "12 modules, de la stratégie à la vidéo."
+        },
+        {
+          "image": "/images/uploads/IMG_7515.png",
+          "legende": "Un aperçu de la méthode, page par page."
         }
       ],
       "comparateur": "profil",
