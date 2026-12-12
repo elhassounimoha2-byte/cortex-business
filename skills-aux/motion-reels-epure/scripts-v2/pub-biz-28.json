@@ -21,11 +21,11 @@
    "layout": "top",
    "texts": [
     {
-     "t": "créer ton contenu,",
+     "t": "un mois de contenu,",
      "size": "M"
     },
     {
-     "t": "l'IA t'aide ?",
+     "t": "en 1 heure.",
      "size": "XL",
      "hl": true
     }
@@ -34,7 +34,7 @@
     "kind": "icon",
     "name": "robot"
    },
-   "voix": "Créer ton contenu chaque semaine, et si l'IA t'aidait ?"
+   "voix": "Un mois de contenu en une heure : voilà ce que l'IA bien utilisée te permet."
   },
   {
    "type": "compose",

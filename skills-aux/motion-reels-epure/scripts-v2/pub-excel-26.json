@@ -21,11 +21,11 @@
    "layout": "top",
    "texts": [
     {
-     "t": "apprendre Excel,",
+     "t": "Excel en 30 jours,",
      "size": "M"
     },
     {
-     "t": "en faisant.",
+     "t": "possible ?",
      "size": "XL",
      "hl": true
     }
@@ -34,7 +34,7 @@
     "kind": "icon",
     "name": "medal"
    },
-   "voix": "Pour apprendre Excel, il faut pratiquer, pas seulement lire."
+   "voix": "Maîtriser Excel en trente jours, en pratiquant sur de vrais projets."
   },
   {
    "type": "compose",

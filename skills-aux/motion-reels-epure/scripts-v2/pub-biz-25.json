@@ -21,7 +21,7 @@
    "layout": "top",
    "texts": [
     {
-     "t": "tu postes partout,",
+     "t": "tu postes chaque jour,",
      "size": "M"
     },
     {
@@ -34,7 +34,7 @@
     "kind": "icon",
     "name": "compass"
    },
-   "voix": "Tu postes partout sur les réseaux, mais personne n'achète."
+   "voix": "Tu postes chaque jour sur les réseaux, et personne n'achète."
   },
   {
    "type": "compose",

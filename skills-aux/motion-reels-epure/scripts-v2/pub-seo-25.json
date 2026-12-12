@@ -21,11 +21,11 @@
    "layout": "top",
    "texts": [
     {
-     "t": "ton site est",
+     "t": "tes visiteurs partent,",
      "size": "M"
     },
     {
-     "t": "trop lent ?",
+     "t": "avant 3 s.",
      "size": "XL",
      "hl": true
     }
@@ -34,7 +34,7 @@
     "kind": "icon",
     "name": "hourglass"
    },
-   "voix": "Ta page tourne, tourne, et tes visiteurs partent."
+   "voix": "Tes visiteurs partent avant même que ta page ait fini de charger."
   },
   {
    "type": "compose",

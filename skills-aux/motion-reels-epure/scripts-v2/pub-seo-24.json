@@ -21,11 +21,11 @@
    "layout": "top",
    "texts": [
     {
-     "t": "ton site est",
+     "t": "personne ne trouve",
      "size": "M"
     },
     {
-     "t": "invisible ?",
+     "t": "ton site.",
      "size": "XL",
      "hl": true
     }
@@ -34,7 +34,7 @@
     "kind": "icon",
     "name": "magnifying-glass"
    },
-   "voix": "Ton site existe, mais Google ne le montre à personne."
+   "voix": "Tes clients te cherchent sur Google, et ils ne te trouvent jamais."
   },
   {
    "type": "compose",

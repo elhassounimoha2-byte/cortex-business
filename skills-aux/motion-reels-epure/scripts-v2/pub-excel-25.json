@@ -21,11 +21,11 @@
    "layout": "top",
    "texts": [
     {
-     "t": "dans Excel, tu cliques,",
+     "t": "mille clics par jour, ou",
      "size": "M"
     },
     {
-     "t": "pour rien ?",
+     "t": "2 touches ?",
      "size": "XL",
      "hl": true
     }
@@ -34,7 +34,7 @@
     "kind": "icon",
     "name": "mouse"
    },
-   "voix": "Tu passes ta journée à cliquer dans Excel, pour rien."
+   "voix": "Mille clics par jour dans Excel, ou deux touches au clavier."
   },
   {
    "type": "compose",

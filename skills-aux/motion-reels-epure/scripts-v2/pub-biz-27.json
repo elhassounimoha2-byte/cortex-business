@@ -21,11 +21,11 @@
    "layout": "top",
    "texts": [
     {
-     "t": "tes vidéos font",
+     "t": "on juge ta vidéo, en",
      "size": "M"
     },
     {
-     "t": "amateur.",
+     "t": "2 secondes.",
      "size": "XL",
      "hl": true
     }
@@ -34,7 +34,7 @@
     "kind": "icon",
     "name": "video-camera"
    },
-   "voix": "Tes vidéos pour ton business font amateur, et ça se voit."
+   "voix": "Sur les réseaux, on juge ta vidéo en deux secondes, et la tienne fait amateur."
   },
   {
    "type": "compose",

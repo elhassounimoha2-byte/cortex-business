@@ -21,11 +21,11 @@
    "layout": "top",
    "texts": [
     {
-     "t": "ton fichier Excel,",
+     "t": "tes heures d'Excel,",
      "size": "M"
     },
     {
-     "t": "et après ?",
+     "t": "pour rien ?",
      "size": "XL",
      "hl": true
     }
@@ -34,7 +34,7 @@
     "kind": "icon",
     "name": "table"
    },
-   "voix": "Ton fichier Excel est plein de lignes, mais il ne te dit rien."
+   "voix": "Tu passes des heures sur Excel, sans jamais en tirer de conclusions."
   },
   {
    "type": "compose",

@@ -21,11 +21,11 @@
    "layout": "top",
    "texts": [
     {
-     "t": "ton plan SEO,",
+     "t": "page 1 de Google,",
      "size": "M"
     },
     {
-     "t": "90 jours.",
+     "t": "en 90 jours.",
      "size": "XL",
      "hl": true
     }
@@ -34,7 +34,7 @@
     "kind": "icon",
     "name": "calendar-check"
    },
-   "voix": "Un bon référencement, ça se construit avec un plan."
+   "voix": "La page 1 de Google en quatre-vingt-dix jours, avec un plan clair."
   },
   {
    "type": "compose",
