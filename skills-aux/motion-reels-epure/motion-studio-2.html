@@ -593,7 +593,7 @@ function applyTrans(i,l,s){
   const out=inC(1-(s.dur-l)/.28),into=1-outC(l/.42);
   if(tout==='zoom'&&out>0)move(1+.55*out,0);if(tin==='zoom'&&l<.42)move(1-.3*into,0);
   if(tout==='push'&&out>0)move(1,-520*out);if(tin==='push'&&l<.42)move(1,520*into);
-  move(1+.045*clamp(l/s.dur),0); /* camera : zoom lent */
+  move(1+.045*(CFG.camera==null?.6:CFG.camera)*clamp(l/s.dur),0); /* camera : zoom lent */
 }
 function overlays(t){
   if(!DYN)return;
@@ -869,24 +869,29 @@ const sideColor=(k=.68)=>hex3(ACC).map(v=>v*k);
 
 /* ---- icones en couleur (palette vive, degrade, ombre propre) ---- */
 const PAL=[[255,107,107],[255,159,67],[255,201,60],[46,213,115],[34,199,232],[77,124,254],[142,92,247],[255,95,162]];
-const C={teal:[18,181,164],coral:[255,92,72],yellow:[255,190,30],navy:[34,52,88]};
+const C={teal:[18,181,164],coral:[255,92,72],yellow:[255,190,30],navy:[34,52,88],leaf:[47,191,113],sky:[77,163,255]};
 const RULES=[['coral',/heart|fire|flame|target|rocket|megaphone|youtube|x-circle|warning|siren|prohibit|trend-down|hand|lipstick|knife/],
 ['yellow',/star|sun|bulb|lightbulb|lightning|bolt|trophy|crown|medal|sparkle|bell|gift|diamond|money|coin|wallet|piggy|currency|receipt|percent|tag|trophy|rainbow|flag/],
 ['navy',/instagram|tiktok|facebook|linkedin|whatsapp|clock|timer|hourglass|calendar|lock|key|shield/]];
-const iconRGB=n=>{n=String(n||'').toLowerCase();for(const[k,re]of RULES)if(re.test(n))return C[k];return C.teal};
+const ICONS_STYLE={"briefcase":{"cat":"business","anim":"float","kw":["valise","travail","professionnel"],"tint":"navy"},"strategy":{"cat":"business","anim":"pulse","kw":["stratégie","plan","direction"],"tint":"navy"},"target":{"cat":"business","anim":"tick","kw":["objectif","cible","but"],"tint":"navy"},"handshake":{"cat":"business","anim":"pulse","kw":["partenariat","accord","client"],"tint":"navy"},"presentation":{"cat":"business","anim":"rise","kw":["présentation","réunion","pitch"],"tint":"navy"},"presentation-chart":{"cat":"business","anim":"rise","kw":["résultats","graphique","réunion"],"tint":"navy"},"chart-line-up":{"cat":"business","anim":"grow","kw":["croissance","progrès","hausse"],"tint":"navy"},"chart-line-down":{"cat":"business","anim":"shake","kw":["baisse","chute","déclin"],"tint":"coral"},"chart-bar":{"cat":"business","anim":"rise","kw":["statistiques","comparaison"],"tint":"navy"},"chart-pie":{"cat":"business","anim":"spin","kw":["répartition","parts","pourcentages"],"tint":"navy"},"ranking":{"cat":"business","anim":"pulse","kw":["classement","top","meilleur"],"tint":"navy"},"kanban":{"cat":"business","anim":"float","kw":["organisation","tâches","colonnes"],"tint":"navy"},"tree-structure":{"cat":"business","anim":"grow","kw":["organisation","hiérarchie","structure"],"tint":"navy"},"signpost":{"cat":"business","anim":"float","kw":["direction","choix","orientation"],"tint":"navy"},"gear":{"cat":"business","anim":"spin","kw":["réglage","mécanique","processus"],"tint":"navy"},"funnel":{"cat":"business","anim":"drip","kw":["entonnoir","conversion","prospects"],"tint":"navy"},"magnifying-glass":{"cat":"business","anim":"float","kw":["recherche","analyser","trouver"],"tint":"navy"},"clipboard-text":{"cat":"business","anim":"float","kw":["contrôle","checklist","inspection"],"tint":"navy"},"list-checks":{"cat":"business","anim":"pulse","kw":["tâches","faites","validation"],"tint":"navy"},"certificate":{"cat":"business","anim":"sparkle","kw":["diplôme","certification","preuve"],"tint":"navy"},"seal-check":{"cat":"business","anim":"pulse","kw":["garanti","approuvé","certifié"],"tint":"navy"},"scales":{"cat":"business","anim":"swing","kw":["justice","équilibre","comparaison"],"tint":"navy"},"stamp":{"cat":"business","anim":"bounce","kw":["valider","tampon","officiel"],"tint":"navy"},"signature":{"cat":"business","anim":"float","kw":["signature","contrat","signer"],"tint":"navy"},"identification-badge":{"cat":"business","anim":"float","kw":["badge","employé","accès"],"tint":"navy"},"archive":{"cat":"business","anim":"float","kw":["archives","rangement","historique"],"tint":"navy"},"database":{"cat":"business","anim":"pulse","kw":["données","base","serveur"],"tint":"navy"},"network":{"cat":"business","anim":"pulse","kw":["réseau","connexions","système"],"tint":"navy"},"gauge":{"cat":"business","anim":"tick","kw":["jauge","performance","niveau"],"tint":"navy"},"speedometer":{"cat":"business","anim":"tick","kw":["vitesse","tableau","de","bord"],"tint":"navy"},"money":{"cat":"finance","anim":"float","kw":["argent","cash","liquidités"],"tint":"sun"},"coins":{"cat":"finance","anim":"float","kw":["pièces","monnaie","épargne"],"tint":"sun"},"coin":{"cat":"finance","anim":"float","kw":["pièce","euro","finance"],"tint":"sun"},"currency-dollar":{"cat":"finance","anim":"float","kw":["dollar","usa","devise"],"tint":"sun"},"currency-eur":{"cat":"finance","anim":"float","kw":["euro","europe","devise"],"tint":"sun"},"currency-gbp":{"cat":"finance","anim":"float","kw":["livre","uk","devise"],"tint":"sun"},"currency-btc":{"cat":"finance","anim":"float","kw":["bitcoin","crypto"],"tint":"sun"},"currency-circle-dollar":{"cat":"finance","anim":"float","kw":["dollar","paiement"],"tint":"sun"},"credit-card":{"cat":"finance","anim":"pulse","kw":["carte","bancaire","paiement"],"tint":"sun"},"wallet":{"cat":"finance","anim":"float","kw":["portefeuille","budget"],"tint":"sun"},"piggy-bank":{"cat":"finance","anim":"bounce","kw":["épargne","tirelire","économies"],"tint":"sun"},"vault":{"cat":"finance","anim":"float","kw":["coffre","coffre-fort","sécurité","argent"],"tint":"sun"},"receipt":{"cat":"finance","anim":"float","kw":["ticket","de","caisse","justificatif"],"tint":"sun"},"invoice":{"cat":"finance","anim":"float","kw":["facture","payer","client"],"tint":"sun"},"percent":{"cat":"finance","anim":"pulse","kw":["pourcentage","réduction","taux"],"tint":"sun"},"seal-percent":{"cat":"finance","anim":"pulse","kw":["remise","promo","solde"],"tint":"sun"},"tip-jar":{"cat":"finance","anim":"bounce","kw":["pourboire","jar","cadeaux"],"tint":"sun"},"cash-register":{"cat":"finance","anim":"pulse","kw":["caisse","encaisser","boutique"],"tint":"sun"},"hand-coins":{"cat":"finance","anim":"rise","kw":["donner","pièces","payer"],"tint":"sun"},"hand-deposit":{"cat":"finance","anim":"rise","kw":["déposer","versement","banque"],"tint":"sun"},"hand-withdraw":{"cat":"finance","anim":"rise","kw":["retirer","retrait","espèces"],"tint":"sun"},"money-wavy":{"cat":"finance","anim":"float","kw":["billet","billets","payement"],"tint":"sun"},"bank":{"cat":"finance","anim":"float","kw":["banque","établissement","prêt"],"tint":"sun"},"treasure-chest":{"cat":"finance","anim":"sparkle","kw":["trésor","richesse","trésorerie"],"tint":"sun"},"diamond":{"cat":"finance","anim":"sparkle","kw":["diamant","luxe","premium"],"tint":"sun"},"calculator":{"cat":"finance","anim":"float","kw":["calculer","compte","budget"],"tint":"sun"},"trophy":{"cat":"finance","anim":"sparkle","kw":["trophée","gagner","récompense"],"tint":"sun"},"medal":{"cat":"finance","anim":"sparkle","kw":["médaille","première","récompense"],"tint":"sun"},"crown":{"cat":"finance","anim":"sparkle","kw":["couronne","roi","premium"],"tint":"sun"},"swap":{"cat":"finance","anim":"float","kw":["virement","échange","transfert"],"tint":"sun"},"share-network":{"cat":"reseaux","anim":"pulse","kw":["partager","viral","réseau"],"tint":"teal"},"share":{"cat":"reseaux","anim":"pulse","kw":["partager","envoyer"],"tint":"teal"},"share-fat":{"cat":"reseaux","anim":"pulse","kw":["diffuser","repartager"],"tint":"teal"},"rss":{"cat":"reseaux","anim":"pulse","kw":["flux","abonnement","actus"],"tint":"teal"},"rss-simple":{"cat":"reseaux","anim":"pulse","kw":["fil","nouvelles"],"tint":"teal"},"hash":{"cat":"reseaux","anim":"float","kw":["hashtag","mot-dièse","tendance"],"tint":"teal"},"at":{"cat":"reseaux","anim":"float","kw":["email","arrobes","mention"],"tint":"teal"},"globe":{"cat":"reseaux","anim":"spin","kw":["internet","monde","web"],"tint":"teal"},"globe-simple":{"cat":"reseaux","anim":"spin","kw":["site","web","international"],"tint":"teal"},"link":{"cat":"reseaux","anim":"pulse","kw":["lien","url","cliquer"],"tint":"teal"},"link-simple":{"cat":"reseaux","anim":"pulse","kw":["lier","connecter"],"tint":"teal"},"qr-code":{"cat":"reseaux","anim":"blink","kw":["qr","code","scanner","flasher"],"tint":"teal"},"microphone":{"cat":"reseaux","anim":"pulse","kw":["micro","podcast","parler"],"tint":"teal"},"microphone-stage":{"cat":"reseaux","anim":"pulse","kw":["scène","concert","karaoké"],"tint":"teal"},"broadcast":{"cat":"reseaux","anim":"wave","kw":["antenne","direct","live"],"tint":"teal"},"radio":{"cat":"reseaux","anim":"wave","kw":["radio","écouter","fréquence"],"tint":"teal"},"instagram-logo":{"cat":"reseaux","anim":"sparkle","kw":["instagram","photo","stories"],"tint":"teal"},"facebook-logo":{"cat":"reseaux","anim":"pulse","kw":["facebook","réseau","social"],"tint":"teal"},"tiktok-logo":{"cat":"reseaux","anim":"bounce","kw":["tiktok","vidéo","courte"],"tint":"teal"},"youtube-logo":{"cat":"reseaux","anim":"pulse","kw":["youtube","vidéo","chaîne"],"tint":"teal"},"linkedin-logo":{"cat":"reseaux","anim":"float","kw":["linkedin","professionnel","carrière"],"tint":"teal"},"twitter-logo":{"cat":"reseaux","anim":"float","kw":["twitter","x","posts"],"tint":"teal"},"whatsapp-logo":{"cat":"reseaux","anim":"pulse","kw":["whatsapp","messages","discussion"],"tint":"teal"},"telegram-logo":{"cat":"reseaux","anim":"float","kw":["telegram","envoi","message"],"tint":"teal"},"twitch-logo":{"cat":"reseaux","anim":"pulse","kw":["twitch","stream","live"],"tint":"teal"},"pinterest-logo":{"cat":"reseaux","anim":"sparkle","kw":["pinterest","idées","inspiration"],"tint":"teal"},"snapchat-logo":{"cat":"reseaux","anim":"float","kw":["snapchat","snap"],"tint":"teal"},"discord-logo":{"cat":"reseaux","anim":"pulse","kw":["discord","communauté","serveur"],"tint":"teal"},"reddit-logo":{"cat":"reseaux","anim":"pulse","kw":["reddit","forum","discussion"],"tint":"teal"},"spotify-logo":{"cat":"reseaux","anim":"wave","kw":["spotify","musique","écouter"],"tint":"teal"},"user":{"cat":"personnes","anim":"float","kw":["personne","utilisateur","profil"],"tint":"coral"},"users":{"cat":"personnes","anim":"pulse","kw":["groupe","personnes","équipe"],"tint":"coral"},"users-three":{"cat":"personnes","anim":"pulse","kw":["équipe","communauté","clients"],"tint":"coral"},"users-four":{"cat":"personnes","anim":"pulse","kw":["groupe","audience","foule"],"tint":"coral"},"person":{"cat":"personnes","anim":"float","kw":["individu","humain"],"tint":"coral"},"person-simple":{"cat":"personnes","anim":"float","kw":["bonhomme","silhouette"],"tint":"coral"},"user-check":{"cat":"personnes","anim":"pulse","kw":["compte","validé","abonné","ok"],"tint":"coral"},"user-plus":{"cat":"personnes","anim":"pulse","kw":["ajouter","ami","inscrit"],"tint":"coral"},"user-gear":{"cat":"personnes","anim":"float","kw":["compte","réglages","admin"],"tint":"coral"},"user-focus":{"cat":"personnes","anim":"float","kw":["cibler","persona","client"],"tint":"coral"},"user-circle":{"cat":"personnes","anim":"float","kw":["avatar","profil","compte"],"tint":"coral"},"baby":{"cat":"personnes","anim":"bounce","kw":["bébé","nourrisson","enfant"],"tint":"coral"},"baby-carriage":{"cat":"personnes","anim":"float","kw":["poussette","parent","naissance"],"tint":"coral"},"detective":{"cat":"personnes","anim":"float","kw":["détective","chercher","mystère"],"tint":"coral"},"student":{"cat":"personnes","anim":"float","kw":["étudiant","élève","apprenti"],"tint":"coral"},"hard-hat":{"cat":"personnes","anim":"float","kw":["chantier","ouvrier","sécurité"],"tint":"coral"},"smiley":{"cat":"personnes","anim":"pulse","kw":["sourire","satisfaction","heureux"],"tint":"coral"},"smiley-sad":{"cat":"personnes","anim":"float","kw":["triste","mécontent","problème"],"tint":"coral"},"smiley-wink":{"cat":"personnes","anim":"pulse","kw":["clin","d'œil","complice"],"tint":"coral"},"hands-clapping":{"cat":"personnes","anim":"pulse","kw":["applaudissements","bravo","félicitations"],"tint":"coral"},"cpu":{"cat":"technologie","anim":"pulse","kw":["processeur","puce","puissance"],"tint":"teal"},"memory":{"cat":"technologie","anim":"float","kw":["ram","mémoire","hardware"],"tint":"teal"},"hard-drive":{"cat":"technologie","anim":"pulse","kw":["disque","stockage","sauvegarde"],"tint":"teal"},"circuitry":{"cat":"technologie","anim":"pulse","kw":["circuit","électronique","tech"],"tint":"teal"},"code":{"cat":"technologie","anim":"float","kw":["code","programmer","dev"],"tint":"teal"},"code-block":{"cat":"technologie","anim":"float","kw":["développer","script","langage"],"tint":"teal"},"brackets-curly":{"cat":"technologie","anim":"float","kw":["variables","json","data"],"tint":"teal"},"terminal":{"cat":"technologie","anim":"float","kw":["terminal","console","admin"],"tint":"teal"},"terminal-window":{"cat":"technologie","anim":"float","kw":["ligne","de","commande"],"tint":"teal"},"bug":{"cat":"technologie","anim":"shake","kw":["bug","erreur","panne"],"tint":"teal"},"robot":{"cat":"technologie","anim":"bounce","kw":["robot","ia","automatisation"],"tint":"teal"},"device-mobile":{"cat":"technologie","anim":"pulse","kw":["téléphone","mobile","appli"],"tint":"teal"},"device-tablet":{"cat":"technologie","anim":"float","kw":["tablette","écran"],"tint":"teal"},"laptop":{"cat":"technologie","anim":"float","kw":["ordinateur","portable","travail"],"tint":"teal"},"desktop":{"cat":"technologie","anim":"float","kw":["pc","fixe","bureau"],"tint":"teal"},"desktop-tower":{"cat":"technologie","anim":"float","kw":["unité","centrale","gamer"],"tint":"teal"},"monitor":{"cat":"technologie","anim":"float","kw":["écran","affichage"],"tint":"teal"},"monitor-play":{"cat":"technologie","anim":"pulse","kw":["tutoriel","vidéo","écran"],"tint":"teal"},"television":{"cat":"technologie","anim":"float","kw":["télé","tv","pub"],"tint":"teal"},"keyboard":{"cat":"technologie","anim":"float","kw":["clavier","taper","saisir"],"tint":"teal"},"mouse":{"cat":"technologie","anim":"float","kw":["souris","cliquer","ordinateur"],"tint":"teal"},"mouse-simple":{"cat":"technologie","anim":"float","kw":["clic","pointer"],"tint":"teal"},"usb":{"cat":"technologie","anim":"float","kw":["clé","usb","brancher"],"tint":"teal"},"plug":{"cat":"technologie","anim":"pulse","kw":["brancher","courant","énergie"],"tint":"teal"},"plug-charging":{"cat":"technologie","anim":"pulse","kw":["recharger","batterie","énergie"],"tint":"teal"},"battery-charging":{"cat":"technologie","anim":"pulse","kw":["charge","batterie","énergie"],"tint":"teal"},"battery-full":{"cat":"technologie","anim":"pulse","kw":["batterie","pleine","autonome"],"tint":"teal"},"wifi-high":{"cat":"technologie","anim":"wave","kw":["wifi","connexion","internet"],"tint":"teal"},"bluetooth":{"cat":"technologie","anim":"wave","kw":["bluetooth","appairer","sans","fil"],"tint":"teal"},"cell-tower":{"cat":"technologie","anim":"wave","kw":["antenne","réseau","couverture"],"tint":"teal"},"cloud-arrow-up":{"cat":"technologie","anim":"rise","kw":["sauvegarde","cloud","envoyer"],"tint":"teal"},"cloud-check":{"cat":"technologie","anim":"pulse","kw":["sauvegardé","synchronisé","cloud"],"tint":"teal"},"download-simple":{"cat":"technologie","anim":"rise","kw":["télécharger","téléchargement"],"tint":"teal"},"upload-simple":{"cat":"technologie","anim":"rise","kw":["envoyer","uploader"],"tint":"teal"},"webcam":{"cat":"technologie","anim":"float","kw":["webcam","visio","appel"],"tint":"teal"},"clock":{"cat":"temps","anim":"tick","kw":["heure","horloge","temps"],"tint":"navy"},"timer":{"cat":"temps","anim":"tick","kw":["minuteur","compte","à","rebours"],"tint":"navy"},"hourglass":{"cat":"temps","anim":"drip","kw":["patienter","sablier","attente"],"tint":"navy"},"hourglass-high":{"cat":"temps","anim":"drip","kw":["presque","fini","urgence"],"tint":"navy"},"calendar":{"cat":"temps","anim":"float","kw":["calendrier","agenda","planning"],"tint":"navy"},"calendar-check":{"cat":"temps","anim":"pulse","kw":["rendez-vous","réservé","confirmé"],"tint":"navy"},"calendar-blank":{"cat":"temps","anim":"float","kw":["date","libre","dispo"],"tint":"navy"},"calendar-plus":{"cat":"temps","anim":"pulse","kw":["ajouter","rdv","planifier"],"tint":"navy"},"calendar-x":{"cat":"temps","anim":"shake","kw":["annulé","reporté","indispo"],"tint":"navy"},"alarm":{"cat":"temps","anim":"shake","kw":["réveil","alerte","matin"],"tint":"navy"},"watch":{"cat":"temps","anim":"tick","kw":["montre","ponctuel"],"tint":"navy"},"check-circle":{"cat":"temps","anim":"pulse","kw":["ok","validé","terminé"],"tint":"navy"},"x-circle":{"cat":"temps","anim":"shake","kw":["non","refusé","erreur"],"tint":"navy"},"warning":{"cat":"temps","anim":"blink","kw":["attention","danger","risque"],"tint":"navy"},"warning-circle":{"cat":"temps","anim":"blink","kw":["alerte","problème"],"tint":"navy"},"info":{"cat":"temps","anim":"float","kw":["information","astuce"],"tint":"navy"},"question":{"cat":"temps","anim":"float","kw":["question","aide","support"],"tint":"navy"},"exclamation-mark":{"cat":"temps","anim":"blink","kw":["important","urgence"],"tint":"navy"},"minus-circle":{"cat":"temps","anim":"float","kw":["moins","retirer","négatif"],"tint":"navy"},"plus-circle":{"cat":"temps","anim":"pulse","kw":["plus","ajouter","bénéfice"],"tint":"navy"},"heartbeat":{"cat":"sante","anim":"pulse","kw":["santé","rythme","cardiaque"],"tint":"leaf"},"pulse":{"cat":"sante","anim":"pulse","kw":["pouls","vitalité","forme"],"tint":"leaf"},"first-aid":{"cat":"sante","anim":"pulse","kw":["secours","premiers","soins"],"tint":"leaf"},"first-aid-kit":{"cat":"sante","anim":"float","kw":["trousse","pharmacie"],"tint":"leaf"},"stethoscope":{"cat":"sante","anim":"pulse","kw":["médecin","consultation"],"tint":"leaf"},"pill":{"cat":"sante","anim":"float","kw":["médicament","traitement"],"tint":"leaf"},"syringe":{"cat":"sante","anim":"float","kw":["vaccin","injection"],"tint":"leaf"},"bandaids":{"cat":"sante","anim":"float","kw":["pansement","bobo"],"tint":"leaf"},"hospital":{"cat":"sante","anim":"float","kw":["hôpital","urgence","clinique"],"tint":"leaf"},"microscope":{"cat":"sante","anim":"float","kw":["laboratoire","analyse","science"],"tint":"leaf"},"test-tube":{"cat":"sante","anim":"float","kw":["test","analyse","labo"],"tint":"leaf"},"dna":{"cat":"sante","anim":"wave","kw":["génétique","biologie"],"tint":"leaf"},"virus":{"cat":"sante","anim":"shake","kw":["virus","maladie","contagion"],"tint":"leaf"},"brain":{"cat":"sante","anim":"pulse","kw":["cerveau","mental","intelligence"],"tint":"leaf"},"eye":{"cat":"sante","anim":"float","kw":["vue","regarder","vision"],"tint":"leaf"},"ear":{"cat":"sante","anim":"wave","kw":["ouïe","écouter"],"tint":"leaf"},"face-mask":{"cat":"sante","anim":"float","kw":["masque","protection"],"tint":"leaf"},"thermometer":{"cat":"sante","anim":"float","kw":["température","fièvre"],"tint":"leaf"},"ambulance":{"cat":"sante","anim":"shake","kw":["urgence","sos","intervention"],"tint":"coral"},"person-simple-run":{"cat":"sante","anim":"bounce","kw":["courir","cardio","sport"],"tint":"leaf"},"person-simple-swim":{"cat":"sante","anim":"wave","kw":["nager","piscine","sport"],"tint":"leaf"},"person-simple-bike":{"cat":"sante","anim":"bounce","kw":["vélo","cyclisme","effort"],"tint":"leaf"},"person-simple-hike":{"cat":"sante","anim":"float","kw":["randonnée","marche","nature"],"tint":"leaf"},"barbell":{"cat":"sante","anim":"bounce","kw":["musculation","force","gym"],"tint":"leaf"},"basketball":{"cat":"sante","anim":"bounce","kw":["basket","sport","ballon"],"tint":"leaf"},"soccer-ball":{"cat":"sante","anim":"bounce","kw":["football","sport","match"],"tint":"leaf"},"tennis-ball":{"cat":"sante","anim":"bounce","kw":["tennis","raquette"],"tint":"leaf"},"football":{"cat":"sante","anim":"bounce","kw":["rugby","ballon","ovale"],"tint":"leaf"},"volleyball":{"cat":"sante","anim":"bounce","kw":["volley","sport","équipe"],"tint":"leaf"},"ping-pong":{"cat":"sante","anim":"bounce","kw":["tennis","de","table","ping-pong"],"tint":"leaf"},"fork-knife":{"cat":"food","anim":"float","kw":["restaurant","menu","repas"],"tint":"coral"},"hamburger":{"cat":"food","anim":"bounce","kw":["burger","fastfood"],"tint":"coral"},"pizza":{"cat":"food","anim":"float","kw":["pizza","italien","livraison"],"tint":"coral"},"bread":{"cat":"food","anim":"steam","kw":["boulangerie","pain","frais"],"tint":"coral"},"cheese":{"cat":"food","anim":"float","kw":["fromage","laiterie"],"tint":"coral"},"egg":{"cat":"food","anim":"float","kw":["œuf","petit-déjeuner"],"tint":"coral"},"carrot":{"cat":"food","anim":"grow","kw":["légume","carotte","healthy"],"tint":"coral"},"avocado":{"cat":"food","anim":"grow","kw":["avocat","healthy","veggie"],"tint":"coral"},"cherries":{"cat":"food","anim":"bounce","kw":["cerises","fruit","dessert"],"tint":"coral"},"orange":{"cat":"food","anim":"float","kw":["orange","fruit","vitamines"],"tint":"coral"},"orange-slice":{"cat":"food","anim":"float","kw":["agrume","jus"],"tint":"coral"},"pepper":{"cat":"food","anim":"shake","kw":["piment","épicé","fort"],"tint":"coral"},"cookie":{"cat":"food","anim":"bounce","kw":["cookie","gourmandise"],"tint":"coral"},"cake":{"cat":"food","anim":"sparkle","kw":["gâteau","anniversaire","pâtisserie"],"tint":"coral"},"ice-cream":{"cat":"food","anim":"float","kw":["glace","dessert","fraîcheur"],"tint":"coral"},"popcorn":{"cat":"food","anim":"bounce","kw":["popcorn","cinéma"],"tint":"coral"},"coffee":{"cat":"food","anim":"steam","kw":["café","expresso","pause"],"tint":"coral"},"beer-bottle":{"cat":"food","anim":"float","kw":["bière","bar","frais"],"tint":"coral"},"beer-stein":{"cat":"food","anim":"float","kw":["chope","bière","brasseur"],"tint":"coral"},"wine":{"cat":"food","anim":"float","kw":["vin","verre","restaurant"],"tint":"coral"},"martini":{"cat":"food","anim":"sparkle","kw":["cocktail","bar","apéritif"],"tint":"coral"},"champagne":{"cat":"food","anim":"sparkle","kw":["champagne","fête","célébration"],"tint":"coral"},"pint-glass":{"cat":"food","anim":"wave","kw":["pinte","pression","bar"],"tint":"coral"},"tea-bag":{"cat":"food","anim":"steam","kw":["thé","infusion","tisane"],"tint":"coral"},"cooking-pot":{"cat":"food","anim":"steam","kw":["cuisine","mijoter","maison"],"tint":"coral"},"oven":{"cat":"food","anim":"steam","kw":["four","cuire","boulanger"],"tint":"coral"},"chef-hat":{"cat":"food","anim":"sparkle","kw":["chef","cuisine","gastronomie"],"tint":"coral"},"bowl-food":{"cat":"food","anim":"steam","kw":["bol","plat","préparé"],"tint":"coral"},"bowl-steam":{"cat":"food","anim":"steam","kw":["plat","chaud","fumant"],"tint":"coral"},"cheers":{"cat":"food","anim":"sparkle","kw":["santé","trinquer","toast"],"tint":"coral"},"house":{"cat":"immo","anim":"float","kw":["maison","domicile","immobilier"],"tint":"navy"},"house-simple":{"cat":"immo","anim":"float","kw":["logement","chez","soi"],"tint":"navy"},"house-line":{"cat":"immo","anim":"float","kw":["maison","en","ligne","vente"],"tint":"navy"},"buildings":{"cat":"immo","anim":"float","kw":["immeubles","ville","résidence"],"tint":"navy"},"building":{"cat":"immo","anim":"float","kw":["bureau","société"],"tint":"navy"},"building-apartment":{"cat":"immo","anim":"float","kw":["appartement","résidence"],"tint":"navy"},"building-office":{"cat":"immo","anim":"float","kw":["immeuble","de","bureaux","entreprise"],"tint":"navy"},"warehouse":{"cat":"immo","anim":"float","kw":["entrepôt","stockage","logistique"],"tint":"navy"},"garage":{"cat":"immo","anim":"float","kw":["garage","parking"],"tint":"navy"},"door":{"cat":"immo","anim":"float","kw":["porte","entrée"],"tint":"navy"},"door-open":{"cat":"immo","anim":"pulse","kw":["ouvert","accueil","entrée"],"tint":"navy"},"bed":{"cat":"immo","anim":"float","kw":["chambre","hôtel","dormir"],"tint":"navy"},"bathtub":{"cat":"immo","anim":"float","kw":["salle","de","bain"],"tint":"navy"},"shower":{"cat":"immo","anim":"drip","kw":["douche","salle","d'eau"],"tint":"navy"},"couch":{"cat":"immo","anim":"float","kw":["canapé","salon","confort"],"tint":"navy"},"armchair":{"cat":"immo","anim":"float","kw":["fauteuil","déco","mobilier"],"tint":"navy"},"lamp":{"cat":"immo","anim":"float","kw":["lampe","lumière","déco"],"tint":"navy"},"lamp-pendant":{"cat":"immo","anim":"float","kw":["lustre","suspension"],"tint":"navy"},"stairs":{"cat":"immo","anim":"float","kw":["escalier","étage"],"tint":"navy"},"elevator":{"cat":"immo","anim":"float","kw":["ascenseur","étages"],"tint":"navy"},"airplane":{"cat":"voyage","anim":"float","kw":["avion","vol","voyage"],"tint":"sky"},"airplane-takeoff":{"cat":"voyage","anim":"rise","kw":["décoller","départ","voyage"],"tint":"sky"},"airplane-landing":{"cat":"voyage","anim":"float","kw":["atterrir","arrivée"],"tint":"sky"},"car":{"cat":"voyage","anim":"float","kw":["voiture","auto","conduire"],"tint":"sky"},"car-simple":{"cat":"voyage","anim":"float","kw":["automobile","déplacement"],"tint":"sky"},"taxi":{"cat":"voyage","anim":"float","kw":["taxi","course","vtc"],"tint":"sky"},"bus":{"cat":"voyage","anim":"float","kw":["bus","transport","lignes"],"tint":"sky"},"train":{"cat":"voyage","anim":"float","kw":["train","rail","trajet"],"tint":"sky"},"tram":{"cat":"voyage","anim":"float","kw":["tramway","urbain"],"tint":"sky"},"subway":{"cat":"voyage","anim":"float","kw":["métro","souterrain"],"tint":"sky"},"bicycle":{"cat":"voyage","anim":"bounce","kw":["vélo","cyclable","écolo"],"tint":"sky"},"scooter":{"cat":"voyage","anim":"bounce","kw":["trottinette","urbain","rapide"],"tint":"sky"},"moped":{"cat":"voyage","anim":"bounce","kw":["scooter","livreur","deux-roues"],"tint":"sky"},"motorcycle":{"cat":"voyage","anim":"bounce","kw":["moto","vitesse"],"tint":"sky"},"truck":{"cat":"voyage","anim":"float","kw":["camion","livraison","marchandises"],"tint":"sky"},"van":{"cat":"voyage","anim":"float","kw":["fourgon","utilitaire","déménagement"],"tint":"sky"},"sailboat":{"cat":"voyage","anim":"wave","kw":["voile","bateau","mer"],"tint":"sky"},"boat":{"cat":"voyage","anim":"wave","kw":["bateau","croisière","port"],"tint":"sky"},"anchor":{"cat":"voyage","anim":"float","kw":["ancre","marine","port"],"tint":"sky"},"compass":{"cat":"voyage","anim":"spin","kw":["boussole","orientation","cap"],"tint":"sky"},"map-trifold":{"cat":"voyage","anim":"float","kw":["carte","itinéraire","plan"],"tint":"sky"},"map-pin":{"cat":"voyage","anim":"pulse","kw":["localisation","adresse","situer"],"tint":"sky"},"suitcase":{"cat":"voyage","anim":"float","kw":["valise","vacances","départ"],"tint":"sky"},"suitcase-rolling":{"cat":"voyage","anim":"float","kw":["bagage","voyage"],"tint":"sky"},"suitcase-simple":{"cat":"voyage","anim":"float","kw":["bagage","cabine"],"tint":"sky"},"shopping-cart":{"cat":"commerce","anim":"pulse","kw":["panier","achat","commande"],"tint":"sun"},"shopping-cart-simple":{"cat":"commerce","anim":"pulse","kw":["acheter","checkout"],"tint":"sun"},"shopping-bag":{"cat":"commerce","anim":"bounce","kw":["sac","acheté","boutique"],"tint":"sun"},"shopping-bag-open":{"cat":"commerce","anim":"bounce","kw":["opening","soldes","offre"],"tint":"sun"},"storefront":{"cat":"commerce","anim":"float","kw":["boutique","magasin","devanture"],"tint":"sun"},"tag":{"cat":"commerce","anim":"float","kw":["prix","étiquette","promo"],"tint":"sun"},"tag-simple":{"cat":"commerce","anim":"float","kw":["étiquette","tarif"],"tint":"sun"},"barcode":{"cat":"commerce","anim":"blink","kw":["code-barres","caisse","produit"],"tint":"sun"},"package":{"cat":"commerce","anim":"float","kw":["colis","livraison","commande"],"tint":"sun"},"handbag":{"cat":"commerce","anim":"float","kw":["sac","à","main","mode"],"tint":"sun"},"tote":{"cat":"commerce","anim":"float","kw":["tote","bag","réutilisable"],"tint":"sun"},"tote-simple":{"cat":"commerce","anim":"float","kw":["cabas","courses"],"tint":"sun"},"bag":{"cat":"commerce","anim":"float","kw":["sac","paquet","achat"],"tint":"sun"},"bag-simple":{"cat":"commerce","anim":"float","kw":["emballage","cadeau"],"tint":"sun"},"basket":{"cat":"commerce","anim":"float","kw":["panier","courses","marché"],"tint":"sun"},"ticket":{"cat":"commerce","anim":"sparkle","kw":["billet","événement","place"],"tint":"sun"},"gift":{"cat":"commerce","anim":"sparkle","kw":["cadeau","surprise","offre"],"tint":"coral","duo":["coral","teal"]},"shipping-container":{"cat":"commerce","anim":"float","kw":["conteneur","fret","export"],"tint":"sun"},"gavel":{"cat":"commerce","anim":"bounce","kw":["enchères","adjugé","vente"],"tint":"sun"},"jar":{"cat":"commerce","anim":"float","kw":["bocal","épicerie","vrac"],"tint":"sun"},"contactless-payment":{"cat":"commerce","anim":"pulse","kw":["sans","contact","payer","nfc"],"tint":"sun"},"scan":{"cat":"commerce","anim":"blink","kw":["scanner","produit","caisse"],"tint":"sun"},"tag-chevron":{"cat":"commerce","anim":"float","kw":["offre","dégriffé"],"tint":"sun"},"megaphone":{"cat":"commerce","anim":"wave","kw":["promo","annonce","publicité"],"tint":"coral"},"star":{"cat":"commerce","anim":"sparkle","kw":["avis","étoiles","favoris"],"tint":"sun"},"graduation-cap":{"cat":"education","anim":"sparkle","kw":["diplôme","formation","école"],"tint":"navy"},"book":{"cat":"education","anim":"float","kw":["livre","lecture","étude"],"tint":"navy"},"book-open":{"cat":"education","anim":"float","kw":["apprendre","ouvrir","manuel"],"tint":"navy"},"books":{"cat":"education","anim":"float","kw":["bibliothèque","savoir"],"tint":"navy"},"notebook":{"cat":"education","anim":"float","kw":["cahier","notes","cours"],"tint":"navy"},"notepad":{"cat":"education","anim":"float","kw":["notes","mémo","écrit"],"tint":"navy"},"note":{"cat":"education","anim":"float","kw":["mélodie","annotation"],"tint":"navy"},"pencil":{"cat":"education","anim":"float","kw":["crayon","écrire","devoir"],"tint":"navy"},"pencil-simple":{"cat":"education","anim":"float","kw":["stylo","rédiger"],"tint":"navy"},"pen":{"cat":"education","anim":"float","kw":["stylo","plume","signature"],"tint":"navy"},"pencil-ruler":{"cat":"education","anim":"float","kw":["dessin","technique","précis"],"tint":"navy"},"ruler":{"cat":"education","anim":"float","kw":["mesurer","précision"],"tint":"navy"},"chalkboard":{"cat":"education","anim":"float","kw":["tableau","leçon","classe"],"tint":"navy"},"chalkboard-teacher":{"cat":"education","anim":"float","kw":["prof","cours","expliquer"],"tint":"navy"},"lectern":{"cat":"education","anim":"float","kw":["conférence","orateur","amphi"],"tint":"navy"},"exam":{"cat":"education","anim":"float","kw":["examen","test","qcm"],"tint":"navy"},"translate":{"cat":"education","anim":"float","kw":["traduire","langue"],"tint":"navy"},"math-operations":{"cat":"education","anim":"float","kw":["maths","calcul","opérations"],"tint":"navy"},"lightbulb":{"cat":"education","anim":"pulse","kw":["idée","innovation","comprendre"],"tint":"sun"},"atom":{"cat":"education","anim":"spin","kw":["science","physique","recherche"],"tint":"teal"},"leaf":{"cat":"nature","anim":"grow","kw":["nature","écolo","végétal"],"tint":"leaf"},"plant":{"cat":"nature","anim":"grow","kw":["plante","verte","pousser"],"tint":"leaf"},"potted-plant":{"cat":"nature","anim":"grow","kw":["plante","d'intérieur","déco"],"tint":"leaf"},"flower":{"cat":"nature","anim":"grow","kw":["fleur","printemps","joli"],"tint":"leaf"},"flower-lotus":{"cat":"nature","anim":"float","kw":["lotus","zen","spa"],"tint":"leaf"},"flower-tulip":{"cat":"nature","anim":"grow","kw":["tulipe","printemps"],"tint":"leaf"},"tree":{"cat":"nature","anim":"grow","kw":["arbre","forêt"],"tint":"leaf"},"tree-evergreen":{"cat":"nature","anim":"grow","kw":["sapin","forêt","pin"],"tint":"leaf"},"tree-palm":{"cat":"nature","anim":"swing","kw":["palmier","tropical","plage"],"tint":"leaf"},"cactus":{"cat":"nature","anim":"float","kw":["cactus","désert","résistant"],"tint":"leaf"},"clover":{"cat":"nature","anim":"sparkle","kw":["trèfle","chance"],"tint":"leaf"},"bird":{"cat":"nature","anim":"float","kw":["oiseau","liberté"],"tint":"leaf"},"cat":{"cat":"nature","anim":"float","kw":["chat","animal"],"tint":"leaf"},"dog":{"cat":"nature","anim":"bounce","kw":["chien","animal","compagnie"],"tint":"leaf"},"paw-print":{"cat":"nature","anim":"float","kw":["empreinte","animal"],"tint":"leaf"},"fish":{"cat":"nature","anim":"wave","kw":["poisson","aqua","mer"],"tint":"leaf"},"rabbit":{"cat":"nature","anim":"bounce","kw":["lapin","mignon"],"tint":"leaf"},"horse":{"cat":"nature","anim":"bounce","kw":["cheval","équitation"],"tint":"leaf"},"butterfly":{"cat":"nature","anim":"float","kw":["papillon","métamorphose"],"tint":"leaf"},"island":{"cat":"nature","anim":"float","kw":["île","paradis","plage"],"tint":"leaf"},"mountains":{"cat":"nature","anim":"float","kw":["montagne","sommet","randonnée"],"tint":"leaf"},"sun":{"cat":"nature","anim":"flicker","kw":["soleil","été","chaleur"],"tint":"sun"},"moon":{"cat":"nature","anim":"float","kw":["nuit","lune","sommeil"],"tint":"sky"},"cloud-rain":{"cat":"nature","anim":"drip","kw":["pluie","météo","gris"],"tint":"sky"},"snowflake":{"cat":"nature","anim":"flicker","kw":["neige","hiver","froid"],"tint":"sky"},"palette":{"cat":"arts","anim":"float","kw":["peinture","couleur","artiste"],"tint":"coral","duo":["coral","teal"]},"paint-brush":{"cat":"arts","anim":"float","kw":["pinceau","peindre","art"],"tint":"coral"},"paint-brush-broad":{"cat":"arts","anim":"float","kw":["grande","brosse","enduit"],"tint":"coral"},"paint-bucket":{"cat":"arts","anim":"drip","kw":["pot","peinture","travaux"],"tint":"coral","duo":["coral","teal"]},"paint-roller":{"cat":"arts","anim":"float","kw":["rouleau","repeindre"],"tint":"coral","duo":["coral","teal"]},"eyedropper":{"cat":"arts","anim":"drip","kw":["pipette","couleur","teinte"],"tint":"coral"},"scissors":{"cat":"arts","anim":"swing","kw":["ciser","couper","coiffure"],"tint":"coral"},"camera":{"cat":"arts","anim":"pulse","kw":["photo","appareil","shooting"],"tint":"coral"},"film-strip":{"cat":"arts","anim":"pulse","kw":["cinéma","film","tournage"],"tint":"coral"},"film-reel":{"cat":"arts","anim":"spin","kw":["bobine","cinéma"],"tint":"coral"},"film-slate":{"cat":"arts","anim":"bounce","kw":["clap","tournage","action"],"tint":"coral"},"music-note":{"cat":"arts","anim":"wave","kw":["musique","note","chanson"],"tint":"coral"},"music-notes":{"cat":"arts","anim":"wave","kw":["mélodie","composer"],"tint":"coral"},"piano-keys":{"cat":"arts","anim":"pulse","kw":["piano","musicien"],"tint":"coral"},"guitar":{"cat":"arts","anim":"swing","kw":["guitare","groupe","concert"],"tint":"coral"},"vinyl-record":{"cat":"arts","anim":"spin","kw":["vinyl","dj","disque"],"tint":"coral"},"confetti":{"cat":"arts","anim":"sparkle","kw":["fête","célébration"],"tint":"coral","duo":["coral","sun"]},"magic-wand":{"cat":"arts","anim":"sparkle","kw":["magie","astuce","miracle"],"tint":"coral"},"feather":{"cat":"arts","anim":"float","kw":["plume","léger","écriture"],"tint":"coral"},"scribble":{"cat":"arts","anim":"float","kw":["griffonnage","créatif"],"tint":"coral"},"shield":{"cat":"securite","anim":"float","kw":["protection","sécurité"],"tint":"navy"},"shield-check":{"cat":"securite","anim":"pulse","kw":["protégé","sécurisé","ok"],"tint":"navy"},"shield-warning":{"cat":"securite","anim":"blink","kw":["risque","couverture"],"tint":"navy"},"lock":{"cat":"securite","anim":"float","kw":["verrouiller","sécurisé","privé"],"tint":"navy"},"lock-key":{"cat":"securite","anim":"float","kw":["clé","sécurité","accès"],"tint":"navy"},"lock-open":{"cat":"securite","anim":"float","kw":["déverrouiller","accès"],"tint":"navy"},"key":{"cat":"securite","anim":"float","kw":["clé","solution","accès"],"tint":"navy"},"keyhole":{"cat":"securite","anim":"float","kw":["serrure","confidentiel"],"tint":"navy"},"fingerprint":{"cat":"securite","anim":"blink","kw":["empreinte","biométrie"],"tint":"navy"},"password":{"cat":"securite","anim":"float","kw":["mot","de","passe","privé"],"tint":"navy"},"lifebuoy":{"cat":"securite","anim":"float","kw":["secours","aide","sauvetage"],"tint":"coral"},"siren":{"cat":"securite","anim":"blink","kw":["alarme","urgence","police"],"tint":"coral"},"police-car":{"cat":"securite","anim":"shake","kw":["police","intervention"],"tint":"navy"},"fire-extinguisher":{"cat":"securite","anim":"shake","kw":["extincteur","incendie"],"tint":"coral"},"security-camera":{"cat":"securite","anim":"blink","kw":["vidéosurveillance","caméra"],"tint":"navy"},"envelope":{"cat":"comm","anim":"float","kw":["email","message","courrier"],"tint":"teal"},"envelope-open":{"cat":"comm","anim":"pulse","kw":["ouvrir","lire","reçu"],"tint":"teal"},"envelope-simple":{"cat":"comm","anim":"float","kw":["contact","écrire"],"tint":"teal"},"chat":{"cat":"comm","anim":"pulse","kw":["message","discussion"],"tint":"teal"},"chats":{"cat":"comm","anim":"pulse","kw":["conversation","échanger"],"tint":"teal"},"chat-dots":{"cat":"comm","anim":"pulse","kw":["écrire","en","train","de","taper"],"tint":"teal"},"chat-circle-dots":{"cat":"comm","anim":"pulse","kw":["messagerie","répondre"],"tint":"teal"},"chat-teardrop-text":{"cat":"comm","anim":"pulse","kw":["sms","bulle"],"tint":"teal"},"phone":{"cat":"comm","anim":"pulse","kw":["téléphone","appeler"],"tint":"teal"},"phone-call":{"cat":"comm","anim":"pulse","kw":["appel","communication"],"tint":"teal"},"phone-incoming":{"cat":"comm","anim":"shake","kw":["appel","entrant","sonner"],"tint":"teal"},"phone-outgoing":{"cat":"comm","anim":"pulse","kw":["appeler","contacter"],"tint":"teal"},"phone-plus":{"cat":"comm","anim":"pulse","kw":["ajouter","contact"],"tint":"teal"},"voicemail":{"cat":"comm","anim":"float","kw":["message","vocal","répondeur"],"tint":"teal"},"megaphone-simple":{"cat":"comm","anim":"wave","kw":["annoncer","informer"],"tint":"coral"},"paper-plane":{"cat":"comm","anim":"float","kw":["envoyer","expédier"],"tint":"teal"},"paper-plane-tilt":{"cat":"comm","anim":"float","kw":["message","envoyé"],"tint":"teal"},"mailbox":{"cat":"comm","anim":"float","kw":["boîte","aux","lettres","courrier"],"tint":"teal"},"headset":{"cat":"comm","anim":"float","kw":["téléconseiller","support","service"],"tint":"teal"},"headphones":{"cat":"comm","anim":"wave","kw":["écouter","audio","casque"],"tint":"teal"},"speaker-high":{"cat":"comm","anim":"wave","kw":["son","volume","annoncer"],"tint":"teal"},"waveform":{"cat":"comm","anim":"wave","kw":["audio","onde","voix"],"tint":"teal"},"chat-centered-text":{"cat":"comm","anim":"pulse","kw":["commentaire","avis"],"tint":"teal"},"chats-circle":{"cat":"comm","anim":"pulse","kw":["communauté","échanges"],"tint":"teal"},"newspaper":{"cat":"comm","anim":"float","kw":["actualités","presse","info"],"tint":"teal"}};
+const TONE_HEX={teal:'#12B5A4',coral:'#FF5C48',sun:'#FFBE1E',navy:'#223458',leaf:'#2FBF71',sky:'#4DA3FF'};
+const TONE_RGB={teal:C.teal,coral:C.coral,sun:C.yellow,navy:C.navy,leaf:C.leaf,sky:C.sky};
+const _toneC={};
+function tone(c){if(_toneC[c])return _toneC[c];const b=TONE_RGB[c]||C.teal,h=n=>'#'+b.map(x=>Math.round(Math.max(0,Math.min(255,n==='light'?x+(255-x)*.35:n==='dark'?x*.78:n==='ink'?x*.26:x))).toString(16).padStart(2,'0')).join('');return _toneC[c]={light:h('light'),base:h('base'),dark:h('dark'),ink:h('ink')}}
+const iconRGB=n=>{const s=n?ICONS_STYLE[phName(n)]:null;if(s&&TONE_RGB[s.tint])return TONE_RGB[s.tint];n=String(n||'').toLowerCase();for(const[k,re]of RULES)if(re.test(n))return C[k];return C.teal};
 const shade=(c,k)=>'rgb('+c.map(v=>Math.round(Math.max(0,Math.min(255,v*k)))).join(',')+')';
 const rgba=(c,a)=>'rgba('+c.join(',')+','+a+')';
 const iconColored=()=>DYN&&CFG.colorIcons!==false;
 const flatPhosphor=phosphor;
 phosphor=function(name,draw=1){
   if(!iconColored())return flatPhosphor(name,draw);
-  const [bg,fg]=PH[phName(name)],c=iconRGB(phName(name));
+  const [bg,fg]=PH[phName(name)],_st4=ICONS_STYLE[phName(name)],c=iconRGB(phName(name)),c2=_st4&&_st4.duo?(TONE_RGB[_st4.duo[1]]||null):null;
   g.save();g.scale(1.72,1.72);g.translate(-128,-128);
   const fill=clamp((draw-.45)/.55),a=g.globalAlpha;
   const gr=g.createLinearGradient(30,20,226,236);gr.addColorStop(0,shade(c,1.18));gr.addColorStop(1,shade(c,.82));
   if(bg){g.globalAlpha=a*fill;g.fillStyle=gr;g.fill(p2(bg))}
   if(draw<1){g.globalAlpha=a*(1-fill);g.strokeStyle=shade(c,.9);g.lineWidth=3.5;g.setLineDash([1400*clamp(draw/.75),4000]);g.stroke(p2(fg));g.setLineDash([])}
-  g.globalAlpha=a*fill;g.fillStyle=shade(c,.26);g.fill(p2(fg));
+  g.globalAlpha=a*fill;g.fillStyle=shade(c2||c,.26);g.fill(p2(fg));
   g.globalAlpha=a*fill*.5;g.strokeStyle='#fff';g.lineWidth=2;g.stroke(p2(bg||fg));
   g.restore();
 };
@@ -895,6 +900,7 @@ function sparkle(x,y,r,rot,c){g.save();g.translate(x,y);g.rotate(rot);g.fillStyl
 
 /* ---- mouvement propre a chaque icone ---- */
 function actKind(n){n=String(n||'');
+  const _st=ICONS_STYLE[phName(n)];if(_st&&_st.anim&&window.__V4ANIMS&&window.__V4ANIMS['anim:'+_st.anim])return'anim:'+_st.anim;
   if(/rocket/.test(n))return'rocket';if(/heart/.test(n))return'heart';if(/bell/.test(n))return'bell';
   if(/money|coin|wallet|piggy|currency/.test(n))return'money';if(/bulb|lightbulb/.test(n))return'bulb';
   if(/lightning|bolt/.test(n))return'bolt';if(/trophy|crown|medal|star/.test(n))return'trophy';
@@ -935,6 +941,521 @@ const ACTS={
  trend:{mv:t=>({dy:-Math.sin(t*2.4)*14}),
   fx(t,c){for(let i=0;i<6;i++){const u=((t*1.1+i/6)%1);g.globalAlpha=.8*(1-u);g.fillStyle='#12b5a4';g.save();g.translate(-150+i*60,170-u*240);g.rotate(-.5);g.beginPath();g.moveTo(0,-20);g.lineTo(18,8);g.lineTo(-18,8);g.fill();g.restore()}g.globalAlpha=1}},
 };
+
+/* ---- V4 : 16 comportements d'icones ---- */
+var ANIMS=window.__V4ANIMS=window.__V4ANIMS||{};
+Object.assign(ANIMS,{
+'anim:float':{mv:t=>({dy:-Math.sin(t*1.6)*16,k:1}),fx(){}},
+'anim:pulse':{mv:t=>({k:1+.06*(.5+.5*Math.sin(t*5)),dy:0}),fx(){}},
+'anim:swing':{mv:t=>({rz:Math.sin(t*3.2)*.14,dy:0}),fx(){}},
+'anim:spin':{mv:t=>({rz:t*2.2,dy:0}),fx(){}},
+'anim:bounce':{mv:t=>({dy:-Math.abs(Math.sin(t*4.2))*44,k:1+.06*Math.max(0,Math.cos(t*4.2))}),fx(){}},
+'anim:shake':{mv:t=>({rz:Math.sin(t*26)*.05*Math.exp(-(t%1.8)*2.5),dy:0}),fx(){}},
+'anim:blink':{mv:()=>({k:1,dy:0}),fx(t,c){const b=Math.sin(t*6.5);if(b>.55){g.globalAlpha=.28*(b-.55)/.45;g.fillStyle='#fff';circ(0,0,215);g.fill();g.globalAlpha=1}}},
+'anim:flicker':{mv:()=>({k:1,dy:0}),fx(t,c){const f=Math.max(0,Math.sin(t*21)*Math.sin(t*7.3));g.globalAlpha=.22*f;g.fillStyle=shade(c,1.5);circ(0,0,205);g.fill();g.globalAlpha=1}},
+'anim:rise':{mv:t=>({dy:-(8+Math.sin(t*1.3)*8),k:1}),fx(){}},
+'anim:orbit':{mv:t=>({dy:Math.sin(t*2.1)*16,rz:Math.cos(t*2.1)*.09}),fx(){}},
+'anim:tick':{mv:t=>({k:1+.1*Math.pow(Math.max(0,Math.sin(t*4)),6),dy:0,rz:Math.sin(t*4)*.02}),fx(){}},
+'anim:wave':{mv:t=>({rz:Math.sin(t*5)*.12,dy:Math.sin(t*5+1)*10,k:1}),fx(){}},
+'anim:steam':{mv:()=>({k:1,dy:0}),fx(t,c){for(let i=0;i<4;i++){const u=((t*.5+i/4)%1);g.globalAlpha=.4*(1-u)*Math.min(1,u*4);g.fillStyle=shade(c,1.35);circ(-60+i*40,-140-u*220,22+u*26);g.fill()}g.globalAlpha=1}},
+'anim:sparkle':{mv:()=>({k:1,dy:0}),fx(t,c){for(let i=0;i<3;i++){const u=(t*.7+i/3)%1,a=i*2.1+t*.4;sparkle(Math.cos(a)*200,Math.sin(a*1.7)*180,14*(1-u)+5,t*2+i,shade(c,1.3))}}},
+'anim:drip':{mv:()=>({k:1,dy:0}),fx(t,c){const u=(t*.8)%1;g.globalAlpha=.75*(1-u);g.fillStyle=shade(c,.9);circ(30,-40+u*260,10+u*6);g.fill();g.globalAlpha=1}},
+'anim:grow':{mv:t=>({k:1+.045*Math.sin(t*3),dy:0}),fx(){}}
+});
+/* ================= V4 : visuels supplementaires (tableaux et graphiques) =================
+   Regles de couleur : positif teal, negatif coral, mise en avant sun, neutre navy/gris.
+   Donnees fournies par le script ; aucune valeur inventee. Repli statique si !DYN. */
+const V4K=(l,at,dur)=>DYN?clamp((l-at)/dur):1;
+const fmt1=n=>{const r=Math.round(n*10)/10;return Number.isInteger(r)?String(r):String(r).replace('.',',')};
+const C4={pos:GREEN,neg:RED,hi:GOLD,neu:'#223458',mut:'#8a93a6'};
+function v4card(x,y,w,h,r,col,k,alpha=1){g.save();g.globalAlpha*=alpha;
+  g.shadowColor=rgbaS(col,.30*k);g.shadowBlur=34*k;g.shadowOffsetY=14*k;rr(x,y,w,h,r);g.fillStyle='#fff';g.fill();shadow(false);
+  rr(x,y,w,h,r);g.strokeStyle=rgbaS(col,.35);g.lineWidth=3;g.stroke();g.restore()}
+function v4mark(x,y,ok,k,col){const r=22*outB(k,2.2);if(r<=0)return;g.save();g.translate(x,y);
+  g.fillStyle=ok?C4.pos:C4.neg;circ(0,0,r);g.fill();g.strokeStyle='#fff';g.lineWidth=4.5;g.lineCap='round';g.globalAlpha=clamp((k-.3)/.4);
+  if(ok){g.beginPath();g.moveTo(-9,1);g.lineTo(-2,9);g.lineTo(10,-8);g.stroke()}else{g.beginPath();g.moveTo(-8,-8);g.lineTo(8,8);g.moveTo(8,-8);g.lineTo(-8,8);g.stroke()}
+  g.restore()}
+function v4title(t,y,col=BLUE){g.fillStyle=col;g.font=`800 44px InterE, Inter, sans-serif`;g.textAlign='center';g.textBaseline='middle';g.fillText(t,0,y)}
+/* ---- table2 : comparaison 2 colonnes avec ✓/✗ ---- */
+VIS.table2=(l,v)=>{const cols=v.cols||['Avant','Après'],rows=(v.rows||[]).slice(0,5),n=rows.length,y0=-40-(n*120)/2;
+  v4title(v.title||'Comparaison',y0-90);
+  g.font=`800 40px InterE, Inter, sans-serif`;g.textAlign='center';g.textBaseline='middle';
+  g.fillStyle=C4.mut;g.fillText(cols[0],-180,y0-14);g.fillStyle=C4.pos;g.fillText(cols[1],180,y0-14);
+  rows.forEach((r,i)=>{const k=V4K(l,.15+i*.22,.5),y=y0+i*120;if(k<=0)return;
+    g.save();g.globalAlpha=Math.min(1,k*1.6);const dx=(1-outC(k))*((i%2)?300:-300);g.translate(dx,0);
+    v4card(-420,y-52,840,104,26,C4.neu,k);
+    g.fillStyle='#0B121F';g.font=`600 38px InterE, Inter, sans-serif`;g.textAlign='left';g.textBaseline='middle';
+    g.save();rr(-420,y-52,560,104,26);g.clip();g.fillText(r[0],-390,y);g.restore();
+    v4mark(-180,y,r[1]!==false&&r[1]!==0,k);v4mark(180,y,r[2]!==false&&r[2]!==0,k);g.restore()});
+};
+/* ---- pricing : 3 offres, une mise en avant ---- */
+VIS.pricing=(l,v)=>{const ps=(v.plans||[]).slice(0,3),n=ps.length;v4title(v.title||'Nos offres',-620);
+  ps.forEach((p,i)=>{const star=!!p.star,k=V4K(l,.15+i*.2,.55);if(k<=0)return;const y=-40,x=(i-(n-1)/2)*300;
+    g.save();g.globalAlpha=Math.min(1,k*1.5);g.translate(x,y+(1-outC(k))*120);
+    const col=star?C4.hi:C4.pos;v4card(-140,-230,280,520,34,col,k);
+    if(star){g.save();g.fillStyle=C4.hi;g.beginPath();g.roundRect(-90,-268,180,52,26);g.fill();g.fillStyle='#0B121F';g.font=`800 30px InterE, Inter, sans-serif`;g.textAlign='center';g.textBaseline='middle';g.fillText('Populaire',0,-241);g.restore()}
+    g.fillStyle=star?'#B67A00':'#0B121F';g.font=`800 44px InterE, Inter, sans-serif`;g.textAlign='center';g.textBaseline='middle';g.fillText(p.name||'',0,-160);
+    const pv=(p.price==null?'':p.price),num=parseFloat(String(pv).replace(/[^\d.,]/g,'').replace(',','.'))||0;
+    g.font=`800 74px InterE, Inter, sans-serif`;g.fillStyle=star?C4.hi:C4.pos;
+    g.fillText(typeof pv==='string'&&isNaN(num)?pv:fmt(num),0,-60);
+    const pgs=(p.feat||[]).slice(0,3);pgs.forEach((f,j)=>{const fk=clamp((k-.35-j*.14)/.4);
+      g.fillStyle='#5a6474';g.font=`500 30px InterE, Inter, sans-serif`;g.textAlign='left';g.fillText(f,-108,10+j*54);
+      v4mark(-134,10+j*54,true,fk)});g.restore()});
+};
+/* ---- matrix : fonctionnalites x offres ---- */
+VIS.matrix=(l,v)=>{const cols=(v.cols||[]).slice(0,3),rows=(v.rows||[]).slice(0,4),cw=250,rh=120,y0=-100-(rows.length*rh)/2;
+  v4title(v.title||'Ce qui est inclus',y0-90);
+  cols.forEach((c,j)=>{const k=V4K(l,.1+j*.12,.4);g.save();g.globalAlpha=k;g.fillStyle=j===cols.length-1?C4.hi:C4.mut;
+    g.font=`800 34px InterE, Inter, sans-serif`;g.textAlign='center';g.textBaseline='middle';g.fillText(c,-120+j*cw,y0-50);g.restore()});
+  rows.forEach((r,i)=>{const k=V4K(l,.2+i*.18,.5),y=y0+i*rh;if(k<=0)return;g.save();g.globalAlpha=Math.min(1,k*1.5);
+    v4card(-430,y-46,860,92,22,C4.neu,k*.8);
+    g.fillStyle='#0B121F';g.font=`600 34px InterE, Inter, sans-serif`;g.textAlign='left';g.textBaseline='middle';g.fillText(r.label||'',-400,y);
+    (r.cells||[]).slice(0,3).forEach((c,j)=>{v4mark(-120+j*cw,y,c!==false&&c!==0,clamp((k-.25-j*.12)/.4))});g.restore()});
+};
+/* ---- checklist : taches cochees une a une ---- */
+VIS.checklist=(l,v)=>{const it=(v.items||[]).slice(0,5),n=it.length,y0=-(n*140-40)/2;
+  v4title(v.title||'Au programme',y0-92);
+  it.forEach((t,i)=>{const k=V4K(l,.18+i*.3,.55),y=y0+i*140;if(k<=0)return;g.save();g.globalAlpha=Math.min(1,k*1.6);
+    const dx=(1-outC(k))*-260;g.translate(dx,0);v4card(-390,y-54,780,108,30,C4.pos,k);
+    v4mark(-320,y,true,clamp((k-.3)/.4));
+    g.fillStyle='#0B121F';g.font=`600 40px InterE, Inter, sans-serif`;g.textAlign='left';g.textBaseline='middle';g.fillText(t,-260,y);
+    g.restore();
+    if(k>=1&&DYN){const s=(l*1.1+i*.5)%1;g.save();g.globalAlpha=.5*(1-s);g.strokeStyle=C4.pos;g.lineWidth=4;circ(-320,y,30+s*20);g.stroke();g.restore()}});
+};
+/* ---- timeline : frise verticale ---- */
+VIS.timeline=(l,v)=>{const st=(v.steps||[]).slice(0,4),n=st.length,y0=-(n*230-30)/2;
+  v4title(v.title||'Les étapes',y0-92);
+  g.save();g.strokeStyle=rgbaS(BLUE,.3);g.lineWidth=8;g.lineCap='round';const ph=V4K(l,.2,1.2);
+  g.beginPath();g.moveTo(0,y0-40);g.lineTo(0,y0-40+(st.length-1)*230*Math.min(1,ph*1.2));g.stroke();g.restore();
+  st.forEach((s,i)=>{const k=V4K(l,.3+i*.32,.5),y=y0+i*230;if(k<=0)return;const side=i%2?1:-1;
+    g.save();g.globalAlpha=Math.min(1,k*1.5);g.translate((1-outC(k))*side*260,0);
+    const num=String(i+1),col=i===st.length-1?C4.hi:C4.pos;
+    g.fillStyle=col;circ(0,y,46);g.fill();g.fillStyle='#fff';g.font=`800 44px InterE, Inter, sans-serif`;g.textAlign='center';g.textBaseline='middle';g.fillText(num,0,y+2);
+    g.fillStyle='#0B121F';g.font=`700 40px InterE, Inter, sans-serif`;g.textAlign=side>0?'right':'left';
+    g.fillText(s.title||'',side*(70+18),y-18);
+    if(s.sub){g.fillStyle='#5a6474';g.font=`500 30px InterE, Inter, sans-serif`;g.fillText(s.sub,side*(70+18),y+26)}
+    g.restore()});
+};
+/* ---- roadmap : parcours etapes numerotees ---- */
+VIS.roadmap=(l,v)=>{const st=(v.steps||[]).slice(0,4),n=st.length;
+  v4title(v.title||'Votre parcours',-600);
+  st.forEach((s,i)=>{const k=V4K(l,.15+i*.28,.55),y=-380+i*250,x=(i%2?1:-1)*60;if(k<=0)return;
+    g.save();g.globalAlpha=Math.min(1,k*1.5);g.translate(x+(1-outC(k))*(i%2?260:-260),0);
+    const col=i===n-1?C4.hi:C4.pos;
+    g.save();g.translate(-190+i%2*380,0);
+    v4card(-150,-80,300,160,30,col,k);g.restore();
+    g.fillStyle=col;g.font=`800 54px InterE, Inter, sans-serif`;g.textAlign='center';g.textBaseline='middle';g.fillText(String(i+1),-190+i%2*380,y-30);
+    g.fillStyle='#0B121F';g.font=`700 34px InterE, Inter, sans-serif`;g.textAlign='center';g.fillText(s.title||'',-190+i%2*380,y+22);
+    if(k>.6&&DYN){const u=(l*.8+i*.4)%1;g.save();g.globalAlpha=.4*(1-u);g.strokeStyle=col;g.lineWidth=5;circ(-190+i%2*380,y-30,70+u*40);g.stroke();g.restore()}
+    g.restore()});
+};
+/* ---- ranking : classement qui se reordonne ---- */
+VIS.ranking=(l,v)=>{const it=(v.items||[]).slice(0,4),n=it.length,y0=-(n*150-30)/2;
+  v4title(v.title||'Le classement',y0-92);
+  it.forEach((t,i)=>{const d=t.rank!=null?t.rank:i,k=V4K(l,.15+i*.2,.5),y=y0+d*150;if(k<=0)return;
+    g.save();g.globalAlpha=Math.min(1,k*1.5);g.translate((1-outB(k,1.4))*0,0);
+    const col=i===0?C4.hi:C4.pos;v4card(-360,y-56,720,112,30,col,k);
+    g.fillStyle=col;g.font=`800 52px InterE, Inter, sans-serif`;g.textAlign='left';g.textBaseline='middle';g.fillText(String(i+1),-320,y);
+    g.fillStyle='#0B121F';g.font=`700 40px InterE, Inter, sans-serif`;g.fillText(t.label||'',-230,y);
+    if(t.value){g.fillStyle=C4.mut;g.font=`700 36px InterE, Inter, sans-serif`;g.textAlign='right';g.fillText(t.value,310,y)}
+    g.restore()});
+};
+/* ---- podium : 1er 2e 3e ---- */
+VIS.podium=(l,v)=>{const p=(v.items||[]).slice(0,3);v4title(v.title||'Le podium',-620);
+  const hs=[300,220,170],xs=[-240,0,240],ord=[1,0,2];
+  ord.forEach((idx,pos)=>{const t=p[idx];if(!t)return;const k=V4K(l,.2+idx*.25,.6),h=hs[pos]*outB(k,1.6),x=xs[pos];
+    g.save();g.globalAlpha=Math.min(1,k*1.5);
+    const col=idx===0?C4.hi:(idx===1?C4.pos:C4.mut);
+    g.fillStyle=vgrad(x,-330-h,0,-330,shade(rgbOf(col),1.1),shade(rgbOf(col),.85));rr(x-110,-330,220,h+40,24);g.fill();
+    g.fillStyle='#fff';g.font=`800 56px InterE, Inter, sans-serif`;g.textAlign='center';g.textBaseline='middle';g.fillText(String(idx+1),x,-330-h/2);
+    g.fillStyle='#0B121F';g.font=`700 38px InterE, Inter, sans-serif`;g.fillText(t.label||'',x,-360);
+    if(idx===0&&DYN){for(let j=0;j<5;j++){const u=((l*1.2+j*.2)%1);g.save();g.globalAlpha=.8*(1-u);g.fillStyle=j%2?'#fff':C4.hi;
+      circ(x+Math.sin(j*5)*60,-380-u*90,8);g.fill();g.restore()}}
+    g.restore()});
+};
+/* ================= V4 part2 : blocs metier ================= */
+const v4num=(val,k)=>{const n=Number(val);return isNaN(n)?String(val):fmt(n*outC(clamp(k)))};
+const v4fit=(txt,base,maxW,step=6,min=24)=>{let fs=base;g.font=`800 ${fs}px InterE, Inter, sans-serif`;while(g.measureText(txt).width>maxW&&fs>min){fs-=step;g.font=`800 ${fs}px InterE, Inter, sans-serif`}return fs};
+const v4wrap=(txt,x,y,maxW,lh)=>{g.font=`600 36px InterE, Inter, sans-serif`;const words=String(txt||'').split(' ');let line='',yy=y;
+  words.forEach(w=>{const t=line?line+' '+w:w;if(g.measureText(t).width>maxW&&line){g.fillText(line,x,yy);yy+=lh;line=w}else line=t});
+  if(line)g.fillText(line,x,yy);return yy};
+const v4stars=(x,y,n,k)=>{for(let i=0;i<5;i++){const fk=clamp((k-.15-i*.1)/.35);if(fk<=0)continue;g.save();g.translate(x+i*58,y);g.scale(fk,fk);
+  g.fillStyle=i<n?C4.hi:'#d7dbe2';g.beginPath();for(let j=0;j<10;j++){const r=j%2?9:22,a=-Math.PI/2+j*Math.PI/5;g[j?'lineTo':'moveTo'](Math.cos(a)*r,Math.sin(a)*r)}g.closePath();g.fill();g.restore()}};
+const v4idle=(l,x,y,a=1)=>{if(!DYN)return;g.save();g.translate(x,y+Math.sin(l*1.6)*8);g.globalAlpha*=a;g.restore()};
+/* ---- kpis : 4 cartes chiffres cles ---- */
+VIS.kpis=(l,v)=>{const ks=(v.kpis||[]).slice(0,4);v4title(v.title||'Les chiffres',-620);
+  ks.forEach((p,i)=>{const k=V4K(l,.15+i*.18,.55);if(k<=0)return;const x=i%2?230:-230,y=i<2?-190:190;
+    g.save();g.globalAlpha=Math.min(1,k*1.5);g.translate(x,y+(1-outC(k))*110);
+    const col=i===0?C4.hi:(i===1?C4.pos:C4.neu);v4card(-205,-135,410,270,30,col,k);
+    g.fillStyle='#0B121F';g.textAlign='center';g.textBaseline='middle';
+    const _kt=v4num(p.value,k);g.font=`800 ${v4fit(_kt,86,360)}px InterE, Inter, sans-serif`;
+    g.fillText(_kt,0,-20);
+    g.fillStyle='#5a6474';g.font=`600 32px InterE, Inter, sans-serif`;g.fillText(p.label||'',0,70);
+    if(k>=1&&DYN){g.save();g.globalAlpha=.12;g.fillStyle=col;circ(0,0,180+Math.sin(l*2+i)*10);g.fill();g.restore()}
+    g.restore()});};
+/* ---- dashboard : 1 kpi + 3 mini-vues ---- */
+VIS.dashboard=(l,v)=>{v4title(v.title||'Tableau de bord',-620);const d=(v.data||[]).map(Number).filter(x=>!isNaN(x));
+  const k0=V4K(l,.1,.5);g.save();g.globalAlpha=k0;g.translate(0+(1-outC(k0))*-200,(1-outC(k0))*-120);
+  v4card(-430,-560,860,300,34,C4.hi,k0);
+  g.fillStyle='#0B121F';g.font=`600 34px InterE, Inter, sans-serif`;g.textAlign='center';g.textBaseline='middle';g.fillText((v.kpi&&v.kpi.label)||'',0,-470);
+  g.font=`800 110px InterE, Inter, sans-serif`;g.fillStyle=C4.hi;g.fillText(v4num((v.kpi&&v.kpi.value)??0,k0),0,-370);g.restore();
+  const bx=[-230,0,230];
+  /* mini barres */ g.save();const k1=V4K(l,.3,.6);g.globalAlpha=k1;v4card(bx[0]-180,-220,360,330,26,C4.pos,k1);
+  d.slice(0,5).forEach((n,i)=>{const fk=clamp((k1-.2-i*.12)/.4),h=(n/Math.max(...d,1))*180*fk;g.fillStyle=C4.pos;rr(bx[0]-120+i*52,10-h,36,h+8,8);g.fill()});g.restore();
+  /* mini ligne */ g.save();const k2=V4K(l,.45,.6);g.globalAlpha=k2;v4card(bx[1]-180,-220,360,330,26,C4.neu,k2);
+  g.save();g.beginPath();rr(bx[1]-150,-190,300,220,14);g.clip();const pts=d.slice(0,6);const pk=V4K(l,.45,.9);
+  g.strokeStyle=C4.pos;g.lineWidth=7;g.lineCap='round';g.beginPath();
+  pts.forEach((n,i)=>{const px=bx[1]-120+i*(240/Math.max(pts.length-1,1)),py=20-((n-Math.min(...d))/(Math.max(...d)-Math.min(...d)||1))*180;
+    g[i?'lineTo':'moveTo'](px,py)});g.stroke();g.restore();g.restore();
+  /* mini donut */ g.save();const k3=V4K(l,.6,.6);g.globalAlpha=k3;v4card(bx[2]-180,-220,360,330,26,C4.hi,k3);
+  const sp=(v.split||[60,40]).map(Number),tot=sp.reduce((a,b)=>a+b,0)||1;let a0=-Math.PI/2;
+  sp.slice(0,3).forEach((s,j)=>{const fk=clamp((k3-.2-j*.15)/.4),a1=a0+(s/tot)*Math.PI*2*fk;
+    g.beginPath();g.arc(bx[2],-55,80,a0,a1);g.strokeStyle=[C4.hi,C4.pos,C4.neu][j];g.lineWidth=34;g.lineCap='butt';g.stroke();a0=a1});g.restore();};
+/* ---- calendar : jours coches ---- */
+VIS.calendar=(l,v)=>{const days=(v.days||[]).map(Number).filter(n=>n>=1&&n<=31),tot=31;v4title(v.title||'Ce mois-ci',-620);
+  g.save();g.globalAlpha=V4K(l,.1,.4);
+  for(let i=0;i<tot;i++){const col=i%7,row=(i/7)|0,x=-330+col*110,y=-420+row*104,day=i+1;
+    const done=days.includes(day),k=done?V4K(l,.15+days.indexOf(day)*.12,.4):0;
+    g.save();g.translate(x,y);if(k>0){g.globalAlpha=Math.min(1,k*1.4);g.fillStyle=C4.pos;circ(0,0,42*outB(k,1.8));g.fill();
+      g.strokeStyle='#fff';g.lineWidth=6;g.lineCap='round';g.globalAlpha=clamp((k-.3)/.4);
+      g.beginPath();g.moveTo(-13,2);g.lineTo(-3,12);g.lineTo(15,-10);g.stroke()}
+    else{g.globalAlpha=.35;g.fillStyle='#c9ced8';circ(0,0,34);g.fill()}
+    if(!done){g.globalAlpha=.8;g.fillStyle='#5a6474';g.font=`600 26px InterE, Inter, sans-serif`;g.textAlign='center';g.textBaseline='middle';g.fillText(String(day),0,1)}
+    g.restore()}
+  g.restore();};
+/* ---- kanban2 : 3 colonnes ---- */
+VIS.kanban2=(l,v)=>{const cs=(v.cols||[]).slice(0,3);v4title(v.title||'Ton organisation',-620);
+  cs.forEach((c,i)=>{const k=V4K(l,.12+i*.2,.5),x=(i-1)*330;if(k<=0)return;
+    g.save();g.globalAlpha=Math.min(1,k*1.5);g.translate(x+(1-outC(k))*((i-1)||-1)*160,0);
+    const col=[C4.pos,C4.hi,C4.neu][i];v4card(-150,-440,300,860,30,col,k);
+    g.fillStyle=col;g.font=`800 32px InterE, Inter, sans-serif`;g.textAlign='center';g.textBaseline='middle';g.fillText(c.title||'',0,-390);
+    (c.cards||[]).slice(0,3).forEach((t,j)=>{const fk=clamp((k-.25-j*.18)/.4);if(fk<=0)return;
+      g.save();g.translate(0,-300+j*180);g.globalAlpha=fk;g.translate((1-outC(fk))*-120,0);
+      g.shadowColor=rgbaS(C4.neu,.18);g.shadowBlur=16;g.shadowOffsetY=8;rr(-125,-70,250,140,20);g.fillStyle='#fff';g.fill();shadow(false);
+      g.fillStyle='#0B121F';g.font=`600 27px InterE, Inter, sans-serif`;g.textAlign='center';g.textBaseline='middle';
+      g.save();g.beginPath();rr(-115,-60,230,120,14);g.clip();v4wrap(t,0,-28,220,40);g.restore();g.restore()});g.restore()});};
+/* ---- invoice : facture avec total qui compte ---- */
+VIS.invoice=(l,v)=>{const ls=(v.lines||[]).slice(0,5),tot=ls.reduce((a,b)=>a+(Number(b.amount)||0),0);
+  const k=V4K(l,.1,.5);g.save();g.globalAlpha=Math.min(1,k*1.4);g.translate((1-outC(k))*-180,0);
+  v4card(-400,-540,800,1080,40,C4.neu,k);g.restore();
+  g.fillStyle='#0B121F';g.font=`800 44px InterE, Inter, sans-serif`;g.textAlign='left';g.textBaseline='middle';
+  g.globalAlpha=clamp((k-.1)/.4);g.fillText(v.title||'Facture',-340,-450);
+  ls.forEach((r,i)=>{const fk=V4K(l,.3+i*.16,.45);if(fk<=0)return;g.save();g.globalAlpha=Math.min(1,fk*1.4);
+    const y=-330+i*130;g.fillStyle='#0B121F';g.font=`600 36px InterE, Inter, sans-serif`;g.textAlign='left';g.fillText(r.label||'',-340,y);
+    g.font=`800 40px InterE, Inter, sans-serif`;g.textAlign='right';g.fillStyle=C4.pos;g.fillText(fmt((Number(r.amount)||0)*outC(fk))+' €',340,y);
+    g.strokeStyle='rgba(10,20,40,.12)';g.lineWidth=2;g.beginPath();g.moveTo(-340,y+55);g.lineTo(340,y+55);g.stroke();g.restore()});
+  const kt=V4K(l,.3+ls.length*.16,.5);g.save();g.globalAlpha=clamp(kt);
+  g.fillStyle=C4.hi;rr(-340,360,680,110,26);g.fill();
+  g.fillStyle='#0B121F';g.font=`800 40px InterE, Inter, sans-serif`;g.textAlign='left';g.fillText('Total',-300,416);
+  g.textAlign='right';const _tt=fmt(tot*outC(kt))+' €';g.font=`800 ${v4fit(_tt,40,420)}px InterE, Inter, sans-serif`;g.fillText(_tt,300,416);g.restore();g.globalAlpha=1;};
+/* ---- menu : liste avec prix ---- */
+VIS.menu=(l,v)=>{const it=(v.items||[]).slice(0,5),n=it.length,y0=-(n*150-30)/2;v4title(v.title||'Au menu',y0-92);
+  it.forEach((r,i)=>{const k=V4K(l,.15+i*.18,.5),y=y0+i*150;if(k<=0)return;g.save();g.globalAlpha=Math.min(1,k*1.5);
+    g.translate((1-outC(k))*(i%2?240:-240),0);v4card(-380,y-58,760,116,28,C4.hi,k);
+    g.fillStyle='#0B121F';g.font=`700 38px InterE, Inter, sans-serif`;g.textAlign='left';g.textBaseline='middle';g.fillText(r.name||'',-330,y);
+    g.fillStyle=C4.hi;g.font=`800 42px InterE, Inter, sans-serif`;g.textAlign='right';g.fillText(r.price!=null?String(r.price):'',330,y);
+    g.strokeStyle='rgba(180,130,20,.35)';g.lineWidth=3;g.setLineDash([4,10]);
+    g.beginPath();g.moveTo(-330+g.measureText(r.name||'').width+30,y);g.lineTo(330-g.measureText(String(r.price!=null?r.price:'')).width-30,y);g.stroke();g.setLineDash([]);g.restore()});};
+/* ---- reviews : avis clients ---- */
+VIS.reviews=(l,v)=>{const rs=(v.list||[]).slice(0,3);v4title(v.title||'Ils en parlent',-620);
+  rs.forEach((r,i)=>{const k=V4K(l,.15+i*.3,.55),y=-330+i*330;if(k<=0)return;g.save();g.globalAlpha=Math.min(1,k*1.4);
+    g.translate((1-outC(k))*-220,0);v4card(-400,y-140,800,280,32,C4.hi,k);
+    v4stars(-180,y-60,Math.min(5,Math.max(1,Math.round(Number(r.stars)||5))),k);
+    g.fillStyle='#0B121F';g.font=`600 33px InterE, Inter, sans-serif`;g.textAlign='left';g.textBaseline='middle';
+    g.save();g.beginPath();rr(-360,-20,720,120,14);g.clip();v4wrap(r.text||'',-360,15,700,44);g.restore();
+    g.fillStyle='#5a6474';g.font=`600 30px InterE, Inter, sans-serif`;g.fillText(r.author||'',-360,y+105);g.restore()});};
+/* ---- chat : conversation ---- */
+VIS.chat=(l,v)=>{const ms=(v.msgs||[]).slice(0,4),n=ms.length,y0=-(n*160-20)/2;
+  v4title(v.title||'La conversation',y0-96);
+  ms.forEach((m,i)=>{const k=V4K(l,.18+i*.3,.5),y=y0+i*160;if(k<=0)return;const me=m.me!==false;
+    g.save();g.globalAlpha=Math.min(1,k*1.5);g.translate((1-outC(k))*(me?260:-260),0);
+    const w=Math.min(560,120+g.measureText(m.text||'').width*.9);const x=me?260-w:-260;
+    g.shadowColor=rgbaS(me?C4.pos:C4.neu,.25);g.shadowBlur=22;g.shadowOffsetY=10;
+    g.fillStyle=me?C4.pos:C4.neu;rr(x,y-50,w,100,28);g.fill();shadow(false);
+    g.fillStyle='#fff';g.font=`600 34px InterE, Inter, sans-serif`;g.textAlign=me?'right':'left';g.textBaseline='middle';
+    g.fillText(m.text||'',me?x+w-36:x+36,y);g.restore()});};
+/* ---- notifications : pile qui tombe ---- */
+VIS.notifications=(l,v)=>{const ns=(v.items||[]).slice(0,4),n=ns.length,y0=-(n*170-40)/2;
+  v4title(v.title||'Sur ton telephone',y0-96);
+  ns.forEach((m,i)=>{const k=V4K(l,.15+i*.24,.55),y=y0+i*170;if(k<=0)return;g.save();g.globalAlpha=Math.min(1,k*1.5);
+    g.translate(0,(1-outB(k,1.3))*-420);v4card(-370,y-64,740,128,30,C4.pos,k);
+    g.save();g.translate(-290,y);g.fillStyle=C4.pos;circ(0,0,38);g.fill();g.scale(.14,.14);icon(m.icon||'bell',null);g.restore();
+    g.fillStyle='#0B121F';g.font=`600 34px InterE, Inter, sans-serif`;g.textAlign='left';g.textBaseline='middle';
+    g.save();g.beginPath();rr(-230,y-50,560,100,12);g.clip();v4wrap(m.text||'',-230,y-14,540,42);g.restore();g.restore()});};
+/* ---- phone : smartphone + fil ---- */
+VIS.phone=(l,v)=>{const ms=(v.msgs||[]).slice(0,3);const k=V4K(l,.1,.55);
+  g.save();g.globalAlpha=Math.min(1,k*1.4);g.translate((1-outB(k,1.4))*(1-outC(k))*-300,(1-outC(k))*-80);
+  g.shadowColor=rgbaS(BLUE,.35);g.shadowBlur=50;g.shadowOffsetY=24;g.fillStyle='#0B121F';rr(-190,-560,380,1120,64);g.fill();shadow(false);
+  g.fillStyle='#fff';rr(-165,-530,330,1060,48);g.fill();
+  g.fillStyle='#0B121F';rr(-70,-505,140,18,9);g.fill();
+  g.fillStyle='#12B5A4';rr(-150,-470,300,110,20);g.fill();
+  g.fillStyle='#fff';g.font=`800 36px InterE, Inter, sans-serif`;g.textAlign='center';g.textBaseline='middle';g.fillText(v.head||'Le Cortex Business',0,-415);
+  g.restore();
+  ms.forEach((m,i)=>{const fk=V4K(l,.4+i*.3,.5);if(fk<=0)return;const me=m.me!==false;g.save();g.globalAlpha=Math.min(1,fk*1.4);
+    const w=Math.min(280,90+g.measureText(m.text||'').width*.62);const x=me?120-w:-120;
+    g.translate((1-outC(fk))*(me?60:-60),0);
+    g.fillStyle=me?C4.pos:C4.neu;rr(x,-320+i*230,w,150,22);g.fill();
+    g.fillStyle='#fff';g.font=`600 27px InterE, Inter, sans-serif`;g.textAlign=me?'right':'left';g.textBaseline='middle';
+    g.fillText(m.text||'',me?x+w-20:x+20,-320+i*230+45);g.restore()});};
+/* ---- profile2 : profil + stats ---- */
+VIS.profile2=(l,v)=>{const st=(v.stats||[]).slice(0,3),k=V4K(l,.1,.5);
+  g.save();g.globalAlpha=Math.min(1,k*1.4);g.translate(0,(1-outC(k))*-140);
+  v4card(-390,-540,780,560,40,C4.pos,k);
+  g.fillStyle=C4.pos;circ(0,-360,110*outB(k,1.6));g.fill();
+  g.fillStyle='#fff';g.font=`800 90px InterE, Inter, sans-serif`;g.textAlign='center';g.textBaseline='middle';
+  g.fillText((v.name||'CB').split(' ').map(w=>w[0]||'').join('').slice(0,2).toUpperCase(),0,-356);
+  g.fillStyle='#0B121F';g.font=`800 52px InterE, Inter, sans-serif`;g.fillText(v.name||'',0,-180);
+  g.fillStyle='#5a6474';g.font=`600 34px InterE, Inter, sans-serif`;g.fillText(v.handle||'',0,-120);g.restore();
+  st.forEach((s,i)=>{const fk=V4K(l,.35+i*.16,.5);if(fk<=0)return;const x=(i-(st.length-1)/2)*250;
+    g.save();g.globalAlpha=Math.min(1,fk*1.4);g.translate(x,(1-outC(fk))*90);
+    g.fillStyle=C4.pos;g.font=`800 62px InterE, Inter, sans-serif`;g.textAlign='center';g.textBaseline='middle';
+    g.fillText(v4num(s.value,fk),0,120);g.fillStyle='#5a6474';g.font=`600 30px InterE, Inter, sans-serif`;g.fillText(s.label||'',0,190);g.restore()});};
+/* ---- testimonial : grande citation ---- */
+VIS.testimonial=(l,v)=>{const k=V4K(l,.1,.5);
+  g.save();g.globalAlpha=Math.min(1,k*1.3);v4card(-420,-460,840,700,44,C4.hi,k);g.restore();
+  g.save();g.globalAlpha=clamp((k-.15)/.4);g.fillStyle=C4.hi;g.font=`800 200px InterE, Inter, sans-serif`;g.textAlign='left';g.textBaseline='alphabetic';
+  g.fillText('\u201C',-370,-260);g.restore();
+  g.save();g.globalAlpha=clamp((k-.3)/.5);g.fillStyle='#0B121F';g.textAlign='left';g.textBaseline='middle';
+  const endY=v4wrap(v.text||'',-330,-120,660,54);
+  g.fillStyle=C4.hi;g.font=`700 34px InterE, Inter, sans-serif`;g.fillText(v.author||'',-330,Math.max(endY+70,160));g.restore();
+  if(DYN&&k>=1){g.save();g.globalAlpha=.15;g.strokeStyle=C4.hi;g.lineWidth=6;circ(310,-360,40+Math.sin(l*2)*8);g.stroke();g.restore()}};
+/* ---- swot : 4 cadrans ---- */
+VIS.swot=(l,v)=>{const q=[['Forces',v.s||[],C4.pos],['Faiblesses',v.w||[],C4.neg],['Opportunites',v.o||[],C4.hi],['Risques',v.t||[],C4.neu]];
+  v4title(v.title||'Bilan',-620);
+  q.forEach((qq,i)=>{const k=V4K(l,.1+i*.16,.5),x=i%2?10:-410,y=i<2?10:-410;if(k<=0)return;
+    g.save();g.globalAlpha=Math.min(1,k*1.4);g.translate(x+(1-outC(k))*(i%2?120:-120),(1-outC(k))*(i<2?90:-90));
+    v4card(0,0,400,400,30,qq[2],k);
+    g.fillStyle=qq[2];g.font=`800 36px InterE, Inter, sans-serif`;g.textAlign='left';g.textBaseline='middle';g.fillText(qq[0],36,58);
+    qq[1].slice(0,2).forEach((t,j)=>{const fk=clamp((k-.3-j*.15)/.4);g.globalAlpha=Math.min(1,fk*1.4);
+      g.fillStyle='#0B121F';g.font=`600 28px InterE, Inter, sans-serif`;
+      g.save();g.beginPath();rr(30,100+j*140,340,120,10);g.clip();v4wrap(t,36,130+j*140,320,36);g.restore()});g.restore()});};
+/* ---- proscons : 2 colonnes ---- */
+VIS.proscons=(l,v)=>{const pr=(v.pros||[]).slice(0,3),co=(v.cons||[]).slice(0,3);v4title(v.title||'Le match',-620);
+  const col=(items,x,ok,colr,delay)=>{items.forEach((t,i)=>{const k=V4K(l,delay+i*.2,.5);if(k<=0)return;
+    g.save();g.globalAlpha=Math.min(1,k*1.5);g.translate(x+(1-outC(k))*(x<0?-140:140),0);
+    v4card(-280,-190+i*200,560,170,28,colr,k);v4mark(x<0?-220:220,-105+i*200,ok,k);
+    g.fillStyle='#0B121F';g.font=`600 32px InterE, Inter, sans-serif`;g.textAlign='center';g.textBaseline='middle';
+    g.save();g.beginPath();rr(-250,-165,500,120,10);g.clip();v4wrap(t,0,-135,470,40);g.restore();g.restore()})};
+  col(pr,-270,true,C4.pos,.15);col(co,270,false,C4.neg,.3);};
+/* ================= V4 part3 : graphiques ================= */
+const v4ax=(y,col='#c9ced8')=>{g.strokeStyle=col;g.lineWidth=3;g.lineCap='round';g.beginPath();g.moveTo(-380,y);g.lineTo(380,y);g.stroke()};
+const v4lbl=(t,x,y,col='#5a6474',sz=28)=>{g.fillStyle=col;g.font=`600 ${sz}px InterE, Inter, sans-serif`;g.textAlign='center';g.textBaseline='middle';g.fillText(t,x,y)};
+/* ---- bars_h : barres horizontales ---- */
+VIS.bars_h=(l,v)=>{const it=(v.items||[]).slice(0,5),max=Math.max(...it.map(x=>Number(x.value)||0),1),n=it.length,y0=-(n*140-30)/2;
+  v4title(v.title||'Le classement',y0-92);
+  it.forEach((r,i)=>{const k=V4K(l,.15+i*.18,.55);if(k<=0)return;const y=y0+i*140;
+    g.save();g.globalAlpha=Math.min(1,k*1.4);
+    g.fillStyle=rgbaS(C4.neu,.12);rr(-360,y-38,720,76,20);g.fill();
+    const w=660*(Number(r.value)||0)/max*outC(k);const col=i===0?C4.hi:C4.pos;
+    g.fillStyle=col;rr(-360,y-38,Math.max(w,20),76,20);g.fill();
+    g.fillStyle='#fff';g.font=`800 34px InterE, Inter, sans-serif`;g.textAlign='left';g.textBaseline='middle';
+    g.save();g.beginPath();rr(-360,y-38,Math.max(w,20),76,20);g.clip();g.fillText(r.label||'',-330,y);g.restore();
+    g.fillStyle='#0B121F';g.font=`800 34px InterE, Inter, sans-serif`;g.textAlign='right';g.fillText(fmt((Number(r.value)||0)*outC(k)),360,y);
+    g.restore()});};
+/* ---- bars_group : barres groupees ---- */
+VIS.bars_group=(l,v)=>{const gs=(v.groups||[]).slice(0,4);v4title(v.title||'La comparaison',-560);
+  v4ax(300);const max=Math.max(...gs.flatMap(gp=>(gp.values||[]).map(Number)),1);
+  gs.forEach((gp,i)=>{const k=V4K(l,.15+i*.2,.55);if(k<=0)return;const cx=-270+i*180,vs=(gp.values||[]).slice(0,3);
+    vs.forEach((n,j)=>{const fk=clamp((k-.15-j*.12)/.4),h=(Number(n)/max)*380*fk;if(h<=0)return;
+      g.fillStyle=[C4.pos,C4.hi,C4.neu][j];rr(cx-52+j*38,300-h,30,h,8);g.fill()});
+    g.globalAlpha=Math.min(1,k*1.4);v4lbl(gp.label||'',cx,352,'#0B121F',30);g.globalAlpha=1;});
+  if(v.legend)v4lbl(v.legend,0,430,C4.mut,26);};
+/* ---- bars_stack : barres empilees ---- */
+VIS.bars_stack=(l,v)=>{const gs=(v.groups||[]).slice(0,4);v4title(v.title||'La repartition',-560);
+  v4ax(300);const max=Math.max(...gs.map(gp=>(gp.values||[]).reduce((a,b)=>a+(Number(b)||0),0)),1);
+  gs.forEach((gp,i)=>{const k=V4K(l,.15+i*.2,.55);if(k<=0)return;const cx=-270+i*180;let y=300;
+    (gp.values||[]).slice(0,3).forEach((n,j)=>{const fk=clamp((k-.15-j*.12)/.4),h=((Number(n)||0)/max)*380*fk;
+      if(h<=0)return;y-=h;g.fillStyle=[C4.pos,C4.hi,C4.neu][j];rr(cx-55,y,110,h,8);g.fill()});
+    g.globalAlpha=Math.min(1,k*1.4);v4lbl(gp.label||'',cx,352,'#0B121F',30);g.globalAlpha=1;});};
+/* ---- line : courbe ---- */
+VIS.line=(l,v)=>{const d=(v.data||[]).map(Number).filter(x=>!isNaN(x)).slice(0,6),max=Math.max(...d,1),min=Math.min(...d,0);v4title(v.title||'La progression',-560);
+  v4ax(360);const k=V4K(l,.2,1.1);
+  g.save();g.beginPath();rr(-380,-380,760,740,20);g.clip();
+  if(d.length<2){g.restore();if(v.label)v4lbl(v.label,0,430,'#0B121F',32);return}
+  const pt=i=>[-330+i*(660/Math.max(d.length-1,1)),320-((d[i]-min)/(max-min||1))*600];
+  g.strokeStyle=rgbaS(C4.pos,.15);g.lineWidth=3;g.beginPath();pt(0);d.forEach((n,i)=>{if(i){const p=pt(i);g.lineTo(p[0],p[1])}});g.lineTo(330,360);g.lineTo(-330,360);g.closePath();g.fillStyle=rgbaS(C4.pos,.15);g.fill();
+  g.strokeStyle=C4.pos;g.lineWidth=10;g.lineCap=g.lineJoin='round';
+  const pts=d.map((n,i)=>pt(i));partial(pts,clamp(k*1.1));g.stroke();
+  d.forEach((n,i)=>{const fk=clamp((k-i/(d.length-1))/.2);if(fk<=0)return;const p=pt(i);
+    g.fillStyle='#fff';circ(p[0],p[1],16*outB(fk,1.8));g.fill();g.strokeStyle=C4.pos;g.lineWidth=6;g.stroke();
+    if(i===d.length-1){g.fillStyle=C4.pos;g.font=`800 40px InterE, Inter, sans-serif`;g.textAlign='center';g.fillText(fmt(n*outC(k)),p[0],p[1]-46)}});
+  g.restore();if(v.label)v4lbl(v.label,0,430,'#0B121F',32);};
+/* ---- line_multi : plusieurs courbes ---- */
+VIS.line_multi=(l,v)=>{const ss=(v.series||[]).slice(0,3);v4title(v.title||'Les courbes',-560);v4ax(360);
+  const all=ss.flatMap(s=>(s.data||[]).map(Number)),max=Math.max(...all,1),min=Math.min(...all,0);
+  ss.forEach((s,si)=>{const d=((s.data||[]).map(Number)).slice(0,6);if(d.length<2)return;const k=V4K(l,.15+si*.25,1.1),col=[C4.pos,C4.hi,C4.neu][si];
+    g.save();g.beginPath();rr(-380,-380,760,740,20);g.clip();
+    g.strokeStyle=col;g.lineWidth=8;g.lineCap=g.lineJoin='round';g.beginPath();
+    const nf=clamp(k*1.15),npts=1+ (d.length-1)*nf;
+    d.forEach((n,i)=>{if(i>npts)return;const x=-330+i*(660/Math.max(d.length-1,1)),y=320-((n-min)/(max-min||1))*600;g[i?'lineTo':'moveTo'](x,y)});g.stroke();
+    if(nf>=1){const p=[-330+(d.length-1)*(660/Math.max(d.length-1,1)),320-((d[d.length-1]-min)/(max-min||1))*600];
+      g.fillStyle=col;circ(p[0],p[1],13);g.fill()}
+    g.restore();
+    v4lbl(s.label||'',-260+si*260,430,col,28);});};
+/* ---- area : aire sous courbe ---- */
+VIS.area=(l,v)=>{const d=(v.data||[]).map(Number).filter(x=>!isNaN(x)).slice(0,6),max=Math.max(...d,1),min=Math.min(...d,0);v4title(v.title||'Le volume',-560);
+  v4ax(360);const k=V4K(l,.2,1.1);
+  g.save();g.beginPath();rr(-380,-380,760,740,20);g.clip();
+  if(d.length<2){g.restore();if(v.label)v4lbl(v.label,0,430,'#0B121F',32);return}
+  const pt=i=>[-330+i*(660/Math.max(d.length-1,1)),320-((d[i]-min)/(max-min||1))*600];
+  g.beginPath();g.moveTo(-330,360);d.forEach((n,i)=>{const p=pt(i);g.lineTo(p[0],p[1])});g.lineTo(330,360);g.closePath();
+  const gr=vgrad(0,-360,0,360,rgbaS(C4.hi,.45),rgbaS(C4.hi,.04));g.fillStyle=gr;g.fill();
+  g.strokeStyle=C4.hi;g.lineWidth=9;g.lineCap=g.lineJoin='round';g.beginPath();
+  d.forEach((n,i)=>{if(i/(d.length-1)>k)return;const p=pt(i);g[i?'lineTo':'moveTo'](p[0],p[1])});g.stroke();
+  g.restore();if(v.label)v4lbl(v.label,0,430,'#0B121F',32);};
+/* ---- pie : camembert ---- */
+VIS.pie=(l,v)=>{const ss=(v.slices||[]).slice(0,4),tot=ss.reduce((a,b)=>a+(Number(b.value)||0),0)||1;
+  const k=V4K(l,.15,1.0);let a0=-Math.PI/2;const R=270;
+  g.save();g.translate(0,-40);g.shadowColor=rgbaS(BLUE,.25);g.shadowBlur=40;g.shadowOffsetY=18;
+  ss.forEach((s,i)=>{const fk=clamp((k-i*.12)/.4);if(fk<=0)return;const a1=a0+(Number(s.value)||0)/tot*Math.PI*2*fk;
+    g.beginPath();g.moveTo(0,0);g.arc(0,0,R,a0,a1);g.closePath();g.fillStyle=[C4.pos,C4.hi,C4.neu,C4.neg][i];g.fill();a0=a0+(Number(s.value)||0)/tot*Math.PI*2});
+  shadow(false);g.restore();
+  ss.forEach((s,i)=>{const fk=V4K(l,.4+i*.15,.4);g.globalAlpha=clamp(fk);
+    v4lbl((s.label||'')+' '+fmt1((Number(s.value)||0)/tot*100)+'%',0,320+i*54,[C4.pos,C4.hi,C4.neu,C4.neg][i],32);g.globalAlpha=1;});};
+/* ---- donut : anneau ---- */
+VIS.donut=(l,v)=>{const ss=(v.slices||[]).slice(0,4),tot=ss.reduce((a,b)=>a+(Number(b.value)||0),0)||1;
+  const k=V4K(l,.15,1.0);let a0=-Math.PI/2;
+  g.save();g.translate(0,-40);g.lineCap='butt';
+  ss.forEach((s,i)=>{const fk=clamp((k-i*.12)/.4);if(fk<=0)return;const a1=a0+(Number(s.value)||0)/tot*Math.PI*2*fk;
+    g.beginPath();g.arc(0,0,220,a0,a1);g.strokeStyle=[C4.pos,C4.hi,C4.neu,C4.neg][i];g.lineWidth=76;g.stroke();
+    a0=a0+(Number(s.value)||0)/tot*Math.PI*2});g.restore();
+  if(v.center!=null){const kc=V4K(l,.5,.5);g.fillStyle='#0B121F';g.font=`800 92px InterE, Inter, sans-serif`;g.textAlign='center';g.textBaseline='middle';
+    const _ct=v4num(v.center,kc);g.font=`800 ${v4fit(_ct,92,380,6)}px InterE, Inter, sans-serif`;g.fillText(_ct,0,-40);g.fillStyle='#5a6474';g.font=`600 32px InterE, Inter, sans-serif`;g.fillText(v.centerLabel||'',0,40)}
+  ss.forEach((s,i)=>{const fk=V4K(l,.4+i*.15,.4);g.globalAlpha=clamp(fk);
+    v4lbl((s.label||'')+' '+fmt1((Number(s.value)||0)/tot*100)+'%',0,320+i*54,[C4.pos,C4.hi,C4.neu,C4.neg][i],32);g.globalAlpha=1;});};
+/* ---- gauge : jauge demi-cercle ---- */
+VIS.gauge=(l,v)=>{const n=Math.max(0,Math.min(100,Number(v.value)||0)),k=V4K(l,.15,1.0);
+  v4title(v.title||'Ton score',-420);
+  g.save();g.translate(0,-40);g.lineWidth=70;g.lineCap='round';
+  g.strokeStyle='rgba(34,52,88,.14)';g.beginPath();g.arc(0,0,240,Math.PI,2*Math.PI);g.stroke();
+  g.strokeStyle=C4.pos;g.beginPath();g.arc(0,0,240,Math.PI,Math.PI+Math.PI*clamp(k)*n/100);g.stroke();
+  const a=Math.PI+Math.PI*clamp(k)*n/100;
+  g.fillStyle=C4.pos;circ(Math.cos(a)*240,Math.sin(a)*240,26*outB(clamp(k*1.2),1.8));g.fill();g.restore();
+  g.fillStyle='#0B121F';g.textAlign='center';g.textBaseline='middle';
+  const _gt=fmt(n*outC(k));g.font=`800 ${v4fit(_gt,130,500,8)}px InterE, Inter, sans-serif`;g.fillText(_gt,0,60);
+  if(v.label)v4lbl(v.label,0,170,'#5a6474',34);};
+/* ---- radial : cercles concentriques ---- */
+VIS.radial=(l,v)=>{const n=Math.max(0,Math.min(100,Number(v.value)||0)),k=V4K(l,.15,1.0);
+  v4title(v.title||'Ou tu en es',-420);
+  g.save();g.translate(0,-40);
+  g.strokeStyle='rgba(34,52,88,.12)';g.lineWidth=54;circ(0,0,240);g.stroke();
+  g.strokeStyle=C4.pos;g.lineWidth=54;g.lineCap='round';
+  g.beginPath();g.arc(0,0,240,-Math.PI/2,-Math.PI/2+Math.PI*2*clamp(k)*n/100);g.stroke();g.restore();
+  g.fillStyle='#0B121F';g.textAlign='center';g.textBaseline='middle';
+  const _rt=fmt(n*outC(k))+'%';g.font=`800 ${v4fit(_rt,130,500,8)}px InterE, Inter, sans-serif`;g.fillText(_rt,0,-40);
+  if(v.label)v4lbl(v.label,0,240,'#5a6474',34);};
+/* ---- radar : toile ---- */
+VIS.radar=(l,v)=>{const ax=(v.axes||[]).slice(0,6),n=ax.length;if(n<3)return;const R=300,cy=-40;
+  v4title(v.title||'Ton profil',-560);
+  const k=V4K(l,.15,1.0),pt=(i,f)=>{const a=-Math.PI/2+i*Math.PI*2/n;return[Math.cos(a)*R*f, cy+Math.sin(a)*R*f]};
+  for(let ring=1;ring<=4;ring++){g.strokeStyle='rgba(34,52,88,.14)';g.lineWidth=2;g.beginPath();
+    for(let i=0;i<=n;i++){const p=pt(i%n,ring/4);g[i?'lineTo':'moveTo'](p[0],p[1])}g.stroke()}
+  for(let i=0;i<n;i++){const p=pt(i,1);g.strokeStyle='rgba(34,52,88,.14)';g.beginPath();g.moveTo(0,cy);g.lineTo(p[0],p[1]);g.stroke()}
+  g.beginPath();for(let i=0;i<=n;i++){const f=(Number(ax[i%n].value)||0)/100*clamp(k);const p=pt(i%n,Math.max(f,.02));g[i?'lineTo':'moveTo'](p[0],p[1])}
+  g.closePath();g.fillStyle=rgbaS(C4.pos,.25);g.fill();g.strokeStyle=C4.pos;g.lineWidth=7;g.lineJoin='round';g.stroke();
+  ax.forEach((a,i)=>{const fk=clamp((k-.3-i*.08)/.4);if(fk<=0)return;const p=pt(i,1.22);
+    g.globalAlpha=clamp(fk);v4lbl(a.label||'',p[0],p[1],'#0B121F',28);g.globalAlpha=1});};
+/* ---- scatter : nuage de points ---- */
+VIS.scatter=(l,v)=>{const ps=(v.points||[]).slice(0,8).map(Number).filter(x=>!isNaN(x));v4title(v.title||'Les donnees',-560);
+  v4ax(360);g.strokeStyle='#c9ced8';g.beginPath();g.moveTo(0,-400);g.lineTo(0,360);g.stroke();
+  const max=Math.max(...ps,1),k=V4K(l,.15,1.0);
+  ps.forEach((n,i)=>{const fk=clamp((k-.1-i*.08)/.4);if(fk<=0)return;
+    const x=-320+i*(640/Math.max(ps.length-1,1)),y=300-((Number(n)||0)/max)*600;
+    g.save();g.globalAlpha=Math.min(1,fk*1.4);g.fillStyle=i===ps.length-1?C4.hi:C4.pos;
+    circ(x,y,(18+(n/max*16))*outB(fk,1.8));g.fill();g.restore()});
+  if(v.label)v4lbl(v.label,0,430,'#0B121F',32);};
+/* ---- bubble : bulles ---- */
+VIS.bubble=(l,v)=>{const bs=(v.bubbles||[]).slice(0,5);v4title(v.title||'Le poids de chaque poste',-560);
+  const tot=bs.reduce((a,b)=>a+(Number(b.value)||0),0)||1;
+  const pos=[[-180,-160],[120,-240],[210,60],[-160,160],[60,240]];
+  bs.forEach((b,i)=>{const k=V4K(l,.12+i*.16,.6);if(k<=0)return;const f=(Number(b.value)||0)/tot,r=(90+f*180)*outB(k,1.5),p=pos[i]||[0,0];
+    g.save();g.globalAlpha=Math.min(1,k*1.3);g.translate(p[0]+Math.sin(l*1.2+i*2)*6,p[1]);
+    g.shadowColor=rgbaS([C4.pos,C4.hi,C4.neu,C4.neg,C4.pos][i],.3);g.shadowBlur=30;g.shadowOffsetY=14;
+    g.fillStyle=rgbaS([C4.pos,C4.hi,C4.neu,C4.neg,C4.pos][i],.85);circ(0,0,r);g.fill();shadow(false);
+    g.fillStyle='#fff';g.font=`800 ${r>120?44:30}px InterE, Inter, sans-serif`;g.textAlign='center';g.textBaseline='middle';
+    g.fillText(fmt1(f*100)+'%',0,0);
+    if(r>110){g.fillStyle='#fff';g.font=`600 28px InterE, Inter, sans-serif`;g.fillText(b.label||'',0,44)}
+    g.restore()});};
+/* ---- waterfall : cascade ---- */
+VIS.waterfall=(l,v)=>{const it=(v.items||[]).slice(0,5);v4title(v.title||'D ou vient le resultat',-560);
+  const max=Math.max(...it.map(x=>Math.abs(Number(x.value)||0)),1);
+  let acc=0;v4ax(340);
+  it.forEach((r,i)=>{const k=V4K(l,.15+i*.18,.5);if(k<=0)return;const n=Number(r.value)||0,cx=-300+i*150;
+    const h=Math.abs(n)/max*520*outC(k),neg=n<0;const y0=neg?acc:acc- Math.abs(n)/max*520;
+    g.fillStyle=neg?C4.neg:(i===it.length-1?C4.hi:C4.pos);
+    rr(cx-55,y0+340,110,h,10);g.fill();
+    acc+=neg?-Math.abs(n)/max*520:Math.abs(n)/max*520;
+    g.globalAlpha=Math.min(1,k*1.4);v4lbl(r.label||'',cx,400,'#0B121F',26);g.globalAlpha=1;});};
+/* ---- funnel : entonnoir ---- */
+VIS.funnel=(l,v)=>{const st=(v.steps||[]).slice(0,4),n=st.length;v4title(v.title||'Le parcours',-560);
+  const max=Math.max(...st.map(s=>Number(s.value)||0),1);
+  st.forEach((s,i)=>{const k=V4K(l,.15+i*.22,.55);if(k<=0)return;
+    const y=-330+i*210,w0=760*(1-i*.18),w1=760*(1-(i+1)*.18);
+    g.save();g.globalAlpha=Math.min(1,k*1.4);
+    g.fillStyle=[C4.pos,C4.hi,C4.neu,C4.neg][i];
+    g.beginPath();g.moveTo(-w0/2*outC(k),y);g.lineTo(w0/2*outC(k),y);g.lineTo(w1/2,y+180);g.lineTo(-w1/2,y+180);g.closePath();g.fill();
+    g.fillStyle='#fff';g.font=`800 36px InterE, Inter, sans-serif`;g.textAlign='center';g.textBaseline='middle';
+    g.fillText(s.label||'',0,y+70);
+    if(s.value!=null)g.fillText(fmt((Number(s.value)||0)*outC(k)),0,y+115);g.restore()});};
+/* ---- pyramid : pyramide ---- */
+VIS.pyramid=(l,v)=>{const st=(v.steps||[]).slice(0,4),n=st.length;v4title(v.title||'La pyramide',-560);
+  st.forEach((s,i)=>{const k=V4K(l,.15+i*.2,.55);if(k<=0)return;const lvl=n-1-i;
+    const y=-330+lvl*200,w=200+lvl*190;
+    g.save();g.globalAlpha=Math.min(1,k*1.4);g.translate((1-outC(k))*(i%2?160:-160),0);
+    g.fillStyle=[C4.hi,C4.pos,C4.neu,C4.neg][lvl%4];
+    g.beginPath();g.moveTo(0,y);g.lineTo(w/2,y+180);g.lineTo(-w/2,y+180);g.closePath();g.fill();
+    g.fillStyle='#fff';g.font=`800 34px InterE, Inter, sans-serif`;g.textAlign='center';g.textBaseline='middle';
+    g.fillText(s.label||'',0,y+110);g.restore()});};
+/* ---- venn : 2 cercles qui se rejoignent ---- */
+VIS.venn=(l,v)=>{v4title(v.title||'La combinaison',-460);
+  const k=V4K(l,.2,1.0),sep=430-(430-240)*outC(k);
+  g.save();g.translate(0,-40);
+  [[-sep,C4.pos],[sep,C4.hi]].forEach((c,i)=>{const fk=clamp((k-i*.15)/.5);if(fk<=0)return;
+    g.save();g.globalAlpha=Math.min(.8,fk);g.fillStyle=rgbaS(c[1],.5);circ(c[0],0,250*outB(fk,1.4));g.fill();g.restore()});
+  g.restore();
+  const lbl=(t,x,y,fk)=>{if(fk<=0)return;g.globalAlpha=clamp(fk);g.fillStyle='#0B121F';g.font=`800 36px InterE, Inter, sans-serif`;
+    g.textAlign='center';g.textBaseline='middle';g.fillText(t,x,y-40);g.globalAlpha=1};
+  lbl(v.a||'',-sep,-40,V4K(l,.45,.4));
+  lbl(v.b||'',sep,-40,V4K(l,.55,.4));
+  if(v.c)lbl(v.c,0,-40,V4K(l,.75,.4));};
+/* ---- cycle : roue d etapes ---- */
+VIS.cycle=(l,v)=>{const st=(v.steps||[]).slice(0,4),n=st.length;if(!n)return;
+  v4title(v.title||'Le cercle vertueux',-560);const R=280,k=V4K(l,.2,.8);
+  g.save();g.translate(0,-60);g.rotate(DYN?l*.25:0);
+  g.strokeStyle=rgbaS(C4.neu,.25);g.lineWidth=8;g.setLineDash([14,18]);circ(0,0,R);g.stroke();g.setLineDash([]);g.restore();
+  st.forEach((s,i)=>{const a=-Math.PI/2+i*Math.PI*2/n,x=Math.cos(a)*R,y=-60+Math.sin(a)*R;
+    const k2=V4K(l,.25+i*.18,.5);if(k2<=0)return;
+    g.save();g.globalAlpha=Math.min(1,k2*1.5);g.translate(x,y);
+    g.fillStyle=[C4.pos,C4.hi,C4.neu,C4.neg][i%4];circ(0,0,64*outB(k2,1.7));g.fill();
+    g.fillStyle='#fff';g.font=`800 40px InterE, Inter, sans-serif`;g.textAlign='center';g.textBaseline='middle';g.fillText(String(i+1),0,2);g.restore();
+    if(s.label){g.globalAlpha=clamp((k2-.2)/.4);v4lbl(s.label,Math.cos(a)*(R+110),y,'#0B121F',28);g.globalAlpha=1}});};
+/* ---- heatmap : grille d intensite ---- */
+VIS.heatmap=(l,v)=>{const rows=(v.rows||[]).slice(0,4);v4title(v.title||'Les moments forts',-560);
+  const max=Math.max(...rows.flatMap(r=>(r.cells||[]).map(Number)),1);
+  const cw=Math.min(150,(680/Math.max(rows[0]?(rows[0].cells||[]).length:1,1)));
+  rows.forEach((r,i)=>{const k=V4K(l,.12+i*.14,.5);if(k<=0)return;
+    (r.cells||[]).slice(0,6).forEach((n,j)=>{const fk=clamp((k-.1-j*.06)/.4);if(fk<=0)return;const f=(Number(n)||0)/max;
+      g.save();g.globalAlpha=Math.min(1,fk*1.4);
+      g.fillStyle=rgbaS(f>.6?C4.pos:(f>.3?C4.hi:C4.neu),.15+f*.75);
+      rr(-340+j*cw,-380+i*190,cw-12,170,18);g.fill();
+      if(f>.25){g.fillStyle='#fff';g.font=`800 30px InterE, Inter, sans-serif`;g.textAlign='center';g.textBaseline='middle';
+        g.fillText(fmt1(f*10),-340+j*cw/2-6,-380+i*190+85)}
+      g.restore()});
+    g.save();g.globalAlpha=Math.min(1,k*1.4);g.fillStyle='#0B121F';g.font=`600 26px InterE, Inter, sans-serif`;
+    g.textAlign='right';g.textBaseline='middle';g.fillText(r.label||'',-352,-380+i*190+85);g.restore();});};
+/* ---- sparkline_kpi : grand chiffre + mini courbe ---- */
+VIS.sparkline_kpi=(l,v)=>{const d=(v.data||[]).map(Number).filter(x=>!isNaN(x)).slice(0,8),k=V4K(l,.1,.5);
+  g.save();g.globalAlpha=Math.min(1,k*1.4);g.translate((1-outC(k))*-160,0);
+  v4card(-400,-320,800,640,40,C4.pos,k);g.restore();
+  g.fillStyle='#0B121F';g.font=`600 34px InterE, Inter, sans-serif`;g.textAlign='left';g.textBaseline='middle';
+  g.globalAlpha=clamp((k-.1)/.4);g.fillText(v.label||'',-330,-220);g.globalAlpha=1;
+  const val=Number(v.value);if(!isNaN(val)){g.fillStyle=C4.pos;g.font=`800 120px InterE, Inter, sans-serif`;g.textAlign='left';
+    g.fillText(v4num(v.value,clamp((k-.2)/.4))+(v.suffix||''),-330,-80)}
+  if(d.length>1){const max=Math.max(...d),min=Math.min(...d),kk=V4K(l,.45,.8);
+    g.save();g.beginPath();rr(-340,40,680,240,16);g.clip();
+    g.strokeStyle=C4.hi;g.lineWidth=8;g.lineCap=g.lineJoin='round';g.beginPath();
+    d.forEach((n,i)=>{const x=-320+i*(640/(d.length-1)),y=260-((n-min)/(max-min||1))*200;
+      if(i/(d.length-1)<=kk*1.02)g[i?'lineTo':'moveTo'](x,y)});g.stroke();g.restore()}};
 
 if(FX){
   const iconPool=[FX.make(560,560),FX.make(560,560)],textFace=FX.make(1080,420),groupFace=[FX.make(1080,1300)];
@@ -1051,8 +1572,8 @@ if(FX){
     g.globalAlpha=.4;for(let x=-12;x<=12;x++){g.beginPath();g.moveTo(540+x*55,hz);g.lineTo(540+x*300,H);g.stroke()}g.globalAlpha=1;
     const fade=g.createLinearGradient(0,hz-60,0,hz+260);fade.addColorStop(0,'rgba(254,254,254,1)');fade.addColorStop(1,'rgba(254,254,254,0)');g.fillStyle=fade;g.fillRect(0,hz-60,W,320);
     decor(i,l)})}
-  function cam(i,l){const s=CFG.scenes[i],u=clamp(l/s.dur),k=i%2?1:-1,kick=Math.exp(-l*6.5);
-    return{s:1+.075*u+.12*kick,ry:k*(.11*Math.sin(l*.9)-.09*kick),rx:.05*Math.sin(l*.7+i)+.05*kick,rz:Math.sin(l*72)*.007*Math.exp(-l*8)+k*.025*kick}}
+  function cam(i,l){const s=CFG.scenes[i],u=clamp(l/s.dur),k=i%2?1:-1,CM=(CFG.camera==null?.6:CFG.camera),kick=Math.exp(-l*6.5)*clamp(l/.14);
+    return CM<=0?{s:1,ry:0,rx:0,rz:0}:{s:1+CM*(.075*u+.12*kick),ry:k*CM*(.11*Math.sin(l*.9)-.09*kick),rx:CM*(.05*Math.sin(l*.7+i)+.05*kick),rz:CM*(Math.sin(l*72)*.007*Math.exp(-l*8)+k*.025*kick)}}
   const face=(src,c,o={})=>FX.slab(src,{cx:W/2,cy:H/2,s:c.s,rx:c.rx,ry:c.ry,rz:c.rz,depth:0,flat:true,...o});
   const renderBase=render;
   render=function(t){
@@ -1063,14 +1584,14 @@ if(FX){
     const s=CFG.scenes[i],l=Math.max(0,t-STARTS[i]),c=cam(i,l),kind=i>0?transOf(i):'none';
     paintBg(i,l,t);
     /* l'arriere-plan est plus loin : la parallaxe donne la profondeur */
-    face(BGc,c,{zpre:650,s:c.s*1.3*1.2,rx:c.rx*1.4,ry:c.ry*1.6});
+    face(BGc,c,{zpre:650,s:c.s*1.42,rx:c.rx*1.4,ry:c.ry*1.6});
     if(i>0&&l<TT&&['cube','door','flip','zoom','push'].includes(kind)){
       const p=clamp(l/TT),e=ease(p),pl=CFG.scenes[i-1].dur+l,pc=cam(i-1,pl);
       paint(FA,i-1,pl);paint(FB,i,l);
       const d=1-.1*Math.sin(p*Math.PI);
       if(kind==='cube'){const a=e*Math.PI/2;
-        face(FA,{...pc,s:pc.s*d},{zpre:-540,zpost:540,ry:-a,rx:0,rz:0});face(FB,{...c,s:c.s*d},{zpre:-540,zpost:540,ry:Math.PI/2-a,rx:0,rz:0})}
-      else if(kind==='flip'){if(e<.5)face(FA,{...pc,s:pc.s*d},{ry:e*Math.PI,rx:0});else face(FB,{...c,s:c.s*d},{ry:(e-1)*Math.PI,rx:0})}
+        face(FA,{...pc,s:pc.s*d},{zpre:-540,zpost:540,ry:-a,rx:0,rz:0});face(FB,{...c,s:c.s*d},{zpre:-540,zpost:540,ry:Math.PI/2-a,rx:0,rz:0,alpha:clamp(e*1.6)})}
+      else if(kind==='flip'){if(e<.5)face(FA,{...pc,s:pc.s*d},{ry:e*Math.PI,rx:0});else face(FB,{...c,s:c.s*d},{ry:(e-1)*Math.PI,rx:0,alpha:clamp((e-.5)*3.2)})}
       else if(kind==='door'){face(FB,{...c,s:c.s*(.92+.08*e)});FX.slab(FA,{cx:0,cy:H/2,px:0,py:H/2,s:pc.s,ry:e*1.3,rx:0,rz:0,depth:0,flat:true,alpha:1-e*.35})}
       else if(kind==='zoom'){face(FA,pc,{s:pc.s*(1+.7*e),alpha:1-clamp(e*1.6)});face(FB,c,{s:c.s*(.75+.25*e),alpha:clamp(e*1.5)})}
       else{face(FA,pc,{cy:H/2-e*H*1.05});face(FB,c,{cy:H/2+(1-e)*H*1.05})}
