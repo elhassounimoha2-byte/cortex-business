@@ -1,0 +1,186 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "camera": 0,
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "ton plan SEO,",
+     "size": "M"
+    },
+    {
+     "t": "90 jours.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "calendar-check"
+   },
+   "voix": "Un site bien référencé, ça se construit avec une méthode."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "ton plan d'action",
+     "size": "M"
+    },
+    {
+     "t": "90 jours.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "counter",
+    "from": 0,
+    "to": 90,
+    "label": "jours de plan d'action",
+    "icon": "flag"
+   },
+   "voix": "Quatre-vingt-dix jours pour installer ta visibilité, pas à pas."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "la méthode,",
+     "size": "M"
+    },
+    {
+     "t": "complète.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "La Search Console validée",
+     "Tes rapports lus simplement",
+     "Un plan écrit et daté"
+    ]
+   },
+   "voix": "Search Console validée, rapports compris, plan d'action écrit."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "chaque semaine,",
+     "size": "M"
+    },
+    {
+     "t": "un pas de plus.",
+     "size": "L",
+     "hl": "plus"
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "lightbulb",
+      "label": "Comprendre"
+     },
+     {
+      "icon": "pencil-simple",
+      "label": "Optimiser"
+     },
+     {
+      "icon": "chart-line-up",
+      "label": "Mesurer"
+     }
+    ]
+   },
+   "voix": "Tu comprends, tu optimises, tu mesures : chaque semaine."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "ta position",
+     "size": "M"
+    },
+    {
+     "t": "grimpe.",
+     "size": "L",
+     "hl": "grimpe"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "title": "Ta position",
+    "data": [
+     11,
+     9,
+     7,
+     5,
+     3
+    ]
+   },
+   "voix": "Et ta position sur Google grimpe, semaine après semaine."
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "pulse": true,
+   "layout": "bottom",
+   "rings": true,
+   "texts": [
+    {
+     "t": "on démarre",
+     "size": "M"
+    },
+    {
+     "t": "quand ?",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "target"
+   },
+   "voix": "Alors, on démarre ton plan ?"
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

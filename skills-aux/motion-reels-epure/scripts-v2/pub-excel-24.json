@@ -21,11 +21,11 @@
    "layout": "top",
    "texts": [
     {
-     "t": "mille lignes,",
+     "t": "des milliers de lignes,",
      "size": "M"
     },
     {
-     "t": "et le sens ?",
+     "t": "et après ?",
      "size": "XL",
      "hl": true
     }
@@ -34,7 +34,7 @@
     "kind": "icon",
     "name": "table"
    },
-   "voix": "Tes données dorment dans un fichier, sans jamais te répondre."
+   "voix": "Ton fichier contient tout, mais il ne te répond jamais."
   },
   {
    "type": "compose",
@@ -42,13 +42,13 @@
    "layout": "top",
    "texts": [
     {
-     "t": "des données,",
+     "t": "tu relis tout,",
      "size": "M"
     },
     {
-     "t": "pas de sens.",
-     "size": "XL",
-     "hl": true
+     "t": "sans comprendre.",
+     "size": "L",
+     "hl": "comprendre"
     }
    ],
    "visual": {
@@ -67,13 +67,13 @@
    "layout": "top",
    "texts": [
     {
-     "t": "croise,",
+     "t": "croise tes colonnes,",
      "size": "M"
     },
     {
-     "t": "et ça parle.",
-     "size": "XL",
-     "hl": true
+     "t": "et tout s'éclaire.",
+     "size": "L",
+     "hl": "s'éclaire"
     }
    ],
    "visual": {
@@ -93,7 +93,7 @@
      }
     ]
    },
-   "voix": "Croise tes colonnes, et les réponses apparaissent."
+   "voix": "Croise tes colonnes, et les bonnes réponses sortent."
   },
   {
    "type": "compose",
@@ -101,13 +101,13 @@
    "layout": "top",
    "texts": [
     {
-     "t": "la répartition,",
+     "t": "tu vois enfin",
      "size": "M"
     },
     {
-     "t": "en un regard.",
+     "t": "ce qui pèse.",
      "size": "L",
-     "hl": "regard"
+     "hl": "pèse"
     }
    ],
    "visual": {
@@ -135,13 +135,13 @@
    "layout": "top",
    "texts": [
     {
-     "t": "de la donnée,",
+     "t": "tu décides",
      "size": "M"
     },
     {
-     "t": "la décision.",
-     "size": "XL",
-     "hl": true
+     "t": "avec des chiffres.",
+     "size": "L",
+     "hl": "chiffres"
     }
    ],
    "visual": {
@@ -155,7 +155,7 @@
      11
     ]
    },
-   "voix": "Et tu décides avec des preuves, plus avec des impressions."
+   "voix": "Finies les impressions : tu décides sur des preuves."
   },
   {
    "type": "compose",
@@ -169,7 +169,7 @@
      "size": "M"
     },
     {
-     "t": "croiser ?",
+     "t": "essayer ?",
      "size": "XL",
      "hl": true
     }
@@ -178,7 +178,7 @@
     "kind": "icon",
     "name": "chart-pie"
    },
-   "voix": "Alors, prêt à croiser tes premières données ?"
+   "voix": "Alors, on croise tes premières données ?"
   },
   {
    "type": "cta",

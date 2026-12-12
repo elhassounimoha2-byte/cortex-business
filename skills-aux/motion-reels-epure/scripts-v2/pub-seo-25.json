@@ -1,0 +1,187 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "camera": 0,
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "ton site est",
+     "size": "M"
+    },
+    {
+     "t": "trop lent ?",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "hourglass"
+   },
+   "voix": "Ton site s'ouvre lentement, et les visiteurs partent."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "ta page,",
+     "size": "M"
+    },
+    {
+     "t": "trop lente.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "gauge",
+    "title": "Ta page",
+    "value": 40,
+    "label": "Vitesse mobile mesurée"
+   },
+   "voix": "Un titre vague, une page lente, rien n'aide Google."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "les défauts",
+     "size": "M"
+    },
+    {
+     "t": "classiques.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Des titres peu clairs",
+     "Des pages qui rament",
+     "Des images trop lourdes"
+    ]
+   },
+   "voix": "Des titres flous, des pages lentes, des images trop lourdes."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "le même site,",
+     "size": "M"
+    },
+    {
+     "t": "tout en vitesse.",
+     "size": "L",
+     "hl": "vitesse"
+    }
+   ],
+   "visual": {
+    "kind": "compare",
+    "left": {
+     "icon": "x-circle",
+     "title": "Lent",
+     "sub": "chargement long"
+    },
+    "right": {
+     "icon": "check-circle",
+     "title": "Fluide",
+     "sub": "chargement net"
+    }
+   },
+   "voix": "Corrigé et optimisé, le même site se charge en un éclair."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "trois points,",
+     "size": "M"
+    },
+    {
+     "t": "un audit.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icons",
+    "items": [
+     {
+      "icon": "phone",
+      "label": "Mobile"
+     },
+     {
+      "icon": "lightning",
+      "label": "Vitesse"
+     },
+     {
+      "icon": "lock",
+      "label": "Sécurité"
+     }
+    ]
+   },
+   "voix": "Mobile, vitesse, clarté : l'audit technique passe tout au crible."
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "pulse": true,
+   "layout": "bottom",
+   "rings": true,
+   "texts": [
+    {
+     "t": "on passe",
+     "size": "M"
+    },
+    {
+     "t": "à l'audit ?",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "target"
+   },
+   "voix": "Alors, on passe ton site à l'audit ?"
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

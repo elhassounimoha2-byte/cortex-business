@@ -42,13 +42,13 @@
    "layout": "top",
    "texts": [
     {
-     "t": "pas une baguette,",
+     "t": "ce n'est pas magique,",
      "size": "M"
     },
     {
-     "t": "une méthode.",
-     "size": "XL",
-     "hl": true
+     "t": "c'est un outil.",
+     "size": "L",
+     "hl": "outil"
     }
    ],
    "visual": {
@@ -76,9 +76,9 @@
      "size": "M"
     },
     {
-     "t": "tu ajustes.",
-     "size": "XL",
-     "hl": true
+     "t": "puis tu publies.",
+     "size": "L",
+     "hl": "publies"
     }
    ],
    "visual": {
@@ -106,11 +106,11 @@
    "layout": "top",
    "texts": [
     {
-     "t": "des prompts,",
+     "t": "des prompts",
      "size": "M"
     },
     {
-     "t": "prêts.",
+     "t": "tout prêts.",
      "size": "XL",
      "hl": true
     }
@@ -140,13 +140,13 @@
    "layout": "top",
    "texts": [
     {
-     "t": "ton rythme,",
+     "t": "tu publies",
      "size": "M"
     },
     {
-     "t": "tient.",
-     "size": "XL",
-     "hl": true
+     "t": "régulièrement.",
+     "size": "L",
+     "hl": "régulièrement"
     }
    ],
    "visual": {
@@ -160,7 +160,7 @@
      5
     ]
    },
-   "voix": "Résultat : tu publies régulièrement, sans y passer tes soirées."
+   "voix": "Résultat : tu publies chaque semaine, sans y passer tes soirées."
   },
   {
    "type": "compose",
@@ -183,7 +183,7 @@
     "kind": "icon",
     "name": "robot"
    },
-   "voix": "Alors, prêt à essayer avec tes premiers prompts ?"
+   "voix": "Alors, prêt à essayer tes premiers prompts ?"
   },
   {
    "type": "cta",

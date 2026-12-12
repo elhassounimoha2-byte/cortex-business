@@ -131,11 +131,11 @@
    "layout": "top",
    "texts": [
     {
-     "t": "trente jours,",
+     "t": "trente jours",
      "size": "M"
     },
     {
-     "t": "à l'acte.",
+     "t": "pour agir.",
      "size": "XL",
      "hl": true
     }
@@ -157,7 +157,7 @@
    "rings": true,
    "texts": [
     {
-     "t": "ton audience,",
+     "t": "ton audience",
      "size": "M"
     },
     {

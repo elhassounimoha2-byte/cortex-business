@@ -21,7 +21,7 @@
    "layout": "top",
    "texts": [
     {
-     "t": "tu apprends,",
+     "t": "tu apprends",
      "size": "M"
     },
     {
@@ -42,13 +42,13 @@
    "layout": "top",
    "texts": [
     {
-     "t": "quatre projets,",
+     "t": "quatre vrais projets,",
      "size": "M"
     },
     {
-     "t": "de vrais cas.",
-     "size": "XL",
-     "hl": true
+     "t": "faits par toi.",
+     "size": "L",
+     "hl": "toi"
     }
    ],
    "visual": {
@@ -69,13 +69,13 @@
    "layout": "top",
    "texts": [
     {
-     "t": "tu pratiques,",
+     "t": "tu fais,",
      "size": "M"
     },
     {
-     "t": "ça rentre.",
-     "size": "XL",
-     "hl": true
+     "t": "on te corrige.",
+     "size": "L",
+     "hl": "corrige"
     }
    ],
    "visual": {
@@ -107,9 +107,9 @@
      "size": "M"
     },
     {
-     "t": "utiles.",
-     "size": "XL",
-     "hl": true
+     "t": "qui servent.",
+     "size": "L",
+     "hl": "servent"
     }
    ],
    "visual": {
@@ -137,7 +137,7 @@
    "layout": "top",
    "texts": [
     {
-     "t": "de zéro à",
+     "t": "en trente jours,",
      "size": "M"
     },
     {
@@ -157,7 +157,7 @@
      8
     ]
    },
-   "voix": "En trente jours, tu passes de zéro à autonome."
+   "voix": "En un mois, tu passes de zéro à autonome sur Excel."
   },
   {
    "type": "compose",
@@ -167,7 +167,7 @@
    "rings": true,
    "texts": [
     {
-     "t": "ton fichier,",
+     "t": "ton premier projet",
      "size": "M"
     },
     {

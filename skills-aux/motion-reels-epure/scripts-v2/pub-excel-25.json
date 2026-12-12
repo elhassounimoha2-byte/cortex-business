@@ -21,7 +21,7 @@
    "layout": "top",
    "texts": [
     {
-     "t": "des dizaines de clics,",
+     "t": "tu cliques sans arrêt,",
      "size": "M"
     },
     {
@@ -42,13 +42,13 @@
    "layout": "top",
    "texts": [
     {
-     "t": "un raccourci,",
+     "t": "il y a plus simple,",
      "size": "M"
     },
     {
-     "t": "c'est fait.",
-     "size": "XL",
-     "hl": true
+     "t": "bien plus rapide.",
+     "size": "L",
+     "hl": "rapide"
     }
    ],
    "visual": {
@@ -64,7 +64,7 @@
      "sub": "deux touches"
     }
    },
-   "voix": "Les pros ne cliquent presque plus, ils tapent."
+   "voix": "Les pros ne cliquent presque plus : ils tapent."
   },
   {
    "type": "compose",
@@ -72,13 +72,13 @@
    "layout": "top",
    "texts": [
     {
-     "t": "tes gestes,",
+     "t": "deux touches,",
      "size": "M"
     },
     {
-     "t": "en mémoire.",
-     "size": "XL",
-     "hl": true
+     "t": "c'est réglé.",
+     "size": "L",
+     "hl": "réglé"
     }
    ],
    "visual": {
@@ -86,10 +86,10 @@
     "items": [
      {
       "icon": "keyboard",
-      "label": "Ctrl+Z"
+      "label": "Copier"
      },
      {
-      "icon": "timer",
+      "icon": "clock",
       "label": "Chrono"
      },
      {
@@ -106,13 +106,13 @@
    "layout": "top",
    "texts": [
     {
-     "t": "moins de clics,",
+     "t": "ta vitesse grimpe,",
      "size": "M"
     },
     {
-     "t": "plus de résultat.",
+     "t": "tout de suite.",
      "size": "L",
-     "hl": "résultat"
+     "hl": "suite"
     }
    ],
    "visual": {
@@ -121,7 +121,7 @@
     "value": 80,
     "label": "Moins de clics, plus d'allure"
    },
-   "voix": "Moins de gestes, plus de résultat, à chaque fichier."
+   "voix": "Moins de gestes, plus de résultat, fichier après fichier."
   },
   {
    "type": "compose",
@@ -129,13 +129,13 @@
    "layout": "top",
    "texts": [
     {
-     "t": "chaque fichier,",
+     "t": "ça se répète",
      "size": "M"
     },
     {
-     "t": "plus vite.",
-     "size": "XL",
-     "hl": true
+     "t": "chaque jour.",
+     "size": "L",
+     "hl": "jour"
     }
    ],
    "visual": {
@@ -149,7 +149,7 @@
      9
     ]
    },
-   "voix": "Et ce gain se répète, sur chaque fichier, chaque jour."
+   "voix": "Et ce gain revient chaque fois que tu ouvres un fichier."
   },
   {
    "type": "compose",
@@ -159,11 +159,11 @@
    "rings": true,
    "texts": [
     {
-     "t": "prêt à",
+     "t": "tu commences",
      "size": "M"
     },
     {
-     "t": "gagner ?",
+     "t": "quand ?",
      "size": "XL",
      "hl": true
     }
@@ -172,7 +172,7 @@
     "kind": "icon",
     "name": "lightning"
    },
-   "voix": "Alors, prêt à gagner du temps dès demain ?"
+   "voix": "Alors, tu commences dès aujourd'hui ?"
   },
   {
    "type": "cta",

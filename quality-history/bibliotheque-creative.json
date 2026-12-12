@@ -797,6 +797,39 @@
    "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-biz-28.json",
    "statut": "accepté",
    "raison": "Angle relié au contenu réel de la formation, non recyclé (72 vérifiées)"
+  },
+  {
+   "date": "2026-12-12",
+   "formation": "Référencer son site sur Google de A à Z",
+   "segment": "site invisible sur Google",
+   "angle": "problème : personne ne te trouve",
+   "accroche": "Ton site est invisible ?",
+   "resume_scenario": "Google ignore le site ; flow ils cherchent-tu apparais ; counter 30 mots-clés ciblés (livrable réel du module 2) ; visibilité qui monte.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-seo-24.json",
+   "statut": "accepté",
+   "raison": "Ancré dans le contenu réel de la formation (PDF 86 pages, 7 modules)"
+  },
+  {
+   "date": "2026-12-12",
+   "formation": "Référencer son site sur Google de A à Z",
+   "segment": "site lent mal optimisé",
+   "angle": "erreur fréquente : pages lentes",
+   "accroche": "Ton site est trop lent ?",
+   "resume_scenario": "Gauge vitesse mobile ; défauts classiques ; compare Lent/Fluide ; audit mobile-vitesse-sécurité (module 4).",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-seo-25.json",
+   "statut": "accepté",
+   "raison": "Ancré dans le contenu réel de la formation (PDF 86 pages, 7 modules)"
+  },
+  {
+   "date": "2026-12-12",
+   "formation": "Référencer son site sur Google de A à Z",
+   "segment": "propriétaire de site méthodique",
+   "angle": "valeur pratique : plan 90 jours",
+   "accroche": "Ton plan SEO, 90 jours ?",
+   "resume_scenario": "Counter 90 (livrable réel module 7) ; Search Console validée, rapports ; comprendre-optimiser-mesurer ; position qui grimpe.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-seo-26.json",
+   "statut": "accepté",
+   "raison": "Ancré dans le contenu réel de la formation (PDF 86 pages, 7 modules)"
   }
  ],
  "generated": "2026-12-10",

@@ -42,13 +42,13 @@
    "layout": "top",
    "texts": [
     {
-     "t": "le blocage,",
+     "t": "tu n'es pas",
      "size": "M"
     },
     {
-     "t": "classique.",
-     "size": "XL",
-     "hl": true
+     "t": "le seul.",
+     "size": "L",
+     "hl": "seul"
     }
    ],
    "visual": {
@@ -67,13 +67,13 @@
    "layout": "top",
    "texts": [
     {
-     "t": "une méthode,",
+     "t": "ça se corrige,",
      "size": "M"
     },
     {
-     "t": "existe.",
-     "size": "XL",
-     "hl": true
+     "t": "avec une méthode.",
+     "size": "L",
+     "hl": "méthode"
     }
    ],
    "visual": {
@@ -89,7 +89,7 @@
      "sub": "des idées prêtes"
     }
    },
-   "voix": "Des scripts structurés, écrits à partir d'une méthode simple."
+   "voix": "Des accroches et des scripts structurés, c'est une méthode."
   },
   {
    "type": "compose",
@@ -97,13 +97,13 @@
    "layout": "top",
    "texts": [
     {
-     "t": "de l'idée,",
+     "t": "de l'idée",
      "size": "M"
     },
     {
-     "t": "au post.",
-     "size": "XL",
-     "hl": true
+     "t": "à la publication.",
+     "size": "L",
+     "hl": "publication"
     }
    ],
    "visual": {
@@ -123,7 +123,7 @@
      }
     ]
    },
-   "voix": "Trouver l'idée, écrire le script, publier : chaque semaine."
+   "voix": "Trouver l'idée, écrire le script, publier, chaque semaine."
   },
   {
    "type": "compose",
@@ -131,13 +131,13 @@
    "layout": "top",
    "texts": [
     {
-     "t": "un mois,",
+     "t": "un mois de contenus,",
      "size": "M"
     },
     {
-     "t": "de contenus.",
-     "size": "XL",
-     "hl": true
+     "t": "d'avance.",
+     "size": "L",
+     "hl": "avance"
     }
    ],
    "visual": {
@@ -151,7 +151,7 @@
      8
     ]
    },
-   "voix": "Un calendrier plein, rempli une bonne fois pour toutes."
+   "voix": "Ton calendrier se remplit, une bonne fois pour toutes."
   },
   {
    "type": "compose",
@@ -174,7 +174,7 @@
     "kind": "icon",
     "name": "notebook"
    },
-   "voix": "Alors, prêt à ne plus jamais sécher ?"
+   "voix": "Alors, on remplit ton calendrier ?"
   },
   {
    "type": "cta",
