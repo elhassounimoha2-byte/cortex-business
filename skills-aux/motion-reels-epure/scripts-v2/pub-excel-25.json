@@ -21,11 +21,11 @@
    "layout": "top",
    "texts": [
     {
-     "t": "mille clics par jour, ou",
+     "t": "tu cliques mille fois,",
      "size": "M"
     },
     {
-     "t": "2 touches ?",
+     "t": "pourquoi ?",
      "size": "XL",
      "hl": true
     }

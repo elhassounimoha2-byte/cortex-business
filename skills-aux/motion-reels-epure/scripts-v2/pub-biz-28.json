@@ -21,11 +21,11 @@
    "layout": "top",
    "texts": [
     {
-     "t": "un mois de contenu,",
+     "t": "tu crées 30 posts,",
      "size": "M"
     },
     {
-     "t": "en 1 heure.",
+     "t": "en 1 heure ?",
      "size": "XL",
      "hl": true
     }

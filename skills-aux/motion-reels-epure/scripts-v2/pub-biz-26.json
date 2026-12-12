@@ -21,11 +21,11 @@
    "layout": "top",
    "texts": [
     {
-     "t": "18 h, tu dois publier,",
+     "t": "ta page est vide,",
      "size": "M"
     },
     {
-     "t": "page vide.",
+     "t": "à 18 h ?",
      "size": "XL",
      "hl": true
     }

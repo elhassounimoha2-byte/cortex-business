@@ -21,11 +21,11 @@
    "layout": "top",
    "texts": [
     {
-     "t": "page 1 de Google,",
+     "t": "tu atteins la page 1",
      "size": "M"
     },
     {
-     "t": "en 90 jours.",
+     "t": "en 90 jours ?",
      "size": "XL",
      "hl": true
     }
