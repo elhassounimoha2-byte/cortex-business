@@ -2561,6 +2561,9 @@ function flatCam(i,l,s){
 
 
 
+
+
+
 /* ================= V15 — VIS ULTRA (concu avec IA deepseek-v4-pro max effort, corrige et integre) =================
    Remplace : curve, line, area, pie, donut, bars, checklist, list, compare, table2, icons
    Contrats JSON inchanges (compatibilite des 81 scripts). Injecte en fin de script : ecrase les surcharges FX. */
@@ -2620,7 +2623,7 @@ function __v15Curve(l,v,strong){
   const mn=Math.min(...d),mx=Math.max(...d),span=(mx-mn)||1;
   const lo=mn-span*.2,hi=mx+span*.16;
   const px=i=>X0+GW*i/(n-1),py=val=>Y1-((val-lo)/(hi-lo))*GH;
-  /* labels herites : metmorphose avant -> apres a 1.05 s */
+  /* labels herites : metamorphose avant -> apres a 1.05 s */
   if(legacy&&v.labels){
     const sw=l<1.05?0:1,fade=Math.abs((l-1.05)/.35);
     [0,1].forEach(ph=>{if(ph!==sw&&fade<1)return;
@@ -2628,15 +2631,15 @@ function __v15Curve(l,v,strong){
       g.save();g.globalAlpha=.9*a;g.font=`800 58px InterE, Inter, sans-serif`;g.fillStyle=ph?GREEN:DARK;
       g.textAlign='left';g.textBaseline='middle';g.fillText(String(v.labels[ph]),X0+6,Y0-58);g.restore()});
   }
-  /* grille + axe */
+  /* grille au sol + axe 2D (espace ecran) */
   for(let r=0;r<=4;r++){if(legacy&&r>0)continue;
     const y=Y0+GH*r/4,rv=outC(V4K(l,.05+r*.05,.35));if(rv<=0)continue;
-    g.save();g.globalAlpha=.28*rv;g.strokeStyle=DARK;g.lineWidth=1;g.setLineDash([4,7]);g.lineDashOffset=(1-rv)*40;
+    g.save();g.globalAlpha=.24*rv;g.strokeStyle=DARK;g.lineWidth=1;g.setLineDash([4,7]);g.lineDashOffset=(1-rv)*40;
     g.beginPath();g.moveTo(X0,y);g.lineTo(X0+GW*rv,y);g.stroke();g.setLineDash([]);g.restore();
-    if(!legacy){g.save();g.globalAlpha=.32*rv;g.fillStyle=DARK;font(15,500);g.textAlign='right';g.textBaseline='middle';
+    if(!legacy){g.save();g.globalAlpha=.3*rv;g.fillStyle=DARK;font(15,500);g.textAlign='right';g.textBaseline='middle';
       g.fillText(fmt1(hi-(hi-lo)*r/4),X0-14,y);g.restore()}
   }
-  /* spline Catmull-Rom */
+  /* spline Catmull-Rom -> polyligne dense */
   const pts=d.map((val,i)=>({x:px(i),y:py(val)}));
   const cm=(p0,p1,p2,p3,t)=>{const t2=t*t,t3=t2*t;return{
     x:.5*(2*p1.x+(-p0.x+p2.x)*t+(2*p0.x-5*p1.x+4*p2.x-p3.x)*t2+(-p0.x+3*p1.x-3*p2.x+p3.x)*t3),
@@ -2647,41 +2650,85 @@ function __v15Curve(l,v,strong){
   const CL=[0];let TL=0;
   for(let i=1;i<poly.length;i++){TL+=Math.hypot(poly[i].x-poly[i-1].x,poly[i].y-poly[i-1].y);CL.push(TL)}
   const prog=outC(V4K(l,.35,1.35)),drawn=TL*prog;
-  const path=()=>{g.beginPath();g.moveTo(poly[0].x,poly[0].y);
-    for(let i=1;i<poly.length;i++){if(CL[i]<=drawn){g.lineTo(poly[i].x,poly[i].y)}else{
-      const pr=CL[i-1],f=(drawn-pr)/((CL[i]-pr)||1);
-      if(f>0)g.lineTo(poly[i-1].x+(poly[i].x-poly[i-1].x)*f,poly[i-1].y+(poly[i].y-poly[i-1].y)*f);break}}};
+  /* ---- RUBAN 3D ---- */
+  const cam=V22CAM(l,0.42,l*0.10,1.02);
+  const SOL=345,ZT=13;
+  const colTop=strong?ACC:'#7FD4C8';
+  const colSide=V22SHADE(colTop,[0,-1,0]);
+  /* aire : surface extrudee de la courbe au sol (quads verticaux, palette alpha faible) */
   if(prog>0){
-    /* pointe courante (pour les etincelles) */
-    const pe=poly.reduce((a,p,i)=>CL[i]<=drawn?i:a,0);
-    let tipX=poly[pe].x,tipY=poly[pe].y;
-    if(pe+1<poly.length&&CL[pe+1]>drawn){const f=(drawn-CL[pe])/((CL[pe+1]-CL[pe])||1);
-      tipX=poly[pe].x+(poly[pe+1].x-poly[pe].x)*f;tipY=poly[pe].y+(poly[pe+1].y-poly[pe].y)*f}
-    /* aire sous courbe */
-    path();g.lineTo(tipX,Y1);g.lineTo(poly[0].x,Y1);g.closePath();
-    const ag=g.createLinearGradient(0,Y0,0,Y1);
-    ag.addColorStop(0,rgbaS(ACC,strong?.5:.24));ag.addColorStop(.7,rgbaS(ACC,strong?.1:.05));ag.addColorStop(1,rgbaS(ACC,0));
-    g.fillStyle=ag;g.fill();
-    /* glow retroeclaire 4 couches (audit IA) */
-    V15GLOWCURVE(l,path);
-    /* etincelles sur la pointe pendant le trace */
-    if(prog<1)V15SPARKS(l,tipX,tipY,12);
+    const aireA=strong?.2:.11;
+    const aireC=V15PAL[1];
+    for(let i=1;i<poly.length;i++){
+      if(CL[i]>drawn)break;
+      const a=poly[i-1],b=poly[i];
+      V22QUAD(cam,[a.x,a.y,0],[b.x,b.y,0],[b.x,SOL,0],[a.x,SOL,0],aireC,aireA);
+    }
+    /* liseres de l'aire au sol */
+    for(let i=1;i<poly.length;i++){
+      if(CL[i]>drawn)break;
+      const a=poly[i-1],b=poly[i];
+      V22QUAD(cam,[a.x,a.y,0],[b.x,b.y,0],[b.x,b.y,-1],[a.x,a.y,-1],V15PAL[0],.22);
+    }
   }
-  /* points qui poppent + ondes */
+  /* ruban : dessus z=+13 et cote vertical, segment par segment */
+  let tipX=poly[0].x,tipY=poly[0].y;
+  for(let i=1;i<poly.length;i++){
+    if(CL[i]>drawn){
+      const pr=CL[i-1],f=(drawn-pr)/((CL[i]-pr)||1);
+      if(f>0){tipX=poly[i-1].x+(poly[i].x-poly[i-1].x)*f;tipY=poly[i-1].y+(poly[i].y-poly[i-1].y)*f}
+      break;
+    }
+    const a=poly[i-1],b=poly[i];
+    /* epaisseur du ruban (perpendiculaire au segment, dans le plan) */
+    const dx=b.x-a.x,dy=b.y-a.y,dl=Math.hypot(dx,dy)||1;
+    const nx=-dy/dl*11,ny=dx/dl*11;
+    /* dessus */
+    V22QUAD(cam,[a.x+nx,a.y+ny,ZT],[b.x+nx,b.y+ny,ZT],[b.x-nx,b.y-ny,ZT],[a.x-nx,a.y-ny,ZT],colTop,1);
+    /* cote vertical (face avant du ruban) */
+    V22QUAD(cam,[a.x-nx,a.y-ny,ZT],[b.x-nx,b.y-ny,ZT],[b.x-nx,b.y-ny,0],[a.x-nx,a.y-ny,0],colSide,1);
+    tipX=b.x;tipY=b.y;
+  }
+  /* liseret lumineux sur l'arete du dessus */
+  if(prog>0){
+    g.save();g.lineJoin='round';g.lineCap='round';
+    const edge=()=>{g.beginPath();let started=false;
+      for(let i=0;i<poly.length;i++){
+        if(CL[i]>drawn)break;
+        const a=poly[i-1],b=poly[i];
+        if(!started){const p=cam.proj([poly[0].x,poly[0].y,ZT]);g.moveTo(p.sx,p.sy);started=true}
+        const q=cam.proj([b.x,b.y,ZT]);g.lineTo(q.sx,q.sy);
+      }};
+    g.globalAlpha=.55;g.strokeStyle=rgbaS(ACC,.9);g.lineWidth=5;V15G(ACC,16);edge();g.stroke();V15N();
+    g.globalAlpha=.9;g.strokeStyle='rgba(255,255,255,.85)';g.lineWidth=1.6;edge();g.stroke();
+    g.restore();
+  }
+  /* etincelles sur la pointe du trace */
+  if(prog>0&&prog<1){
+    const tp=cam.proj([tipX,tipY,ZT]);
+    V15SPARKS(l,tp.sx,tp.sy,12);
+  }
+  /* points : marqueur 3D (petit V22BOX) + ondes */
   for(let i=0;i<n;i++){
     const fr=n>1?CL.reduce((a,c,j)=>j/(poly.length-1)<=i/(n-1)?j/(poly.length-1):a,0):0;
     const reach=.35+fr*1.35+.02;if(l<reach)continue;
-    const pt=pts[i],popT=clamp((l-reach)/.45),sc=.4+.6*outB(popT),bob=Math.sin(l*2.2+i)*1.5;
+    const pt=pts[i],popT=clamp((l-reach)/.45),sc=.4+.6*outB(popT);
+    const bob=Math.sin(l*2.2+i)*1.5;
+    const pp=cam.proj([pt.x,pt.y+bob,ZT]);
+    const sx=pp.sx,sy=pp.sy;
     for(let w=0;w<2;w++){const wt=clamp((l-reach-w*.18)/.9);
       if(wt<=0||wt>=1)continue;
-      g.save();g.globalAlpha=(1-wt)*.5;g.strokeStyle=ACC;g.lineWidth=2;circ(pt.x,pt.y+bob,8+wt*26);g.stroke();g.restore()}
-    g.save();g.globalAlpha=popT;g.fillStyle=DARK;circ(pt.x,pt.y+bob,7*sc);g.fill();
-    g.fillStyle=ACC;circ(pt.x,pt.y+bob,3.2*sc);g.fill();g.restore();
+      g.save();g.globalAlpha=(1-wt)*.5;g.strokeStyle=ACC;g.lineWidth=2;circ(sx,sy,8+wt*26);g.stroke();g.restore()}
+    g.save();g.globalAlpha=popT;
+    V22BOX(cam,pt.x,pt.y+bob,ZT,13*sc,13*sc,13*sc,[ACC,DARK,BLUE,ACC,GREEN,DARK],popT);
+    g.fillStyle=DARK;circ(sx,sy,4.5*sc);g.fill();
+    g.fillStyle=ACC;circ(sx,sy,2.2*sc);g.fill();g.restore();
   }
   /* fleche de pousse sur la courbe heritee + pilule tag */
   if(legacy){
-    const tip=poly[poly.length-1],ar=V4K(l,1.55,.4);
-    if(ar>0){g.save();g.translate(tip.x+6,tip.y-30);g.scale(outB(ar),outB(ar));
+    const tip=poly[poly.length-1],tp=cam.proj([tip.x,tip.y,ZT]);
+    const ar=V4K(l,1.55,.4);
+    if(ar>0){g.save();g.translate(tp.sx+6,tp.sy30);g.scale(outB(ar),outB(ar));
       g.fillStyle=GREEN;V15G(GREEN,14);g.beginPath();g.moveTo(0,-26);g.lineTo(26,10);g.lineTo(-26,10);g.closePath();g.fill();V15N();g.restore()}
     if(v.tag){const q=outB(V4K(l,.9,.5));
       if(q>0){g.save();g.translate(0,440);g.scale(q,q);font(40,800);
@@ -2690,20 +2737,26 @@ function __v15Curve(l,v,strong){
         g.fillStyle=DARK;g.textAlign='center';g.textBaseline='middle';g.fillText(v.tag,0,3);g.restore()}}
     return;
   }
-  /* dernier point : halo + ligne + pilule compteur */
+  /* dernier point : marqueur 3D + ombre sol + halo + pilule compteur */
   const last=pts[n-1],lastReach=.35+1.35+.02;
   if(l>=lastReach-.1){
+    const lp=cam.proj([last.x,last.y,ZT]);
     const halo=.5+.5*Math.sin(l*4);
-    g.save();g.globalAlpha=.55;g.strokeStyle=ACC;g.lineWidth=2.5;V15G(ACC,20);circ(last.x,last.y,12+halo*6);g.stroke();V15N();g.restore();
+    V22SHADOW3D(cam,last.x,SOL,46,SOL,clamp((l-lastReach)/.4));
+    g.save();g.globalAlpha=.55;g.strokeStyle=ACC;g.lineWidth=2.5;V15G(ACC,20);
+    circ(lp.sx,lp.sy,12+halo*6);g.stroke();V15N();g.restore();
+    V22BOX(cam,last.x,last.y,ZT,20,20,20,[ACC,DARK,BLUE,ACC,GREEN,DARK],1);
+    V15SPARKS(l,lp.sx,lp.sy,10);
     const vl=clamp((l-lastReach)/.4);
     if(vl>0){g.save();g.globalAlpha=.35*vl;g.strokeStyle=DARK;g.lineWidth=1.5;g.setLineDash([5,6]);
-      g.beginPath();g.moveTo(last.x,last.y);g.lineTo(last.x,last.y+(Y1-last.y)*vl);g.stroke();g.setLineDash([]);g.restore()}
+      g.beginPath();g.moveTo(lp.sx,lp.sy);g.lineTo(lp.sx,lp.sy+(Y1-(last.y))*vl);g.stroke();g.setLineDash([]);g.restore()}
     const pillT=V4K(l,1.9,.5);
     if(pillT>0){const cnt=outC(clamp((l-1.9)/.8))*d[n-1];
-      g.save();g.globalAlpha=pillT;const pp=GLS.pill(last.x,last.y-74,fmt1(cnt),30,{blur:12});
-      g.strokeStyle=rgbaS(ACC,.7);g.lineWidth=2.5;rr(last.x-pp.w/2,last.y-74-pp.h/2,pp.w,pp.h,pp.h/2);g.stroke();
+      g.save();g.globalAlpha=pillT;const px2=lp.sx,py2=lp.sy-74;
+      const pp=GLS.pill(px2,py2,fmt1(cnt),30,{blur:12});
+      g.strokeStyle=rgbaS(ACC,.7);g.lineWidth=2.5;rr(px2-pp.w/2,py2-pp.h/2,pp.w,pp.h,pp.h/2);g.stroke();
       g.font=`800 30px InterE, Inter, sans-serif`;g.fillStyle=DARK;g.textAlign='center';g.textBaseline='middle';
-      g.fillText(fmt1(cnt),last.x,last.y-73);g.restore()}
+      g.fillText(fmt1(cnt),px2,py2+1);g.restore()}
   }
 }
 VIS.curve=(l,v)=>__v15Curve(l,v,true);
@@ -2859,6 +2912,7 @@ VIS.bars=(l,v)=>{
 
 /* ---------- CHECKLIST / LISTE : cartes verre, coche dessinee, sweep lumineux ---------- */
 function __v15Cards(l,v,check){
+  V22CAM(l,0.3,0.15,1.1);
   V15AURA(l,4);
   const items=(v.items||[]).slice(0,5).map(String);
   if(!items.length)return;
@@ -2871,7 +2925,11 @@ function __v15Cards(l,v,check){
     const t0=.35+i*(check?.35:.3),a=outC(V4K(l,t0,.55));if(a<=0)continue;
     const y=y0+i*(H+(check?GY2:34)),tx=60*(1-a);
     g.save();g.translate(tx,y);
-    /* carte verre + accent bar draw-on */
+    /* carte 3D boîte fine */
+    V22BOX(V22CAM(l,0.3,0.15,1.1),0,0,-120,W,H,14,[col,shade(rgbOf(col),-22),BLUE,col,GREEN,'rgba(11,18,31,.06)']);
+    /* face avant projetée = panneau verre */
+    const projF=V22CAM(l,0.3,0.15,1.1).proj([0,0,-117]);
+    g.save();g.translate(projF.sx,projF.sy);g.scale(projF.scale,projF.scale);
     GLS.panel(-W/2,-H/2,W,H,28,{blur:12});
     g.save();g.strokeStyle=rgbaS(col,.45);g.lineWidth=2.5;rr(-W/2,-H/2,W,H,28);g.stroke();
     g.strokeStyle=rgbaS('#FFFFFF',.9);g.lineWidth=1;rr(-W/2+2,-H/2+2,W-4,H-4,26);g.stroke();g.restore();
@@ -2912,7 +2970,7 @@ function __v15Cards(l,v,check){
       g.save();g.translate(-W/2+128,0);g.globalAlpha=clamp((a-.4)/.4)*a;g.font=`700 34px InterE, Inter, sans-serif`;
       g.fillStyle=DARK;g.textAlign='left';g.textBaseline='middle';g.fillText(items[i],0,2);g.restore();
     }
-    /* sweep lumineux diagonal */
+    /* sweep lumineux diagonal en espace ecran */
     const sw=(l-t0-.55)/.45;
     if(sw>0&&sw<1){g.save();rr(-W/2,-H/2,W,H,28);g.clip();
       const bx=-W/2-100+sw*(W+200);
@@ -5030,7 +5088,7 @@ var V22CAM = function V22CAM(l, rx, ry, zoom) {
     // clamp scale pour éviter les zéros négatifs
     if (scale < 0.01) scale = 0.01;
     if (scale > 100) scale = 100;
-    return {sx: sx + 480, sy: sy + 560, scale: scale}; // décalé centre local x∈[-480,480], y∈[-560,560]
+    return {sx: sx, sy: sy, scale: scale}; // décalé centre local x∈[-480,480], y∈[-560,560]
   };
   return {proj: proj, rotY: ryA, rotX: rxA, zoom: z, fl: fl};
 };
