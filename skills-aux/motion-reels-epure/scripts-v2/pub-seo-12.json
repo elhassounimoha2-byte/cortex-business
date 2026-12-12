@@ -1,0 +1,226 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Tu apaises. Mais ceux qui cherchent de l'aide te trouvent-ils ?",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Tu apaises.",
+     "size": "M"
+    },
+    {
+     "t": "Qui le sait ?",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "heartbeat"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Ton cabinet ne dit rien en ligne : ni pratique, ni approche.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ton cabinet ne",
+     "size": "M"
+    },
+    {
+     "t": "dit rien en ligne.",
+     "size": "L",
+     "hl": "ligne"
+    }
+   ],
+   "visual": {
+    "kind": "icons",
+    "items": [
+     {
+      "icon": "heartbeat",
+      "label": "Séances"
+     },
+     {
+      "icon": "chats-circle",
+      "label": "Écoute"
+     },
+     {
+      "icon": "lock-key",
+      "label": "Confiance"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Ce qu'ils tapent, souvent la nuit : leurs maux, pas ton nom.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ce qu'ils tapent",
+     "size": "M"
+    },
+    {
+     "t": "la nuit.",
+     "size": "L",
+     "hl": "nuit"
+    }
+   ],
+   "visual": {
+    "kind": "pills",
+    "items": [
+     "hypnose proche",
+     "thérapie douce",
+     "anxiété"
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Réponds avec tes mots, simplement, page après page.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Réponds avec",
+     "size": "M"
+    },
+    {
+     "t": "tes mots.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "pencil-simple"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Chaque page rassure et t'apporte la bonne personne.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Chaque page",
+     "size": "M"
+    },
+    {
+     "t": "rassure.",
+     "size": "L",
+     "hl": "rassure"
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "heart",
+      "label": "Une page"
+     },
+     {
+      "icon": "question",
+      "label": "Une réponse"
+     },
+     {
+      "icon": "map-pin",
+      "label": "Ta ville"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et la bonne personne prend rendez-vous, sans pub.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Le bon patient",
+     "size": "M"
+    },
+    {
+     "t": "prend rendez-vous.",
+     "size": "L",
+     "hl": "rendez-vous"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "aujourd'hui",
+     "3 mois"
+    ],
+    "tag": "CABINET"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Référencer son site sur Google de A à Z te montre tout.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Référencer",
+     "size": "L"
+    },
+    {
+     "t": "son site",
+     "size": "L"
+    },
+    {
+     "t": "sur Google",
+     "size": "XL",
+     "hl": true
+    },
+    {
+     "t": "de A à Z · 7 modules",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "trophy"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

@@ -1,0 +1,211 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Ton stock, tu le connais vraiment ?",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Ton stock, en",
+     "size": "M"
+    },
+    {
+     "t": "vrai ?",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "package"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Trois fichiers, trois versions, aucune vérité.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Trois fichiers,",
+     "size": "M"
+    },
+    {
+     "t": "zéro vérité.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "notif",
+    "items": [
+     {
+      "t": "Stock"
+     },
+     {
+      "t": "Ventes"
+     },
+     {
+      "t": "Écarts"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Les écarts de stock coûtent chaque mois.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Les écarts",
+     "size": "M"
+    },
+    {
+     "t": "coûtent cher.",
+     "size": "L",
+     "hl": "cher"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Stock fantôme",
+     "Ruptures tardives",
+     "Comptages interminables"
+    ],
+    "negative": true
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Une seule feuille, mise à jour en direct.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Une seule feuille,",
+     "size": "M"
+    },
+    {
+     "t": "tout dedans.",
+     "size": "L",
+     "hl": "tout"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "table"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "L'alerte arrive avant la rupture, pas après.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "L'alerte sort",
+     "size": "M"
+    },
+    {
+     "t": "avant la panne.",
+     "size": "L",
+     "hl": "avant"
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "Stock"
+     },
+     {
+      "t": "Écart"
+     },
+     {
+      "t": "Alerte"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et ton stock devient fiable, définitivement.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ton stock devient",
+     "size": "M"
+    },
+    {
+     "t": "fiable.",
+     "size": "L",
+     "hl": "fiable"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "avant",
+     "3 mois"
+    ],
+    "tag": "ÉCARTS"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Maîtriser Excel de A à Z t'apprend, par la pratique.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Maîtriser Excel",
+     "size": "L",
+     "hl": "Excel"
+    },
+    {
+     "t": "de A a Z",
+     "size": "L"
+    },
+    {
+     "t": "20 chapitres · corrigés",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "medal"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

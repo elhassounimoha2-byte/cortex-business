@@ -1,0 +1,214 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Ton fichier casse, encore et toujours ?",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Ton fichier",
+     "size": "M"
+    },
+    {
+     "t": "casse,",
+     "size": "L"
+    },
+    {
+     "t": "toujours.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "warning"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Une formule effacée, et tout s'écroule.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Tout",
+     "size": "M"
+    },
+    {
+     "t": "s'écroule.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Formules effacées",
+     "Feuilles modifiées",
+     "Références cassées"
+    ],
+    "negative": true
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Il existe une protection simple et durable.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Une protection",
+     "size": "M"
+    },
+    {
+     "t": "existe.",
+     "size": "L",
+     "hl": "existe"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "lock-key"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Ton fichier verrouillé reste stable, quoi qu'il arrive.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ton fichier",
+     "size": "M"
+    },
+    {
+     "t": "reste stable.",
+     "size": "L",
+     "hl": "stable"
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "Fichier"
+     },
+     {
+      "t": "Protégé"
+     },
+     {
+      "t": "Stable"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Tu ne perds plus jamais un fichier.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Tu ne perds",
+     "size": "M"
+    },
+    {
+     "t": "plus jamais.",
+     "size": "L",
+     "hl": "jamais"
+    }
+   ],
+   "visual": {
+    "kind": "compare",
+    "left": {
+     "icon": "cross",
+     "title": "Avant",
+     "sub": "casse vite"
+    },
+    "right": {
+     "icon": "check",
+     "title": "Après",
+     "sub": "tient bon"
+    }
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et tes fichiers tiennent, semaine après semaine.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Tes fichiers",
+     "size": "M"
+    },
+    {
+     "t": "tiennent.",
+     "size": "L",
+     "hl": "tiennent"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "pannes",
+     "stabilité"
+    ],
+    "tag": "FICHIER"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Maîtriser Excel de A à Z t'apprend, par la pratique.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Maîtriser Excel",
+     "size": "L",
+     "hl": "Excel"
+    },
+    {
+     "t": "de A a Z",
+     "size": "L"
+    },
+    {
+     "t": "20 chapitres · corrigés",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "medal"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

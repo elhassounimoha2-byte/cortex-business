@@ -1,0 +1,205 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 4,
+   "texts": [
+    {
+     "t": "Un site visible,",
+     "size": "M"
+    },
+    {
+     "t": "en 90 jours.",
+     "size": "XL",
+     "hl": "90 jours"
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "Jour 15"
+     },
+     {
+      "t": "Jour 30"
+     },
+     {
+      "t": "Jour 60"
+     },
+     {
+      "t": "Jour 90"
+     }
+    ]
+   },
+   "layout": "top",
+   "pulse": true,
+   "voix": "Ton site peut devenir visible en quatre-vingt-dix jours."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "texts": [
+    {
+     "t": "Jour 15 : le diagnostic.",
+     "size": "M"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Audit de départ",
+     "Tes mots-clés",
+     "Pages à corriger"
+    ]
+   },
+   "layout": "top",
+   "voix": "Jour quinze, on pose un diagnostic complet de ton site."
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "Jour 30 : tes pages",
+     "size": "M"
+    },
+    {
+     "t": "parlent à Google.",
+     "size": "L",
+     "hl": "Google"
+    }
+   ],
+   "visual": {
+    "kind": "grid",
+    "cols": 3,
+    "rows": 3,
+    "highlight": 4
+   },
+   "layout": "top",
+   "voix": "Jour trente, tes pages parlent enfin la langue de Google."
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "Jour 60 : la technique.",
+     "size": "M"
+    },
+    {
+     "t": "indexation · vitesse · mobile",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "gear"
+   },
+   "layout": "top",
+   "voix": "Jour soixante, on soigne l'indexation, la vitesse et le mobile."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "texts": [
+    {
+     "t": "Jour 75 : tu publies",
+     "size": "M"
+    },
+    {
+     "t": "ce que les clients tapent.",
+     "size": "S",
+     "hl": "tapent"
+    }
+   ],
+   "visual": {
+    "kind": "counter",
+    "from": 1,
+    "to": 9,
+    "label": "contenus publiés",
+    "icon": "pen"
+   },
+   "layout": "top",
+   "voix": "Jour soixante-quinze, tu publies ce que les clients tapent vraiment."
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "Jour 90 : les données",
+     "size": "M"
+    },
+    {
+     "t": "confirment.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "départ",
+     "Google"
+    ],
+    "tag": "impressions · clics"
+   },
+   "layout": "top",
+   "pulse": true,
+   "voix": "Et jour quatre-vingt-dix, les données confirment chaque effort."
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Référencer",
+     "size": "L"
+    },
+    {
+     "t": "son site",
+     "size": "L"
+    },
+    {
+     "t": "sur Google",
+     "size": "XL",
+     "hl": true
+    },
+    {
+     "t": "de A à Z · 7 modules",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "trophy"
+   },
+   "layout": "top",
+   "voix": "La formation Référencer son site sur Google de A à Z."
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG",
+   "voix": "Le lien est à l'écran."
+  }
+ ]
+}

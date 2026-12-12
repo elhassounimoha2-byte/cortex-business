@@ -1,0 +1,215 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Tu formes de bons conducteurs. Ton profil, lui, ne rassure pas.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Ton profil paraît",
+     "size": "M"
+    },
+    {
+     "t": "peu fiable.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "car"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Avant de t'appeler, l'élève vérifie qui tu es.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Un élève cherche",
+     "size": "M"
+    },
+    {
+     "t": "la confiance.",
+     "size": "L",
+     "hl": "confiance"
+    }
+   ],
+   "visual": {
+    "kind": "notif",
+    "items": [
+     {
+      "t": "Conduite"
+     },
+     {
+      "t": "Confiance"
+     },
+     {
+      "t": "Avis"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Trois détails suffisent à faire fuir un élève.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Trois détails qui",
+     "size": "M"
+    },
+    {
+     "t": "font fuir.",
+     "size": "L",
+     "hl": "fuir"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Pas de photo",
+     "Aucun avis",
+     "Horaires flous"
+    ],
+    "negative": true
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Montre ton visage, ta méthode, ta pédagogie.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Montre ton",
+     "size": "M"
+    },
+    {
+     "t": "vrai visage.",
+     "size": "L",
+     "hl": "visage"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "user-check"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Un profil complet rassure avant la première leçon.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Un profil qui",
+     "size": "M"
+    },
+    {
+     "t": "rassure.",
+     "size": "L",
+     "hl": "rassure"
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "Photos réelles"
+     },
+     {
+      "t": "Avis élèves"
+     },
+     {
+      "t": "Horaires clairs"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et ton planning se remplit, semaine après semaine.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Le planning se",
+     "size": "M"
+    },
+    {
+     "t": "remplit.",
+     "size": "L",
+     "hl": "remplit"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "2 élèves",
+     "complet"
+    ],
+    "tag": "INSCRIPTIONS"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Développer son business sans publicité te guide, pas à pas.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Développer",
+     "size": "L"
+    },
+    {
+     "t": "son business",
+     "size": "L"
+    },
+    {
+     "t": "sans publicité",
+     "size": "L",
+     "hl": true
+    },
+    {
+     "t": "vidéo · contenu · communauté",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "rocket"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

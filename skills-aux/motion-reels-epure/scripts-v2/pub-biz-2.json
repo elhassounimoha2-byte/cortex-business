@@ -1,0 +1,216 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "Une vidéo par semaine,",
+     "size": "M"
+    },
+    {
+     "t": "impossible ?",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "pulse": true,
+   "voix": "Publier une vidéo chaque semaine te paraît impossible ?"
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "D'abord l'idée.",
+     "size": "L",
+     "hl": "l'idée"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "lightbulb"
+   },
+   "layout": "bottom",
+   "voix": "D'abord, tu trouves l'idée en quelques minutes."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "texts": [
+    {
+     "t": "Puis le script :",
+     "size": "M"
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "lightning",
+      "label": "Accroche"
+     },
+     {
+      "icon": "chats-circle",
+      "label": "Histoire"
+     },
+     {
+      "icon": "eye",
+      "label": "Démo"
+     },
+     {
+      "icon": "paper-plane-tilt",
+      "label": "CTA"
+     }
+    ]
+   },
+   "layout": "top",
+   "voix": "Ensuite, le script s'écrit presque tout seul."
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "La vidéo, sans",
+     "size": "M"
+    },
+    {
+     "t": "matériel pro.",
+     "size": "L",
+     "hl": "matériel pro"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "camera"
+   },
+   "layout": "top",
+   "voix": "Puis tu filmes, sans aucun matériel professionnel."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "texts": [
+    {
+     "t": "Ce n'est pas du talent :",
+     "size": "M"
+    },
+    {
+     "t": "un système.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "counter",
+    "from": 1,
+    "to": 3,
+    "label": "vidéos par idée",
+    "icon": "copy"
+   },
+   "layout": "top",
+   "voix": "Ce n'est pas du talent, c'est un système."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "texts": [
+    {
+     "t": "Tout est prêt :",
+     "size": "M"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "10 scripts prêts",
+     "Un calendrier 30 jours"
+    ]
+   },
+   "layout": "top",
+   "voix": "Tout est prêt, même quand la journée déborde."
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "Et ton audience",
+     "size": "M"
+    },
+    {
+     "t": "arrive.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "crowd",
+    "highlight": true
+   },
+   "layout": "top",
+   "pulse": true,
+   "voix": "Et semaine après semaine, ton audience finit par arriver."
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Développer",
+     "size": "L"
+    },
+    {
+     "t": "son business",
+     "size": "L"
+    },
+    {
+     "t": "sans publicité",
+     "size": "L",
+     "hl": true
+    },
+    {
+     "t": "vidéo · contenu · communauté",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "rocket-launch"
+   },
+   "layout": "top",
+   "voix": "La formation Développer son business sans publicité, étape par étape."
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG",
+   "voix": "Le lien est à l'écran."
+  }
+ ]
+}

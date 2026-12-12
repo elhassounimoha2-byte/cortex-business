@@ -1,0 +1,182 @@
+{
+ "titulo": "Promo SEO — Le Cortex Business",
+ "tema": "formation référencement Google",
+ "estilo_visual": "motion design flat, fond blanc #FDFDFD, navy #0B121F, turquoise #9CE6DE, sans IA générative",
+ "cenas": [
+  {
+   "n": 1,
+   "texto": "Ton site existe. Google ne le trouve pas.",
+   "inicio_s": 0.0,
+   "fim_s": 2.9,
+   "evenements_sonores": [
+    {
+     "t_s": 0.45,
+     "type": "apparition",
+     "description": "entrée du texte « Ton site existe. »"
+    },
+    {
+     "t_s": 2.95,
+     "type": "transition",
+     "description": "halo transition scène 1 -> 2"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "texto": "Tu cherches ton activité. Des concurrents ressortent… pas ton site.",
+   "inicio_s": 3.6,
+   "fim_s": 7.3,
+   "evenements_sonores": [
+    {
+     "t_s": 5.25,
+     "type": "apparition",
+     "description": "pop de la carte résultats Google"
+    },
+    {
+     "t_s": 7.35,
+     "type": "transition",
+     "description": "halo transition scène 2 -> 3"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "texto": "Côté visites : quasi rien.",
+   "inicio_s": 8.0,
+   "fim_s": 11.3,
+   "evenements_sonores": [
+    {
+     "t_s": 11.35,
+     "type": "transition",
+     "description": "halo transition scène 3 -> 4"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "texto": "La méthode : étape par étape (01 recherche de mots-clés, 02 optimisation, 03 contenu).",
+   "inicio_s": 12.0,
+   "fim_s": 15.1,
+   "evenements_sonores": [
+    {
+     "t_s": 12.1,
+     "type": "transition",
+     "description": "halo vers la méthode (étape par étape)"
+    },
+    {
+     "t_s": 15.15,
+     "type": "transition",
+     "description": "halo transition scène 4 -> 5"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "texto": "Tu trouves ce que tes clients tapent vraiment.",
+   "inicio_s": 15.8,
+   "fim_s": 19.5,
+   "evenements_sonores": [
+    {
+     "t_s": 17.75,
+     "type": "apparition",
+     "description": "pop carte mots-clés + barres"
+    },
+    {
+     "t_s": 19.55,
+     "type": "transition",
+     "description": "halo transition scène 5 -> 6"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "texto": "Tu réponds à une vraie question.",
+   "inicio_s": 20.2,
+   "fim_s": 23.5,
+   "evenements_sonores": [
+    {
+     "t_s": 21.85,
+     "type": "apparition",
+     "description": "pop carte « QUESTION »"
+    },
+    {
+     "t_s": 23.55,
+     "type": "transition",
+     "description": "halo transition scène 6 -> 7"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "texto": "Ta visibilité progresse.",
+   "inicio_s": 24.2,
+   "fim_s": 27.9,
+   "evenements_sonores": [
+    {
+     "t_s": 26.300000000000004,
+     "type": "glissement",
+     "description": "tracé progressif de la courbe de progression"
+    },
+    {
+     "t_s": 27.95,
+     "type": "transition",
+     "description": "halo transition scène 7 -> 8"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "texto": "Ton site apparaît.",
+   "inicio_s": 28.6,
+   "fim_s": 31.7,
+   "evenements_sonores": [
+    {
+     "t_s": 29.6,
+     "type": "validation",
+     "description": "« Ton site apparaît. » — mot-clé validé"
+    },
+    {
+     "t_s": 31.75,
+     "type": "transition",
+     "description": "halo transition scène 8 -> 9"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "texto": "La formation : Référencer son site sur Google de A à Z — 5 modules.",
+   "inicio_s": 32.4,
+   "fim_s": 36.1,
+   "evenements_sonores": [
+    {
+     "t_s": 32.5,
+     "type": "transition",
+     "description": "halo vers la présentation de la formation"
+    },
+    {
+     "t_s": 36.15,
+     "type": "transition",
+     "description": "halo transition scène 9 -> 10"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "texto": "Le Cortex Business — CTA site + Instagram.",
+   "inicio_s": 36.8,
+   "fim_s": 40.6,
+   "evenements_sonores": [
+    {
+     "t_s": 37.0,
+     "type": "apparition",
+     "description": "carte finale CTA Le Cortex Business"
+    },
+    {
+     "t_s": 39.4,
+     "type": "validation",
+     "description": "branding final site + Instagram"
+    }
+   ]
+  }
+ ]
+}

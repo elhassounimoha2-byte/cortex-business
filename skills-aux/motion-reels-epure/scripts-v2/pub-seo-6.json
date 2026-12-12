@@ -1,0 +1,222 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Ta cuisine vaut le détour. Mais ton client, lui, voit quoi ?",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Ta cuisine vaut",
+     "size": "M"
+    },
+    {
+     "t": "le détour.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "fork-knife"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Ce que voit ton client : trois concurrents, des avis, pas toi.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ce que voit ton",
+     "size": "M"
+    },
+    {
+     "t": "client :",
+     "size": "L"
+    }
+   ],
+   "visual": {
+    "kind": "icons",
+    "items": [
+     {
+      "icon": "fork-knife",
+      "label": "Menu"
+     },
+     {
+      "icon": "star",
+      "label": "Avis"
+     },
+     {
+      "icon": "map-pin",
+      "label": "Adresse"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Et toi ? Absent de la liste.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Et toi ?",
+     "size": "M"
+    },
+    {
+     "t": "Absent.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Pas de menu en ligne",
+     "Aucune photo",
+     "Horaires introuvables"
+    ],
+    "negative": true
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Montre tes plats : en photo, en vidéo, sur ta page.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Tes plats, filmés",
+     "size": "M"
+    },
+    {
+     "t": "et publiés.",
+     "size": "L",
+     "hl": "publiés"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "camera"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Fiche complète, avis répondus, photos fraîches chaque semaine.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ta fiche Google,",
+     "size": "M"
+    },
+    {
+     "t": "au complet.",
+     "size": "L",
+     "hl": "complet"
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "map-pin",
+      "label": "Fiche"
+     },
+     {
+      "icon": "star",
+      "label": "Avis"
+     },
+     {
+      "icon": "instagram-logo",
+      "label": "Posts"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et la salle se remplit, sans un euro de pub.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "La salle se remplit",
+     "size": "M"
+    },
+    {
+     "t": "elle-même.",
+     "size": "L",
+     "hl": "elle-même"
+    }
+   ],
+   "visual": {
+    "kind": "crowd",
+    "highlight": true
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Référencer son site sur Google de A à Z te montre tout.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Référencer",
+     "size": "L"
+    },
+    {
+     "t": "son site",
+     "size": "L"
+    },
+    {
+     "t": "sur Google",
+     "size": "XL",
+     "hl": true
+    },
+    {
+     "t": "de A à Z · 7 modules",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "trophy"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

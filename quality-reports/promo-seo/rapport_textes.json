@@ -1,0 +1,25 @@
+{
+  "coherence_script_ecran": {
+    "textes_scenes": 24,
+    "textes_readme": 25,
+    "absents_du_readme": [],
+    "absents_de_lecran": [],
+    "hors_recit_toleres": [
+      "@le_cortex_business",
+      "le-cortex-business.netlify.app"
+    ]
+  },
+  "orthographe": {
+    "doutes": [],
+    "note": "mots inconnus du lexique local : à confirmer par lecture VLM"
+  },
+  "mise_en_page": {
+    "frames_controlees": 37,
+    "hors_zone_securite": [],
+    "zone_x": [
+      24,
+      1056
+    ]
+  },
+  "statut": "VALIDÉ"
+}

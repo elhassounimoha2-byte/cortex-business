@@ -1,0 +1,223 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Une faute de saisie, un désastre ?",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Une faute",
+     "size": "M"
+    },
+    {
+     "t": "de saisie,",
+     "size": "L"
+    },
+    {
+     "t": "un désastre.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "warning"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Un chiffre inversé, et tout le fichier ment.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Tout le fichier",
+     "size": "M"
+    },
+    {
+     "t": "ment.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Montants inversés",
+     "Doublons oubliés",
+     "Dates impossibles"
+    ],
+    "negative": true
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Des contrôles automatiques vérifient, à ta place.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Des contrôles",
+     "size": "M"
+    },
+    {
+     "t": "automatiques.",
+     "size": "L",
+     "hl": "auto"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "gear"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Chaque erreur est signalée avant de coûter cher.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Chaque erreur",
+     "size": "M"
+    },
+    {
+     "t": "signalée.",
+     "size": "L",
+     "hl": "signalée"
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "gear",
+      "label": "Contrôle"
+     },
+     {
+      "icon": "warning",
+      "label": "Alerte"
+     },
+     {
+      "icon": "check-circle",
+      "label": "Fichier sain"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Tu valides tes chiffres, avec certitude.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Tu valides",
+     "size": "M"
+    },
+    {
+     "t": "avec certitude.",
+     "size": "L",
+     "hl": "certitude"
+    }
+   ],
+   "visual": {
+    "kind": "compare",
+    "left": {
+     "icon": "x-circle",
+     "title": "Avant",
+     "sub": "doute"
+    },
+    "right": {
+     "icon": "check-circle",
+     "title": "Après",
+     "sub": "certitude"
+    }
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et tes fichiers deviennent dignes de confiance.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Tes fichiers",
+     "size": "M"
+    },
+    {
+     "t": "dignes de foi.",
+     "size": "L",
+     "hl": "confiance"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "erreurs",
+     "fiabilité"
+    ],
+    "tag": "FIABLE"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Maîtriser Excel de A à Z t'apprend, par la pratique.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Maîtriser Excel",
+     "size": "L",
+     "hl": "Excel"
+    },
+    {
+     "t": "de A a Z",
+     "size": "L"
+    },
+    {
+     "t": "20 chapitres · corrigés",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "medal"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Tu attends le bon moment depuis des mois. Il ne viendra pas.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "30 jours pour",
+     "size": "M"
+    },
+    {
+     "t": "te lancer.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "flag"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Le bon moment n'existe pas. Un plan, si.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Le bon moment,",
+     "size": "M"
+    },
+    {
+     "t": "c'est un plan.",
+     "size": "L",
+     "hl": "plan"
+    }
+   ],
+   "visual": {
+    "kind": "icons",
+    "items": [
+     {
+      "icon": "clock",
+      "label": "Attente"
+     },
+     {
+      "icon": "calendar-check",
+      "label": "30 jours"
+     },
+     {
+      "icon": "flag",
+      "label": "Lancement"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Quatre semaines, quatre étapes, un vrai lancement.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Quatre semaines,",
+     "size": "M"
+    },
+    {
+     "t": "quatre étapes.",
+     "size": "L",
+     "hl": "étapes"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Semaine 1 : poser les bases",
+     "Semaine 2 : montrer",
+     "Semaine 3 : parler"
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Un jour, une action. Rien de plus.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Un jour,",
+     "size": "M"
+    },
+    {
+     "t": "une action.",
+     "size": "L",
+     "hl": "action"
+    }
+   ],
+   "visual": {
+    "kind": "counter",
+    "from": 0,
+    "to": 30,
+    "label": "jours pour se lancer",
+    "icon": "calendar-check"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Tu commences aujourd'hui, comme tout le monde.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Tu commences",
+     "size": "M"
+    },
+    {
+     "t": "aujourd'hui.",
+     "size": "L",
+     "hl": "aujourd'hui"
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "calendar-check",
+      "label": "Jour 1"
+     },
+     {
+      "icon": "camera",
+      "label": "Jour 15"
+     },
+     {
+      "icon": "flag",
+      "label": "Jour 30"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et au jour 30, c'est parti pour de vrai.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Jour 30 :",
+     "size": "M"
+    },
+    {
+     "t": "c'est parti.",
+     "size": "L",
+     "hl": "parti"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "jour 0",
+     "jour 30"
+    ],
+    "tag": "LANCEMENT"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Développer son business sans publicité te guide, pas à pas.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Développer",
+     "size": "L"
+    },
+    {
+     "t": "son business",
+     "size": "L"
+    },
+    {
+     "t": "sans publicité",
+     "size": "L",
+     "hl": true
+    },
+    {
+     "t": "vidéo · contenu · communauté",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "rocket-launch"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

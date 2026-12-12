@@ -1,0 +1,206 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "camera": 0,
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "tu crées 30 posts,",
+     "size": "M"
+    },
+    {
+     "t": "en 1 heure ?",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "robot"
+   },
+   "voix": "Un mois de contenu en une heure : voilà ce que l'IA bien utilisée te permet."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "ce n'est pas magique,",
+     "size": "M"
+    },
+    {
+     "t": "c'est un outil.",
+     "size": "L",
+     "hl": "outil"
+    }
+   ],
+   "visual": {
+    "kind": "proscons",
+    "pros": [
+     "Des idées à la demande",
+     "Des scripts structurés",
+     "Un premier jet rapide"
+    ],
+    "cons": [
+     "À guider",
+     "À vérifier",
+     "À personnaliser"
+    ]
+   },
+   "voix": "L'IA a des points forts et des limites. Regarde les deux."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "tu demandes,",
+     "size": "M"
+    },
+    {
+     "t": "puis tu publies.",
+     "size": "L",
+     "hl": "publies"
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "chat-circle-text",
+      "label": "Tu demandes"
+     },
+     {
+      "icon": "pencil-simple",
+      "label": "Tu ajustes"
+     },
+     {
+      "icon": "paper-plane-tilt",
+      "label": "Tu publies"
+     }
+    ]
+   },
+   "voix": "Tu demandes, tu ajustes, tu publies."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "tu reçois des prompts",
+     "size": "M"
+    },
+    {
+     "t": "tout prêts.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icons",
+    "items": [
+     {
+      "icon": "lightbulb",
+      "label": "Idées"
+     },
+     {
+      "icon": "pencil-simple",
+      "label": "Scripts"
+     },
+     {
+      "icon": "chart-line-up",
+      "label": "Analyse"
+     }
+    ]
+   },
+   "voix": "Tu reçois des prompts prêts pour les idées et les scripts."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "tu publies",
+     "size": "M"
+    },
+    {
+     "t": "régulièrement.",
+     "size": "L",
+     "hl": "régulièrement"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "title": "Ta régularité",
+    "data": [
+     1,
+     2,
+     2,
+     3,
+     5
+    ]
+   },
+   "voix": "Et ta courbe de régularité finit par monter."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "pulse": true,
+   "layout": "bottom",
+   "rings": true,
+   "texts": [
+    {
+     "t": "la formation",
+     "size": "M"
+    },
+    {
+     "t": "Développer son business",
+     "size": "S",
+     "hl": "business"
+    },
+    {
+     "t": "sans pub.",
+     "size": "S",
+     "hl": "pub"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "graduation-cap"
+   },
+   "voix": "La formation Développer son business sans pub, pas à pas."
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

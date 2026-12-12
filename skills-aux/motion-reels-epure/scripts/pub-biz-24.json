@@ -1,0 +1,214 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Une communauté fidèle vaut mieux que mille passants.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Ta communauté,",
+     "size": "M"
+    },
+    {
+     "t": "ton moteur.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "users-three"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "On les rassemble, puis surtout, on les garde.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "On les rassemble,",
+     "size": "M"
+    },
+    {
+     "t": "on les garde.",
+     "size": "L",
+     "hl": "garde"
+    }
+   ],
+   "visual": {
+    "kind": "notif",
+    "items": [
+     {
+      "t": "Attention"
+     },
+     {
+      "t": "Échanges"
+     },
+     {
+      "t": "Fidélité"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Utile, réel, régulier : les trois seuls mots qui comptent.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Utile, réel,",
+     "size": "M"
+    },
+    {
+     "t": "régulier.",
+     "size": "L",
+     "hl": "régulier"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Du contenu utile",
+     "Des réponses réelles",
+     "Une présence régulière"
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Donne avant de demander, toujours.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Donne avant",
+     "size": "M"
+    },
+    {
+     "t": "de demander.",
+     "size": "L",
+     "hl": "demander"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "heart"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Donner, écouter : la vente devient presque naturelle.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "La vente devient",
+     "size": "M"
+    },
+    {
+     "t": "naturelle.",
+     "size": "L",
+     "hl": "naturelle"
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "Donner"
+     },
+     {
+      "t": "Écouter"
+     },
+     {
+      "t": "Vendre"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et ton moteur tourne, sans un euro de pub.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ton moteur",
+     "size": "M"
+    },
+    {
+     "t": "tourne.",
+     "size": "L",
+     "hl": "tourne"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "1 client",
+     "une communauté"
+    ],
+    "tag": "MOTEUR"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Développer son business sans publicité te guide, pas à pas.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Développer",
+     "size": "L"
+    },
+    {
+     "t": "son business",
+     "size": "L"
+    },
+    {
+     "t": "sans publicité",
+     "size": "L",
+     "hl": true
+    },
+    {
+     "t": "vidéo · contenu · communauté",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "rocket"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

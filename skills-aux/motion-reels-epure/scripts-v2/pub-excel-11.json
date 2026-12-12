@@ -1,0 +1,226 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Tes clients, tes séances, tes paiements : tout éparpillé.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Tes clients, tout",
+     "size": "M"
+    },
+    {
+     "t": "éparpillés.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "folder-open"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Trois classeurs, aucun suivi fiable.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Trois classeurs,",
+     "size": "M"
+    },
+    {
+     "t": "aucun suivi.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icons",
+    "items": [
+     {
+      "icon": "folder-open",
+      "label": "Fichiers"
+     },
+     {
+      "icon": "users-three",
+      "label": "Clients"
+     },
+     {
+      "icon": "warning",
+      "label": "Doublons"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Trente jours pour tout ranger, une étape par jour.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Trente jours",
+     "size": "M"
+    },
+    {
+     "t": "pour tout ranger.",
+     "size": "L",
+     "hl": "ranger"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Doublons de suivi",
+     "Paiements perdus",
+     "Séances non comptées"
+    ],
+    "negative": true
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Une étape par jour, rien de plus.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Une étape,",
+     "size": "M"
+    },
+    {
+     "t": "un jour.",
+     "size": "L",
+     "hl": "jour"
+    }
+   ],
+   "visual": {
+    "kind": "counter",
+    "from": 0,
+    "to": 30,
+    "label": "jours pour tout ranger",
+    "icon": "calendar-check"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Ton suivi se met à jour tout seul.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ton suivi devient",
+     "size": "M"
+    },
+    {
+     "t": "automatique.",
+     "size": "L",
+     "hl": "auto"
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "folder-open",
+      "label": "Fiches"
+     },
+     {
+      "icon": "lightning",
+      "label": "Formules"
+     },
+     {
+      "icon": "chart-line-up",
+      "label": "Suivi"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et ton activité entière tient dans un fichier.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ton activité tient",
+     "size": "M"
+    },
+    {
+     "t": "dans un fichier.",
+     "size": "L",
+     "hl": "fichier"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "jour 1",
+     "jour 30"
+    ],
+    "tag": "SUIVI"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Maîtriser Excel de A à Z t'apprend, par la pratique.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Maîtriser Excel",
+     "size": "L",
+     "hl": "Excel"
+    },
+    {
+     "t": "de A a Z",
+     "size": "L"
+    },
+    {
+     "t": "20 chapitres · corrigés",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "medal"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

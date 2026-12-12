@@ -1,0 +1,193 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "camera": 0,
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "tu postes chaque jour,",
+     "size": "M"
+    },
+    {
+     "t": "sans client ?",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "compass"
+   },
+   "voix": "Tu postes chaque jour sur les réseaux, et personne n'achète."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "tu ouvres trois comptes,",
+     "size": "M"
+    },
+    {
+     "t": "zéro effet.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Trois comptes ouverts",
+     "Des posts au hasard",
+     "Une audience dispersée"
+    ]
+   },
+   "voix": "Tu multiplies les comptes, et ton audience se disperse."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "choisis un canal,",
+     "size": "M"
+    },
+    {
+     "t": "maîtrise-le.",
+     "size": "L",
+     "hl": "maîtrise"
+    }
+   ],
+   "visual": {
+    "kind": "compare",
+    "left": {
+     "icon": "x-circle",
+     "title": "Partout",
+     "sub": "dilué, épuisé"
+    },
+    "right": {
+     "icon": "check-circle",
+     "title": "Un canal",
+     "sub": "choisi, net"
+    }
+   },
+   "voix": "Partout, tu te disperses. Sur un seul canal, tu deviens visible."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "tu appliques une méthode",
+     "size": "M"
+    },
+    {
+     "t": "qui marche.",
+     "size": "L",
+     "hl": "marche"
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "target",
+      "label": "Choisir"
+     },
+     {
+      "icon": "pencil-simple",
+      "label": "Créer"
+     },
+     {
+      "icon": "calendar-check",
+      "label": "Publier"
+     }
+    ]
+   },
+   "voix": "Tu choisis ton canal, tu crées, tu publies : voilà la méthode."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "tu passes à l'action,",
+     "size": "M"
+    },
+    {
+     "t": "30 jours.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "counter",
+    "from": 0,
+    "to": 30,
+    "label": "jours d'application",
+    "icon": "flag"
+   },
+   "voix": "Trente jours pour passer à l'action, sans te disperser."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "pulse": true,
+   "layout": "bottom",
+   "rings": true,
+   "texts": [
+    {
+     "t": "la formation",
+     "size": "M"
+    },
+    {
+     "t": "Développer son business",
+     "size": "S",
+     "hl": "business"
+    },
+    {
+     "t": "sans pub.",
+     "size": "S",
+     "hl": "pub"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "graduation-cap"
+   },
+   "voix": "La formation Développer son business sans pub, pas à pas."
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

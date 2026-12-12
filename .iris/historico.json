@@ -1,0 +1,20 @@
+{
+ "licoes": [
+  {
+   "tipo_assunto": "geral",
+   "alvo": "montagem",
+   "regra": "Les alertes visuelles vues sur les planches de contact (vignettes 250 px) doivent être confirmées sur une frame pleine résolution avant d'être enregistrées comme défauts.",
+   "vezes": 1,
+   "ultima": "2026-12-09"
+  }
+ ],
+ "videos": [
+  {
+   "video": "promo-seo",
+   "data": "2026-12-09",
+   "nota": 9.0,
+   "resumo": "Motion design propre : les 10 scènes suivent le script, aucune anomalie visuelle confirmée en pleine résolution, vidéo volontairement silencieuse (habillage sonore à venir).",
+   "refazer": []
+  }
+ ]
+}

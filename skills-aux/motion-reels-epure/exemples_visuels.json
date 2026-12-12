@@ -1,0 +1,1483 @@
+{
+ "_lisez_moi": "Catalogue officiel des visuels du lecteur motion-studio-2.html (v4, 57 kinds, extraits du code reel du lecteur). Pour chaque kind : description, champs (R = requis, O = optionnel), exemple de donnees pret a coller dans visual:{kind:..., ...}, duree conseillee en secondes. Les limites de textes des scenes restent celles de SKILL-v3 (S<=30, M<=24, L<=18, XL<=13).",
+ "icon": {
+  "description": "Icone Phosphor coloree (teinte auto par categorie ICONS_STYLE), trace progressif + halo + animation propre (16 comportements).",
+  "champs": {
+   "R": [
+    "name"
+   ],
+   "O": [
+    "at",
+    "scale",
+    "anim",
+    "shapes"
+   ]
+  },
+  "exemple": {
+   "kind": "icon",
+   "name": "rocket-launch",
+   "at": 0
+  },
+  "duree": 3
+ },
+ "grid": {
+  "description": "Grille de cartes avec une carte surlignee.",
+  "champs": {
+   "R": [],
+   "O": [
+    "cols",
+    "rows",
+    "highlight"
+   ]
+  },
+  "exemple": {
+   "kind": "grid",
+   "cols": 3,
+   "rows": 3,
+   "highlight": 4
+  },
+  "duree": 3
+ },
+ "crowd": {
+  "description": "Foule de silhouettes, une mise en avant.",
+  "champs": {
+   "R": [],
+   "O": [
+    "highlight"
+   ]
+  },
+  "exemple": {
+   "kind": "crowd",
+   "highlight": true
+  },
+  "duree": 3
+ },
+ "counter": {
+  "description": "Compteur anime avec icone et etiquette.",
+  "champs": {
+   "R": [
+    "to"
+   ],
+   "O": [
+    "from",
+    "prefix",
+    "suffix",
+    "label",
+    "icon",
+    "shapes"
+   ]
+  },
+  "exemple": {
+   "kind": "counter",
+   "from": 0,
+   "to": 90,
+   "suffix": " jours",
+   "label": "pour remonter",
+   "icon": "timer"
+  },
+  "duree": 4
+ },
+ "bars": {
+  "description": "Histogramme vertical (max 4 barres).",
+  "champs": {
+   "R": [
+    "items"
+   ],
+   "O": [
+    "highlight"
+   ]
+  },
+  "exemple": {
+   "kind": "bars",
+   "items": [
+    {
+     "label": "Video",
+     "value": 1200,
+     "display": "x12"
+    },
+    {
+     "label": "Posts",
+     "value": 800
+    },
+    {
+     "label": "Story",
+     "value": 450
+    }
+   ],
+   "highlight": 0
+  },
+  "duree": 3
+ },
+ "curve": {
+  "description": "Courbe dans une carte, etiquette Avant/Apres.",
+  "champs": {
+   "R": [],
+   "O": [
+    "labels",
+    "tag"
+   ]
+  },
+  "exemple": {
+   "kind": "curve",
+   "labels": [
+    "Invisible",
+    "Visible"
+   ],
+   "tag": "90 jours"
+  },
+  "duree": 3
+ },
+ "slider": {
+  "description": "Curseur de progression avec valeur.",
+  "champs": {
+   "R": [],
+   "O": [
+    "value",
+    "suffix"
+   ]
+  },
+  "exemple": {
+   "kind": "slider",
+   "value": 100,
+   "suffix": "%"
+  },
+  "duree": 3
+ },
+ "card": {
+  "description": "Carte avec lignes de texte et icone.",
+  "champs": {
+   "R": [
+    "lines"
+   ],
+   "O": [
+    "icon",
+    "shapes",
+    "fill"
+   ]
+  },
+  "exemple": {
+   "kind": "card",
+   "lines": [
+    {
+     "size": "M",
+     "t": "Un point par jour"
+    },
+    {
+     "size": "L",
+     "t": "Zero blabla"
+    }
+   ],
+   "icon": "check-circle"
+  },
+  "duree": 4
+ },
+ "list": {
+  "description": "Liste de 2-4 cartes avec coches (ou croix si negative).",
+  "champs": {
+   "R": [
+    "items"
+   ],
+   "O": [
+    "negative"
+   ]
+  },
+  "exemple": {
+   "kind": "list",
+   "items": [
+    "Formules effacees",
+    "References cassees"
+   ]
+  },
+  "duree": 4
+ },
+ "pills": {
+  "description": "Pile de pilules texte (<=28 caracteres).",
+  "champs": {
+   "R": [
+    "items"
+   ]
+  },
+  "exemple": {
+   "kind": "pills",
+   "items": [
+    "Questions frequentes",
+    "Comparatifs",
+    "Guides"
+   ]
+  },
+  "duree": 3
+ },
+ "compare": {
+  "description": "Deux cartes cote a cote (title<=8, sub<=16).",
+  "champs": {
+   "R": [
+    "left",
+    "right"
+   ]
+  },
+  "exemple": {
+   "kind": "compare",
+   "left": {
+    "icon": "eye-slash",
+    "title": "Invisible",
+    "sub": "page 5"
+   },
+   "right": {
+    "icon": "eye",
+    "title": "Vu",
+    "sub": "page 1"
+   }
+  },
+  "duree": 4
+ },
+ "orbit": {
+  "description": "Icone centrale + satellites en orbite.",
+  "champs": {
+   "R": [],
+   "O": [
+    "icon",
+    "items",
+    "at"
+   ]
+  },
+  "exemple": {
+   "kind": "orbit",
+   "icon": "globe",
+   "items": [
+    "user",
+    "gear",
+    "chart-line-up"
+   ]
+  },
+  "duree": 3
+ },
+ "flow": {
+  "description": "Chaine d'etapes flechees (label <=18).",
+  "champs": {
+   "R": [
+    "items"
+   ],
+   "O": []
+  },
+  "exemple": {
+   "kind": "flow",
+   "labels": [
+    "Ils cherchent",
+    "Ils te trouvent",
+    "Ils t'appellent"
+   ]
+  },
+  "duree": 4
+ },
+ "icons": {
+  "description": "Rangee d'icones animees avec labels (label <=12).",
+  "champs": {
+   "R": [
+    "items"
+   ],
+   "O": []
+  },
+  "exemple": {
+   "kind": "icons",
+   "items": [
+    {
+     "icon": "pencil-simple",
+     "label": "Ecris"
+    },
+    {
+     "icon": "video",
+     "label": "Filme"
+    },
+    {
+     "icon": "upload-simple",
+     "label": "Publie"
+    }
+   ]
+  },
+  "duree": 4
+ },
+ "checklist": {
+  "description": "Bloc v4 : liste a coches avec barre de titre.",
+  "champs": {
+   "R": [
+    "items"
+   ],
+   "O": [
+    "title"
+   ]
+  },
+  "exemple": {
+   "kind": "checklist",
+   "title": "Au programme",
+   "items": [
+    "Poser les bases",
+    "Ecrire sa page",
+    "Publier chaque jour",
+    "Mesurer"
+   ]
+  },
+  "duree": 4
+ },
+ "funnel": {
+  "description": "Bloc v4 : entonnoir de conversion etage.",
+  "champs": {
+   "R": [
+    "steps"
+   ],
+   "O": [
+    "title"
+   ]
+  },
+  "exemple": {
+   "kind": "funnel",
+   "title": "Le parcours",
+   "steps": [
+    {
+     "label": "Vues",
+     "value": 10000
+    },
+    {
+     "label": "Clics",
+     "value": 900
+    },
+    {
+     "label": "Prospects",
+     "value": 220
+    },
+    {
+     "label": "Ventes",
+     "value": 31
+    }
+   ]
+  },
+  "duree": 4
+ },
+ "kanban2": {
+  "description": "Bloc v4 : tableau kanban 3 colonnes.",
+  "champs": {
+   "R": [
+    "cols"
+   ],
+   "O": [
+    "title"
+   ]
+  },
+  "exemple": {
+   "kind": "kanban2",
+   "title": "Ton organisation",
+   "cols": [
+    {
+     "title": "A faire",
+     "cards": [
+      "Ecrire le script"
+     ]
+    },
+    {
+     "title": "En cours",
+     "cards": [
+      "Monter"
+     ]
+    },
+    {
+     "title": "Fait",
+     "cards": [
+      "Publier"
+     ]
+    }
+   ]
+  },
+  "duree": 4
+ },
+ "radar": {
+  "description": "Bloc v4 : radar 5 axes.",
+  "champs": {
+   "R": [
+    "axes"
+   ],
+   "O": [
+    "title"
+   ]
+  },
+  "exemple": {
+   "kind": "radar",
+   "title": "Ton profil",
+   "axes": [
+    {
+     "label": "Contenu",
+     "value": 80
+    },
+    {
+     "label": "Vente",
+     "value": 45
+    },
+    {
+     "label": "Technique",
+     "value": 65
+    }
+   ]
+  },
+  "duree": 4
+ },
+ "table2": {
+  "description": "Bloc v4 : tableau avant/apres avec coches.",
+  "champs": {
+   "R": [
+    "cols",
+    "rows"
+   ],
+   "O": [
+    "title"
+   ]
+  },
+  "exemple": {
+   "kind": "table2",
+   "title": "Ce qui change",
+   "cols": [
+    "Avant",
+    "Apres"
+   ],
+   "rows": [
+    [
+     "Visibilite",
+     false,
+     true
+    ],
+    [
+     "Ventes",
+     false,
+     true
+    ]
+   ]
+  },
+  "duree": 4
+ },
+ "bars_h": {
+  "description": "Bloc v4 : barres horizontales (classement).",
+  "champs": {
+   "R": [
+    "items"
+   ],
+   "O": [
+    "title"
+   ]
+  },
+  "exemple": {
+   "kind": "bars_h",
+   "title": "Le classement",
+   "items": [
+    {
+     "label": "Video",
+     "value": 1200
+    },
+    {
+     "label": "Post",
+     "value": 800
+    }
+   ]
+  },
+  "duree": 3
+ },
+ "waterfall": {
+  "description": "Bloc v4 : cascade positive/negative (ex CA).",
+  "champs": {
+   "R": [
+    "items"
+   ],
+   "O": [
+    "title"
+   ]
+  },
+  "exemple": {
+   "kind": "waterfall",
+   "title": "Ou va ton CA",
+   "items": [
+    {
+     "label": "Prix",
+     "value": 100
+    },
+    {
+     "label": "Pub",
+     "value": -25
+    },
+    {
+     "label": "Net",
+     "value": 65
+    }
+   ]
+  },
+  "duree": 4
+ },
+ "kpis": {
+  "description": "Bloc v4 : rangee de cartes chiffres cles (v4fit anti-debordement).",
+  "champs": {
+   "R": [
+    "kpis"
+   ],
+   "O": [
+    "title"
+   ]
+  },
+  "exemple": {
+   "kind": "kpis",
+   "title": "Les chiffres",
+   "kpis": [
+    {
+     "label": "Vues",
+     "value": 120000
+    },
+    {
+     "label": "Ventes",
+     "value": 127
+    }
+   ]
+  },
+  "duree": 3
+ },
+ "pricing": {
+  "description": "Bloc v4 : 3 offres de prix avec recommande.",
+  "champs": {
+   "R": [
+    "plans"
+   ],
+   "O": [
+    "title"
+   ]
+  },
+  "exemple": {
+   "kind": "pricing",
+   "title": "Nos offres",
+   "plans": [
+    {
+     "name": "Solo",
+     "price": 29,
+     "feat": [
+      "Acces complet"
+     ]
+    },
+    {
+     "name": "Pro",
+     "price": 79,
+     "star": true,
+     "feat": [
+      "Tout Solo",
+      "Coaching"
+     ]
+    }
+   ]
+  },
+  "duree": 4
+ },
+ "chat": {
+  "description": "Bloc v4 : bulles de conversation.",
+  "champs": {
+   "R": [
+    "msgs"
+   ],
+   "O": [
+    "title"
+   ]
+  },
+  "exemple": {
+   "kind": "chat",
+   "title": "La conversation",
+   "msgs": [
+    {
+     "me": false,
+     "text": "Tu fais quoi ?"
+    },
+    {
+     "me": true,
+     "text": "Je vends en ligne"
+    }
+   ]
+  },
+  "duree": 4
+ },
+ "gauge": {
+  "description": "Bloc v4 : jauge demi-cercle (v4fit sur la valeur).",
+  "champs": {
+   "R": [
+    "value"
+   ],
+   "O": [
+    "title",
+    "label"
+   ]
+  },
+  "exemple": {
+   "kind": "gauge",
+   "title": "Ton score",
+   "value": 82,
+   "label": "Score de visibilite"
+  },
+  "duree": 3
+ },
+ "radial": {
+  "description": "Bloc v4 : anneau de progression + pourcentage.",
+  "champs": {
+   "R": [
+    "value"
+   ],
+   "O": [
+    "title",
+    "label"
+   ]
+  },
+  "exemple": {
+   "kind": "radial",
+   "title": "Ou tu en es",
+   "value": 64,
+   "label": "de la formation"
+  },
+  "duree": 3
+ },
+ "donut": {
+  "description": "Bloc v4 : anneau de repartition avec centre.",
+  "champs": {
+   "R": [
+    "slices"
+   ],
+   "O": [
+    "title",
+    "center",
+    "centerLabel"
+   ]
+  },
+  "exemple": {
+   "kind": "donut",
+   "title": "Repartition",
+   "center": 78,
+   "centerLabel": "fait au top 3",
+   "slices": [
+    {
+     "label": "Video",
+     "value": 45
+    },
+    {
+     "label": "Post",
+     "value": 35
+    }
+   ]
+  },
+  "duree": 3
+ },
+ "sparkline_kpi": {
+  "description": "Bloc v4 : mini-courbe + grand chiffre (v4fit).",
+  "champs": {
+   "R": [
+    "value",
+    "data"
+   ],
+   "O": [
+    "label",
+    "suffix"
+   ]
+  },
+  "exemple": {
+   "kind": "sparkline_kpi",
+   "label": "Abonnes ce mois",
+   "value": 1240,
+   "suffix": " +18 %",
+   "data": [
+    10,
+    18,
+    28,
+    45,
+    58
+   ]
+  },
+  "duree": 3
+ },
+ "invoice": {
+  "description": "Bloc v4 : facture avec total (v4fit).",
+  "champs": {
+   "R": [
+    "lines"
+   ],
+   "O": [
+    "title"
+   ]
+  },
+  "exemple": {
+   "kind": "invoice",
+   "title": "Facture",
+   "lines": [
+    {
+     "label": "Formation",
+     "amount": 297
+    },
+    {
+     "label": "Fichiers",
+     "amount": 49
+    }
+   ]
+  },
+  "duree": 4
+ },
+ "profile2": {
+  "description": "Bloc v4 : profil reseau avec stats.",
+  "champs": {
+   "R": [
+    "name",
+    "stats"
+   ],
+   "O": [
+    "handle"
+   ]
+  },
+  "exemple": {
+   "kind": "profile2",
+   "name": "Cortex Business",
+   "handle": "@le_cortex_business",
+   "stats": [
+    {
+     "label": "Abonnes",
+     "value": 12400
+    }
+   ]
+  },
+  "duree": 3
+ },
+ "reviews": {
+  "description": "Bloc v4 : avis clients avec etoiles.",
+  "champs": {
+   "R": [
+    "list"
+   ],
+   "O": [
+    "title"
+   ]
+  },
+  "exemple": {
+   "kind": "reviews",
+   "title": "Ils en parlent",
+   "list": [
+    {
+     "stars": 5,
+     "text": "J ai double mes ventes.",
+     "author": "Karim B."
+    }
+   ]
+  },
+  "duree": 4
+ },
+ "scatter": {
+  "description": "Bloc v4 : nuage de points.",
+  "champs": {
+   "R": [
+    "points"
+   ],
+   "O": [
+    "title",
+    "label"
+   ]
+  },
+  "exemple": {
+   "kind": "scatter",
+   "title": "Les donnees",
+   "points": [
+    20,
+    45,
+    70,
+    88
+   ],
+   "label": "Engagement"
+  },
+  "duree": 3
+ },
+ "heatmap": {
+  "description": "Bloc v4 : grille de chaleur lignes x creneaux.",
+  "champs": {
+   "R": [
+    "rows"
+   ],
+   "O": [
+    "title"
+   ]
+  },
+  "exemple": {
+   "kind": "heatmap",
+   "title": "Les moments forts",
+   "rows": [
+    {
+     "label": "Lundi",
+     "cells": [
+      2,
+      5,
+      8,
+      6,
+      3,
+      1
+     ]
+    },
+    {
+     "label": "Vendredi",
+     "cells": [
+      6,
+      8,
+      7,
+      4,
+      3,
+      1
+     ]
+    }
+   ]
+  },
+  "duree": 4
+ },
+ "pie": {
+  "description": "Graphique v4 : camembert.",
+  "champs": {
+   "R": [
+    "slices"
+   ],
+   "O": [
+    "title"
+   ]
+  },
+  "exemple": {
+   "kind": "pie",
+   "title": "Tes canaux",
+   "slices": [
+    {
+     "label": "Video",
+     "value": 50
+    },
+    {
+     "label": "Posts",
+     "value": 30
+    }
+   ]
+  },
+  "duree": 3
+ },
+ "matrix": {
+  "description": "Graphique v4 : matrice d'inclusion croix/coches.",
+  "champs": {
+   "R": [
+    "cols",
+    "rows"
+   ],
+   "O": [
+    "title"
+   ]
+  },
+  "exemple": {
+   "kind": "matrix",
+   "title": "Ce qui est inclus",
+   "cols": [
+    "Gratuit",
+    "Pro"
+   ],
+   "rows": [
+    {
+     "label": "Formations",
+     "cells": [
+      true,
+      true
+     ]
+    },
+    {
+     "label": "Coaching",
+     "cells": [
+      false,
+      true
+     ]
+    }
+   ]
+  },
+  "duree": 4
+ },
+ "area": {
+  "description": "Graphique v4 : aire sous la courbe (2 a 6 valeurs).",
+  "champs": {
+   "R": [
+    "data"
+   ],
+   "O": [
+    "title",
+    "label"
+   ]
+  },
+  "exemple": {
+   "kind": "area",
+   "title": "La progression",
+   "data": [
+    12,
+    25,
+    40,
+    78
+   ],
+   "label": "Vues"
+  },
+  "duree": 3
+ },
+ "bars_group": {
+  "description": "Graphique v4 : barres groupees (2-4 groupes, 1-3 valeurs par groupe).",
+  "champs": {
+   "R": [
+    "groups"
+   ],
+   "O": [
+    "title",
+    "legend"
+   ]
+  },
+  "exemple": {
+   "kind": "bars_group",
+   "title": "Avant / Apres",
+   "legend": "Barre claire = apres",
+   "groups": [
+    {
+     "label": "Portee",
+     "values": [
+      10,
+      45
+     ]
+    },
+    {
+     "label": "Ventes",
+     "values": [
+      4,
+      22
+     ]
+    }
+   ]
+  },
+  "duree": 4
+ },
+ "bars_stack": {
+  "description": "Graphique v4 : barres empilees (2-4 groupes, 1-3 parts).",
+  "champs": {
+   "R": [
+    "groups"
+   ],
+   "O": [
+    "title"
+   ]
+  },
+  "exemple": {
+   "kind": "bars_stack",
+   "title": "La repartition",
+   "groups": [
+    {
+     "label": "Lun",
+     "values": [
+      3,
+      5
+     ]
+    },
+    {
+     "label": "Mar",
+     "values": [
+      6,
+      2
+     ]
+    }
+   ]
+  },
+  "duree": 4
+ },
+ "bubble": {
+  "description": "Graphique v4 : bulles proportionnelles (2 a 5).",
+  "champs": {
+   "R": [
+    "bubbles"
+   ],
+   "O": [
+    "title"
+   ]
+  },
+  "exemple": {
+   "kind": "bubble",
+   "title": "Le poids de chaque poste",
+   "bubbles": [
+    {
+     "label": "Publicite",
+     "value": 45
+    },
+    {
+     "label": "Contenu",
+     "value": 30
+    },
+    {
+     "label": "Outils",
+     "value": 12
+    }
+   ]
+  },
+  "duree": 3
+ },
+ "calendar": {
+  "description": "Graphique v4 : calendrier du mois avec jours coches (1 a 31).",
+  "champs": {
+   "R": [
+    "days"
+   ],
+   "O": [
+    "title"
+   ]
+  },
+  "exemple": {
+   "kind": "calendar",
+   "title": "Ce mois-ci",
+   "days": [
+    1,
+    2,
+    3,
+    5,
+    8,
+    9,
+    10,
+    12
+   ]
+  },
+  "duree": 3
+ },
+ "cycle": {
+  "description": "Bloc v4 : cercle de 2 a 4 etapes en rotation.",
+  "champs": {
+   "R": [
+    "steps"
+   ],
+   "O": [
+    "title"
+   ]
+  },
+  "exemple": {
+   "kind": "cycle",
+   "title": "Le cercle vertueux",
+   "steps": [
+    {
+     "label": "Publier"
+    },
+    {
+     "label": "Attirer"
+    },
+    {
+     "label": "Vendre"
+    },
+    {
+     "label": "Reinvestir"
+    }
+   ]
+  },
+  "duree": 4
+ },
+ "dashboard": {
+  "description": "Graphique v4 : tableau de bord (KPI + 3 mini-graphes).",
+  "champs": {
+   "R": [
+    "data"
+   ],
+   "O": [
+    "title",
+    "kpi",
+    "split"
+   ]
+  },
+  "exemple": {
+   "kind": "dashboard",
+   "title": "Le pilotage",
+   "kpi": {
+    "label": "Vues du mois",
+    "value": 12400
+   },
+   "data": [
+    30,
+    55,
+    40,
+    80
+   ]
+  },
+  "duree": 4
+ },
+ "line": {
+  "description": "Graphique v4 : courbe simple (2 a 6 points).",
+  "champs": {
+   "R": [
+    "data"
+   ],
+   "O": [
+    "title",
+    "label"
+   ]
+  },
+  "exemple": {
+   "kind": "line",
+   "title": "La progression",
+   "data": [
+    12,
+    25,
+    40,
+    78
+   ],
+   "label": "Vues"
+  },
+  "duree": 3
+ },
+ "line_multi": {
+  "description": "Graphique v4 : 2-3 courbes superposees.",
+  "champs": {
+   "R": [
+    "series"
+   ],
+   "O": [
+    "title"
+   ]
+  },
+  "exemple": {
+   "kind": "line_multi",
+   "title": "Les courbes",
+   "series": [
+    {
+     "label": "Avant",
+     "data": [
+      5,
+      8,
+      10,
+      12
+     ]
+    },
+    {
+     "label": "Apres",
+     "data": [
+      6,
+      18,
+      35,
+      60
+     ]
+    }
+   ]
+  },
+  "duree": 4
+ },
+ "menu": {
+  "description": "Bloc v4 : menu / liste de prestations (2 a 5 lignes).",
+  "champs": {
+   "R": [
+    "items"
+   ],
+   "O": [
+    "title"
+   ]
+  },
+  "exemple": {
+   "kind": "menu",
+   "title": "Au menu",
+   "items": [
+    {
+     "name": "Audit complet",
+     "price": "Offert"
+    },
+    {
+     "name": "Plan 30 jours",
+     "price": "Inclus"
+    }
+   ]
+  },
+  "duree": 4
+ },
+ "notifications": {
+  "description": "Bloc v4 : pile de notifications (2 a 4).",
+  "champs": {
+   "R": [
+    "items"
+   ],
+   "O": [
+    "title"
+   ]
+  },
+  "exemple": {
+   "kind": "notifications",
+   "title": "Sur ton telephone",
+   "items": [
+    {
+     "icon": "heart",
+     "text": "Nouveau message"
+    },
+    {
+     "icon": "bell",
+     "text": "Rappel de publication"
+    }
+   ]
+  },
+  "duree": 4
+ },
+ "phone": {
+  "description": "Bloc v4 : maquette de telephone avec conversation (1 a 3 messages).",
+  "champs": {
+   "R": [
+    "msgs"
+   ],
+   "O": [
+    "head"
+   ]
+  },
+  "exemple": {
+   "kind": "phone",
+   "head": "Instagram",
+   "msgs": [
+    {
+     "me": false,
+     "text": "Tu as vu la nouvelle offre ?"
+    },
+    {
+     "me": true,
+     "text": "Oui, je m'inscris !"
+    }
+   ]
+  },
+  "duree": 4
+ },
+ "podium": {
+  "description": "Bloc v4 : podium 3 places (1er au centre).",
+  "champs": {
+   "R": [
+    "items"
+   ],
+   "O": [
+    "title"
+   ]
+  },
+  "exemple": {
+   "kind": "podium",
+   "title": "Le podium",
+   "items": [
+    {
+     "label": "Toi"
+    },
+    {
+     "label": "Concurrent A"
+    },
+    {
+     "label": "Concurrent B"
+    }
+   ]
+  },
+  "duree": 3
+ },
+ "profile": {
+  "description": "Legacy (v1) : profil reseau anime. Preferer profile2 (v4).",
+  "champs": {
+   "R": [],
+   "O": [
+    "name",
+    "role",
+    "meta"
+   ]
+  },
+  "exemple": {
+   "kind": "profile",
+   "name": "Alex",
+   "role": "Coach",
+   "meta": "12k abonnes"
+  },
+  "duree": 3
+ },
+ "proscons": {
+  "description": "Bloc v4 : pour / contre en deux colonnes.",
+  "champs": {
+   "R": [
+    "pros",
+    "cons"
+   ],
+   "O": [
+    "title"
+   ]
+  },
+  "exemple": {
+   "kind": "proscons",
+   "title": "Le bilan",
+   "pros": [
+    "Automatise",
+    "Rapide"
+   ],
+   "cons": [
+    "Demande 30 jours"
+   ]
+  },
+  "duree": 4
+ },
+ "pyramid": {
+  "description": "Bloc v4 : pyramide de 2 a 4 niveaux.",
+  "champs": {
+   "R": [
+    "steps"
+   ],
+   "O": [
+    "title"
+   ]
+  },
+  "exemple": {
+   "kind": "pyramid",
+   "title": "La methode",
+   "steps": [
+    {
+     "label": "Visibilite"
+    },
+    {
+     "label": "Confiance"
+    },
+    {
+     "label": "Vente"
+    }
+   ]
+  },
+  "duree": 4
+ },
+ "ranking": {
+  "description": "Bloc v4 : classement (2 a 4 lignes, rang optionnel).",
+  "champs": {
+   "R": [
+    "items"
+   ],
+   "O": [
+    "title"
+   ]
+  },
+  "exemple": {
+   "kind": "ranking",
+   "title": "Le classement",
+   "items": [
+    {
+     "label": "Ton site",
+     "value": "#1",
+     "rank": 0
+    },
+    {
+     "label": "Concurrent",
+     "value": "#5",
+     "rank": 1
+    }
+   ]
+  },
+  "duree": 4
+ },
+ "roadmap": {
+  "description": "Bloc v4 : parcours en 2 a 4 etapes alternees.",
+  "champs": {
+   "R": [
+    "steps"
+   ],
+   "O": [
+    "title"
+   ]
+  },
+  "exemple": {
+   "kind": "roadmap",
+   "title": "Le parcours",
+   "steps": [
+    {
+     "title": "Semaine 1"
+    },
+    {
+     "title": "Semaine 2"
+    },
+    {
+     "title": "Semaine 3"
+    }
+   ]
+  },
+  "duree": 4
+ },
+ "swot": {
+  "description": "Bloc v4 : matrice SWOT en 4 cadrans (2 lignes max par cadran).",
+  "champs": {
+   "R": [
+    "s",
+    "w",
+    "o",
+    "t"
+   ],
+   "O": [
+    "title"
+   ]
+  },
+  "exemple": {
+   "kind": "swot",
+   "title": "Le bilan",
+   "s": [
+    "Contenu régulier"
+   ],
+   "w": [
+    "Pas de site"
+   ],
+   "o": [
+    "Recherche locale"
+   ],
+   "t": [
+    "Concurrence"
+   ]
+  },
+  "duree": 4
+ },
+ "testimonial": {
+  "description": "Bloc v4 : citation avec auteur.",
+  "champs": {
+   "R": [
+    "text"
+   ],
+   "O": [
+    "author"
+   ]
+  },
+  "exemple": {
+   "kind": "testimonial",
+   "text": "En 30 jours, j'ai signe mes 3 premiers clients.",
+   "author": "Sarah, cliente"
+  },
+  "duree": 3
+ },
+ "timeline": {
+  "description": "Bloc v4 : frise chronologique (2 a 4 etapes).",
+  "champs": {
+   "R": [
+    "steps"
+   ],
+   "O": [
+    "title"
+   ]
+  },
+  "exemple": {
+   "kind": "timeline",
+   "title": "Les 3 temps",
+   "steps": [
+    {
+     "title": "Jour 1",
+     "sub": "Audit"
+    },
+    {
+     "title": "Jour 15",
+     "sub": "Lancement"
+    },
+    {
+     "title": "Jour 30",
+     "sub": "Resultats"
+    }
+   ]
+  },
+  "duree": 4
+ },
+ "venn": {
+  "description": "Graphique v4 : 2 cercles qui se rejoignent (3e zone optionnelle).",
+  "champs": {
+   "R": [
+    "a",
+    "b"
+   ],
+   "O": [
+    "title",
+    "c"
+   ]
+  },
+  "exemple": {
+   "kind": "venn",
+   "title": "La combinaison",
+   "a": "Ton savoir",
+   "b": "L'IA",
+   "c": "Ton offre"
+  },
+  "duree": 3
+ }
+}

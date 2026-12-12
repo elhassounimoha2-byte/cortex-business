@@ -1,0 +1,25 @@
+{
+ "evenements": [
+  {
+   "categorie": "erreur_visuelle",
+   "date": "2026-12-09T17:22:31",
+   "cle": "audio:Aucune piste audio (LUFS None) — conforme au choix 'sans son' actuel, à compléte",
+   "seconde": 0.0,
+   "scene": 1,
+   "origine": "pipeline",
+   "verifie": "planches ÍRIS"
+  },
+  {
+   "categorie": "sound_design",
+   "date": "2026-12-09T17:22:31",
+   "cle": "pré-sélection provisoire : 4 sons fournis dans le dépôt original, répétitions attendues",
+   "verifie": "plan_sonore.json + contrôles étape 5"
+  },
+  {
+   "categorie": "validation",
+   "date": "2026-12-09T17:22:31",
+   "cle": "promo-seo v1 : mix validé sans saturation, sync A/V vérifiée par volumedetect",
+   "verifie": "validation_finale.md + volumedetect"
+  }
+ ]
+}

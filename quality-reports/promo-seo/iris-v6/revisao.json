@@ -1,0 +1,11 @@
+{
+  "nota": 9.5,
+  "problemas": [],
+  "refazer": [],
+  "licoes": [
+    "Bug racine trouvé par balayage temporel : à 20.20 s, un cumul flottant (19.5 + 0.7 = 20.199999999999996) faisait tomber 1-2 frames dans le cas par défaut de frame_for -> écran final flashé. Corrigé par garde-fous epsilon.",
+    "Transition reveal réécrite : voile turquoise qui s'estompe sur place (0.42 s) au lieu d'un disque rétrécissant au-dessus de la scène entrante (artefact « plan intru »).",
+    "Les textes « coupés » signalés par le VLM sur les planches correspondent aux entrées progressives (t0 échelonnés + flou 420 ms), jamais à des défauts de rendu.",
+    "Le texte des étapes s4 (disparu à cause d'un Drawable périmé après alpha_composite dans la v5) est de retour, vérifié par mesure pixel dans la vidéo rendue (5071/8906/6172 px d'encre)."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "sfxmint",
+  "displayName": "SFXMint",
+  "version": "1.1.0",
+  "description": "Free CC0 sound effects for apps and games: find a sound by event, set or description and download it into the project.",
+  "author": {
+    "name": "SFXMint",
+    "url": "https://sfxmint.com"
+  },
+  "homepage": "https://sfxmint.com",
+  "repository": "https://github.com/sfxmint/sfxmint-mcp",
+  "license": "CC0-1.0",
+  "keywords": [
+    "sound-effects",
+    "audio",
+    "game-audio",
+    "cc0",
+    "mcp"
+  ],
+  "icon": "./assets/icon.png",
+  "privacyPolicyUrl": "https://sfxmint.com/privacy",
+  "termsOfServiceUrl": "https://sfxmint.com/terms",
+  "supportUrl": "https://github.com/sfxmint/sfxmint-mcp/issues",
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "SFXMint API key",
+      "description": "Optional. Search works without a key; downloads take a free key from https://sfxmint.com/key (3 sounds a day).",
+      "sensitive": true
+    }
+  }
+}

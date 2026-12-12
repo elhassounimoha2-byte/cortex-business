@@ -1,0 +1,227 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Tu travailles énormément. Mais rien ne grandit vraiment.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Tu travailles trop,",
+     "size": "M"
+    },
+    {
+     "t": "pour rien.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "hourglass"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Être occupé n'est pas être productif.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Occupé n'est pas",
+     "size": "M"
+    },
+    {
+     "t": "productif.",
+     "size": "L",
+     "hl": "productif"
+    }
+   ],
+   "visual": {
+    "kind": "icons",
+    "items": [
+     {
+      "icon": "hourglass",
+      "label": "Temps perdu"
+     },
+     {
+      "icon": "calendar-check",
+      "label": "Tâches"
+     },
+     {
+      "icon": "chart-line-up",
+      "label": "Résultats"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Les détails te bouffent le temps des vraies tâches.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Le détail te",
+     "size": "M"
+    },
+    {
+     "t": "bouffe le temps.",
+     "size": "L",
+     "hl": "temps"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Peaufiner sans fin",
+     "Changer de thème",
+     "Regarder les autres"
+    ],
+    "negative": true
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Une priorité par jour, pas dix.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Une priorité,",
+     "size": "M"
+    },
+    {
+     "t": "par jour.",
+     "size": "L",
+     "hl": "jour"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "target"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Choisir, bloquer du temps, mesurer. Fais moins, finis tout.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Fais moins,",
+     "size": "M"
+    },
+    {
+     "t": "finis tout.",
+     "size": "L",
+     "hl": "tout"
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "target",
+      "label": "Choisir"
+     },
+     {
+      "icon": "calendar-check",
+      "label": "Bloquer"
+     },
+     {
+      "icon": "chart-line-up",
+      "label": "Mesurer"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et ton business avance enfin, dans le bon sens.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ton business",
+     "size": "M"
+    },
+    {
+     "t": "avance enfin.",
+     "size": "L",
+     "hl": "enfin"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "dispersé",
+     "aligné"
+    ],
+    "tag": "FOCUS"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Développer son business sans publicité te guide, pas à pas.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Développer",
+     "size": "L"
+    },
+    {
+     "t": "son business",
+     "size": "L"
+    },
+    {
+     "t": "sans publicité",
+     "size": "L",
+     "hl": true
+    },
+    {
+     "t": "vidéo · contenu · communauté",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "rocket-launch"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

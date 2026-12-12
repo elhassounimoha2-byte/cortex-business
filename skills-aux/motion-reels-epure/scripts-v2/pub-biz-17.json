@@ -1,0 +1,227 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Ta page ressemble aux autres. C'est pour ça qu'elle ne vend pas.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Ta page ne",
+     "size": "M"
+    },
+    {
+     "t": "vend rien.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "person"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "On te juge en trois secondes, comme partout.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Trois secondes",
+     "size": "M"
+    },
+    {
+     "t": "pour convaincre.",
+     "size": "L",
+     "hl": "convaincre"
+    }
+   ],
+   "visual": {
+    "kind": "icons",
+    "items": [
+     {
+      "icon": "person",
+      "label": "Profil"
+     },
+     {
+      "icon": "star",
+      "label": "Preuves"
+     },
+     {
+      "icon": "question",
+      "label": "Offre"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Trois détails coûtent cher : flou, vide, silence.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Trois détails",
+     "size": "M"
+    },
+    {
+     "t": "qui coûtent cher.",
+     "size": "L",
+     "hl": "cher"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Photo floue",
+     "Description vide",
+     "Aucun avis"
+    ],
+    "negative": true
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Un profil clair rassure avant même d'écrire.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Un profil",
+     "size": "M"
+    },
+    {
+     "t": "qui rassure.",
+     "size": "L",
+     "hl": "rassure"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "user-check"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Photos nettes, preuves, offre claire : tout devient évident.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Tout devient",
+     "size": "M"
+    },
+    {
+     "t": "évident.",
+     "size": "L",
+     "hl": "évident"
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "camera",
+      "label": "Photos nettes"
+     },
+     {
+      "icon": "star",
+      "label": "Preuves"
+     },
+     {
+      "icon": "target",
+      "label": "Offre claire"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et ta page vend enfin, pendant que tu travailles.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ta page",
+     "size": "M"
+    },
+    {
+     "t": "vend enfin.",
+     "size": "L",
+     "hl": "enfin"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "visiteurs",
+     "clients"
+    ],
+    "tag": "PAGE"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Développer son business sans publicité te guide, pas à pas.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Développer",
+     "size": "L"
+    },
+    {
+     "t": "son business",
+     "size": "L"
+    },
+    {
+     "t": "sans publicité",
+     "size": "L",
+     "hl": true
+    },
+    {
+     "t": "vidéo · contenu · communauté",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "rocket-launch"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

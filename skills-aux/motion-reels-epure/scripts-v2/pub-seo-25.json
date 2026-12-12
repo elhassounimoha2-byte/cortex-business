@@ -1,0 +1,192 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "camera": 0,
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "tes visiteurs partent,",
+     "size": "M"
+    },
+    {
+     "t": "avant 3 s.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "hourglass"
+   },
+   "voix": "Tes visiteurs partent avant même que ta page ait fini de charger."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "ta page charge",
+     "size": "M"
+    },
+    {
+     "t": "lentement.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "gauge",
+    "title": "Ta page",
+    "value": 40,
+    "label": "Vitesse mobile mesurée"
+   },
+   "voix": "Ton score de vitesse est bas, il faut agir."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "tu corriges les défauts",
+     "size": "M"
+    },
+    {
+     "t": "classiques.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Des titres peu clairs",
+     "Des pages qui rament",
+     "Des images trop lourdes"
+    ]
+   },
+   "voix": "Tes titres restent flous, tes images restent lourdes."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "le même site",
+     "size": "M"
+    },
+    {
+     "t": "devient rapide.",
+     "size": "L",
+     "hl": "rapide"
+    }
+   ],
+   "visual": {
+    "kind": "compare",
+    "left": {
+     "icon": "x-circle",
+     "title": "Lent",
+     "sub": "chargement long"
+    },
+    "right": {
+     "icon": "check-circle",
+     "title": "Fluide",
+     "sub": "chargement net"
+    }
+   },
+   "voix": "Le même site, une fois corrigé : il s'ouvre en un éclair."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "l'audit vérifie",
+     "size": "M"
+    },
+    {
+     "t": "3 points.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icons",
+    "items": [
+     {
+      "icon": "phone",
+      "label": "Mobile"
+     },
+     {
+      "icon": "lightning",
+      "label": "Vitesse"
+     },
+     {
+      "icon": "lock",
+      "label": "Sécurité"
+     }
+    ]
+   },
+   "voix": "Mobile, vitesse, sécurité : l'audit vérifie tout."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "pulse": true,
+   "layout": "bottom",
+   "rings": true,
+   "texts": [
+    {
+     "t": "la formation",
+     "size": "M"
+    },
+    {
+     "t": "Référencer son site",
+     "size": "S",
+     "hl": "site"
+    },
+    {
+     "t": "sur Google.",
+     "size": "S",
+     "hl": "Google"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "graduation-cap"
+   },
+   "voix": "La formation Référencer son site sur Google."
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

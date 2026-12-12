@@ -1,0 +1,206 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Ton site, sur mobile, est-il vraiment utilisable ?",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Ton site, sur",
+     "size": "M"
+    },
+    {
+     "t": "mobile ?",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "device-mobile"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Trois erreurs tuent tes inscriptions.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Trois erreurs tuent",
+     "size": "M"
+    },
+    {
+     "t": "tes inscriptions.",
+     "size": "L",
+     "hl": "inscriptions"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Pages lourdes",
+     "Textes illisibles",
+     "Bouton contact invisible"
+    ],
+    "negative": true
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Un site lent fait fuir, avant même la première salle.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Chargement :",
+     "size": "M"
+    },
+    {
+     "t": "trop long.",
+     "size": "L",
+     "hl": "trop long"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "stopwatch"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Corrigé, ton site charge vite et se lit au pouce.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Sur mobile aussi.",
+     "size": "M"
+    }
+   ],
+   "visual": {
+    "kind": "compare",
+    "left": {
+     "icon": "cross",
+     "title": "Avant",
+     "sub": "lourd"
+    },
+    "right": {
+     "icon": "check",
+     "title": "Après",
+     "sub": "léger"
+    }
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Un site pensé pour le téléphone, lu par Google.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Un site pensé",
+     "size": "M"
+    },
+    {
+     "t": "pour le téléphone.",
+     "size": "L",
+     "hl": "téléphone"
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "Mobile"
+     },
+     {
+      "t": "Vitesse"
+     },
+     {
+      "t": "Google local"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et la salle se remplit, depuis les poches de tes futurs membres.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Plein écran,",
+     "size": "M"
+    },
+    {
+     "t": "pleine salle.",
+     "size": "L",
+     "hl": "pleine salle"
+    }
+   ],
+   "visual": {
+    "kind": "slider",
+    "value": 100,
+    "suffix": "%"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Référencer son site sur Google de A à Z te montre tout.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Référencer",
+     "size": "L"
+    },
+    {
+     "t": "son site",
+     "size": "L"
+    },
+    {
+     "t": "sur Google",
+     "size": "XL",
+     "hl": true
+    },
+    {
+     "t": "de A à Z · 7 modules",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "trophy"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

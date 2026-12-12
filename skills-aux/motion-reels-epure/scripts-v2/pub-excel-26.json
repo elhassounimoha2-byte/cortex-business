@@ -1,0 +1,198 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "camera": 0,
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "tu maîtrises Excel",
+     "size": "M"
+    },
+    {
+     "t": "en 30 jours ?",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "medal"
+   },
+   "voix": "Maîtriser Excel en trente jours, en pratiquant sur de vrais projets."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "tu crées 4 projets,",
+     "size": "M"
+    },
+    {
+     "t": "pas en théorie.",
+     "size": "L",
+     "hl": "théorie"
+    }
+   ],
+   "visual": {
+    "kind": "checklist",
+    "title": "Au programme",
+    "items": [
+     "Un budget mensuel",
+     "Une gestion de stock",
+     "Un suivi des ventes",
+     "Une base de contacts"
+    ]
+   },
+   "voix": "Un budget, un stock, des ventes, des contacts : tu les fais toi-même."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "tu fais,",
+     "size": "M"
+    },
+    {
+     "t": "on te corrige.",
+     "size": "L",
+     "hl": "corrige"
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "pencil-simple",
+      "label": "Tu fais"
+     },
+     {
+      "icon": "check-circle",
+      "label": "On corrige"
+     },
+     {
+      "icon": "trend-up",
+      "label": "Tu progresses"
+     }
+    ]
+   },
+   "voix": "Tu fais l'exercice, on te corrige, tu progresses."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "tu reçois des bonus,",
+     "size": "M"
+    },
+    {
+     "t": "qui servent.",
+     "size": "L",
+     "hl": "servent"
+    }
+   ],
+   "visual": {
+    "kind": "icons",
+    "items": [
+     {
+      "icon": "book-open",
+      "label": "Aide-mémo"
+     },
+     {
+      "icon": "keyboard",
+      "label": "Raccourcis"
+     },
+     {
+      "icon": "calendar-check",
+      "label": "Plan 30 j"
+     }
+    ]
+   },
+   "voix": "Tu reçois des aide-mémoires, des raccourcis et un plan."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "tu deviens",
+     "size": "M"
+    },
+    {
+     "t": "autonome.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "title": "Ta progression",
+    "data": [
+     1,
+     2,
+     3,
+     5,
+     8
+    ]
+   },
+   "voix": "Ta progression monte, jusqu'à l'autonomie complète."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "pulse": true,
+   "layout": "bottom",
+   "rings": true,
+   "texts": [
+    {
+     "t": "la formation",
+     "size": "M"
+    },
+    {
+     "t": "Maîtriser Excel de A à Z.",
+     "size": "S",
+     "hl": "Excel"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "graduation-cap"
+   },
+   "voix": "La formation Maîtriser Excel de A à Z, étape par étape."
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Pas un euro de pub, et toujours pas de clients ?",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Zéro pub, zéro",
+     "size": "M"
+    },
+    {
+     "t": "client ?",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "money"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "La pub n'est pas la seule porte d'entrée.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "La pub n'est pas",
+     "size": "M"
+    },
+    {
+     "t": "la seule voie.",
+     "size": "L",
+     "hl": "seule"
+    }
+   ],
+   "visual": {
+    "kind": "icons",
+    "items": [
+     {
+      "icon": "money",
+      "label": "Budget zéro"
+     },
+     {
+      "icon": "instagram-logo",
+      "label": "Contenu"
+     },
+     {
+      "icon": "users-three",
+      "label": "Clients"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Le vrai mur, ce n'est pas le budget. C'est le flou.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Le vrai mur,",
+     "size": "M"
+    },
+    {
+     "t": "c'est le flou.",
+     "size": "L",
+     "hl": "flou"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Publier sans plan",
+     "Parler à personne",
+     "Abandonner vite"
+    ],
+    "negative": true
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Une cible, un message, un rythme.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Une cible,",
+     "size": "M"
+    },
+    {
+     "t": "un message.",
+     "size": "L",
+     "hl": "message"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "target"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Du contenu qui travaille pour toi, jour et nuit.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Du contenu qui",
+     "size": "M"
+    },
+    {
+     "t": "travaille.",
+     "size": "L",
+     "hl": "travaille"
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "target",
+      "label": "Cibler"
+     },
+     {
+      "icon": "instagram-logo",
+      "label": "Publier"
+     },
+     {
+      "icon": "users-three",
+      "label": "Attirer"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et les premiers clients arrivent, sans une pub.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Les clients",
+     "size": "M"
+    },
+    {
+     "t": "arrivent.",
+     "size": "L",
+     "hl": "arrivent"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "0 client",
+     "premiers clients"
+    ],
+    "tag": "CLIENTS"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Développer son business sans publicité te guide, pas à pas.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Développer",
+     "size": "L"
+    },
+    {
+     "t": "son business",
+     "size": "L"
+    },
+    {
+     "t": "sans publicité",
+     "size": "L",
+     "hl": true
+    },
+    {
+     "t": "vidéo · contenu · communauté",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "rocket-launch"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

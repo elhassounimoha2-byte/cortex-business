@@ -1,0 +1,197 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "camera": 0,
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "ta page est vide,",
+     "size": "M"
+    },
+    {
+     "t": "à 18 h ?",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "notebook"
+   },
+   "voix": "Il est dix-huit heures, tu dois publier, et la page est encore vide."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "tu n'es pas",
+     "size": "M"
+    },
+    {
+     "t": "le seul.",
+     "size": "L",
+     "hl": "seul"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Plus d'idées de posts",
+     "Des posts écrits à moitié",
+     "Un calendrier vide"
+    ]
+   },
+   "voix": "Tu n'as plus d'idées, tes brouillons restent inachevés, ton calendrier est vide."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "ça se corrige,",
+     "size": "M"
+    },
+    {
+     "t": "avec une méthode.",
+     "size": "L",
+     "hl": "méthode"
+    }
+   ],
+   "visual": {
+    "kind": "compare",
+    "left": {
+     "icon": "x-circle",
+     "title": "Page",
+     "sub": "blanche et vide"
+    },
+    "right": {
+     "icon": "check-circle",
+     "title": "Méthode",
+     "sub": "des idées prêtes"
+    }
+   },
+   "voix": "À gauche, la page blanche. À droite, une méthode qui donne des idées."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "tu trouves l'idée,",
+     "size": "M"
+    },
+    {
+     "t": "tu publies.",
+     "size": "L",
+     "hl": "publies"
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "lightbulb",
+      "label": "L'idée"
+     },
+     {
+      "icon": "pencil-simple",
+      "label": "Le script"
+     },
+     {
+      "icon": "paper-plane-tilt",
+      "label": "La publication"
+     }
+    ]
+   },
+   "voix": "Tu trouves l'idée, tu écris le script, tu publies."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "tu prends un mois",
+     "size": "M"
+    },
+    {
+     "t": "d'avance.",
+     "size": "L",
+     "hl": "avance"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "title": "Ton rythme",
+    "data": [
+     1,
+     2,
+     3,
+     5,
+     8
+    ]
+   },
+   "voix": "Et ta régularité monte, mois après mois."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "pulse": true,
+   "layout": "bottom",
+   "rings": true,
+   "texts": [
+    {
+     "t": "la formation",
+     "size": "M"
+    },
+    {
+     "t": "Développer son business",
+     "size": "S",
+     "hl": "business"
+    },
+    {
+     "t": "sans pub.",
+     "size": "S",
+     "hl": "pub"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "graduation-cap"
+   },
+   "voix": "La formation Développer son business sans pub, pas à pas."
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

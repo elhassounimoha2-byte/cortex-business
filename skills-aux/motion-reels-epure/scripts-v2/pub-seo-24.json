@@ -1,0 +1,191 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "camera": 0,
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "personne ne trouve",
+     "size": "M"
+    },
+    {
+     "t": "ton site.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "magnifying-glass"
+   },
+   "voix": "Tes clients te cherchent sur Google, et ils ne te trouvent jamais."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "personne ne te trouve",
+     "size": "M"
+    },
+    {
+     "t": "sur Google.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Personne ne te trouve",
+     "Tes clients vont ailleurs",
+     "La page 1 t'échappe"
+    ]
+   },
+   "voix": "Tes clients cherchent, ils trouvent tes concurrents."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "ils cherchent,",
+     "size": "M"
+    },
+    {
+     "t": "tu apparais.",
+     "size": "L",
+     "hl": "apparais"
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "magnifying-glass",
+      "label": "Ils cherchent"
+     },
+     {
+      "icon": "funnel",
+      "label": "Google compare"
+     },
+     {
+      "icon": "check-circle",
+      "label": "Tu apparais"
+     }
+    ]
+   },
+   "voix": "Ils cherchent, Google compare, et c'est ton site qui sort."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "tu cibles 30 mots-clés,",
+     "size": "M"
+    },
+    {
+     "t": "un par un.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "counter",
+    "from": 0,
+    "to": 30,
+    "label": "mots-clés ciblés",
+    "icon": "target"
+   },
+   "voix": "Tu choisis trente mots-clés, chacun relié à une page."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "ta visibilité",
+     "size": "M"
+    },
+    {
+     "t": "monte.",
+     "size": "L",
+     "hl": "monte"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "title": "Ta visibilité",
+    "data": [
+     1,
+     2,
+     4,
+     7,
+     11
+    ]
+   },
+   "voix": "Et ta visibilité grimpe, semaine après semaine."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "pulse": true,
+   "layout": "bottom",
+   "rings": true,
+   "texts": [
+    {
+     "t": "la formation",
+     "size": "M"
+    },
+    {
+     "t": "Référencer son site",
+     "size": "S",
+     "hl": "site"
+    },
+    {
+     "t": "sur Google.",
+     "size": "S",
+     "hl": "Google"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "graduation-cap"
+   },
+   "voix": "La formation Référencer son site sur Google."
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

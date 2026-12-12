@@ -1,0 +1,190 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "camera": 0,
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "tu cliques mille fois,",
+     "size": "M"
+    },
+    {
+     "t": "pourquoi ?",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "mouse"
+   },
+   "voix": "Mille clics par jour dans Excel, ou deux touches au clavier."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "il y a plus simple,",
+     "size": "M"
+    },
+    {
+     "t": "bien plus rapide.",
+     "size": "L",
+     "hl": "rapide"
+    }
+   ],
+   "visual": {
+    "kind": "compare",
+    "left": {
+     "icon": "mouse",
+     "title": "Souris",
+     "sub": "clic par clic"
+    },
+    "right": {
+     "icon": "keyboard",
+     "title": "Clavier",
+     "sub": "deux touches"
+    }
+   },
+   "voix": "À gauche, la souris. À droite, le clavier va bien plus vite."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "deux touches suffisent,",
+     "size": "M"
+    },
+    {
+     "t": "c'est réglé.",
+     "size": "L",
+     "hl": "réglé"
+    }
+   ],
+   "visual": {
+    "kind": "icons",
+    "items": [
+     {
+      "icon": "keyboard",
+      "label": "Copier"
+     },
+     {
+      "icon": "clock",
+      "label": "Chrono"
+     },
+     {
+      "icon": "lightning",
+      "label": "Vitesse"
+     }
+    ]
+   },
+   "voix": "Copier, gagner du temps, aller plus vite : tout passe par le clavier."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "ta vitesse grimpe,",
+     "size": "M"
+    },
+    {
+     "t": "tout de suite.",
+     "size": "L",
+     "hl": "suite"
+    }
+   ],
+   "visual": {
+    "kind": "gauge",
+    "title": "Ta vitesse",
+    "value": 80,
+    "label": "Moins de clics, plus d'allure"
+   },
+   "voix": "L'indicateur monte : tu deviens bien plus rapide."
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "ça se répète",
+     "size": "M"
+    },
+    {
+     "t": "chaque jour.",
+     "size": "L",
+     "hl": "jour"
+    }
+   ],
+   "visual": {
+    "kind": "line",
+    "title": "Ta vitesse",
+    "data": [
+     1,
+     2,
+     4,
+     6,
+     9
+    ]
+   },
+   "voix": "Et la courbe continue de monter, jour après jour."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "pulse": true,
+   "layout": "bottom",
+   "rings": true,
+   "texts": [
+    {
+     "t": "la formation",
+     "size": "M"
+    },
+    {
+     "t": "Maîtriser Excel de A à Z.",
+     "size": "S",
+     "hl": "Excel"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "graduation-cap"
+   },
+   "voix": "La formation Maîtriser Excel de A à Z, étape par étape."
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

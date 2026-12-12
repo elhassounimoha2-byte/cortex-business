@@ -1,0 +1,218 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Chaque article que tu publies devient une porte d'entrée.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Un article, une",
+     "size": "M"
+    },
+    {
+     "t": "porte.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "pen"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Tes clients posent des questions. Tu y réponds, une par une.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ils demandent,",
+     "size": "M"
+    },
+    {
+     "t": "tu réponds.",
+     "size": "L",
+     "hl": "réponds"
+    }
+   ],
+   "visual": {
+    "kind": "notif",
+    "items": [
+     {
+      "t": "Une question"
+     },
+     {
+      "t": "Une réponse"
+     },
+     {
+      "t": "Un visiteur"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Une question, une réponse, un article publié.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Une question,",
+     "size": "M"
+    },
+    {
+     "t": "un article.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Choisir la question",
+     "Répondre clairement",
+     "Publier chaque semaine"
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Ce qu'ils cherchent, tu l'écris avant les autres.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ce qu'ils",
+     "size": "M"
+    },
+    {
+     "t": "cherchent.",
+     "size": "L",
+     "hl": "cherchent"
+    }
+   ],
+   "visual": {
+    "kind": "pills",
+    "items": [
+     "comment faire",
+     "combien ça coûte",
+     "quel choix"
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Le rythme fait le reste : le trafic suit.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Le rythme fait",
+     "size": "M"
+    },
+    {
+     "t": "le reste.",
+     "size": "L",
+     "hl": "reste"
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "Chaque semaine"
+     },
+     {
+      "t": "Un article"
+     },
+     {
+      "t": "Du trafic"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et chaque article t'apporte du monde, pour des années.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Trente portes,",
+     "size": "M"
+    },
+    {
+     "t": "puis cent.",
+     "size": "L",
+     "hl": "cent"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "1 article",
+     "50 articles"
+    ],
+    "tag": "CONTENU"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Référencer son site sur Google de A à Z te montre tout.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Référencer",
+     "size": "L"
+    },
+    {
+     "t": "son site",
+     "size": "L"
+    },
+    {
+     "t": "sur Google",
+     "size": "XL",
+     "hl": true
+    },
+    {
+     "t": "de A à Z · 7 modules",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "trophy"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

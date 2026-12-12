@@ -1,0 +1,440 @@
+{
+  "note": "Variantes dérivées uniquement des fichiers SFXMint réels embarqués (sfxmint-original/examples/remotion/originals, CC0 1.0). Kit UI standard : un échantillon réel décliné en hauteurs (asetrate) + traitement (lowpass, aecho, areverse, afade, pan). Aucune synthèse, aucun son inventé.",
+  "variantes": [
+    {
+      "slug": "tw-01",
+      "source_sfxmint": "click.wav",
+      "chaine_dsp": [
+        "atrim=0:0.06",
+        "asetrate=37440",
+        "aresample=48000",
+        "lowpass=f=6500",
+        "aecho=0.5:0.3:45:0.22",
+        "afade=t=out:st=0.047:d=0.03",
+        "volume=30.17dB (normalisation crête à -6 dBFS)"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives-v3/tw-01.wav"
+    },
+    {
+      "slug": "tw-02",
+      "source_sfxmint": "click.wav",
+      "chaine_dsp": [
+        "atrim=0:0.06",
+        "asetrate=40800",
+        "aresample=48000",
+        "lowpass=f=6500",
+        "aecho=0.5:0.3:45:0.22",
+        "afade=t=out:st=0.040999999999999995:d=0.03",
+        "volume=30.72dB (normalisation crête à -6 dBFS)"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives-v3/tw-02.wav"
+    },
+    {
+      "slug": "tw-03",
+      "source_sfxmint": "click.wav",
+      "chaine_dsp": [
+        "atrim=0:0.06",
+        "asetrate=43200",
+        "aresample=48000",
+        "lowpass=f=6500",
+        "aecho=0.5:0.3:45:0.22",
+        "afade=t=out:st=0.037000000000000005:d=0.03",
+        "volume=31.21dB (normalisation crête à -6 dBFS)"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives-v3/tw-03.wav"
+    },
+    {
+      "slug": "tw-04",
+      "source_sfxmint": "click.wav",
+      "chaine_dsp": [
+        "atrim=0:0.06",
+        "asetrate=45600",
+        "aresample=48000",
+        "lowpass=f=6500",
+        "aecho=0.5:0.3:45:0.22",
+        "afade=t=out:st=0.033:d=0.03",
+        "volume=31.95dB (normalisation crête à -6 dBFS)"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives-v3/tw-04.wav"
+    },
+    {
+      "slug": "tw-05",
+      "source_sfxmint": "click.wav",
+      "chaine_dsp": [
+        "atrim=0:0.06",
+        "asetrate=48000",
+        "aresample=48000",
+        "lowpass=f=6500",
+        "aecho=0.5:0.3:45:0.22",
+        "afade=t=out:st=0.03:d=0.03",
+        "volume=32.01dB (normalisation crête à -6 dBFS)"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives-v3/tw-05.wav"
+    },
+    {
+      "slug": "tw-06",
+      "source_sfxmint": "click.wav",
+      "chaine_dsp": [
+        "atrim=0:0.06",
+        "asetrate=50880",
+        "aresample=48000",
+        "lowpass=f=6500",
+        "aecho=0.5:0.3:45:0.22",
+        "afade=t=out:st=0.027000000000000003:d=0.03",
+        "volume=32.25dB (normalisation crête à -6 dBFS)"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives-v3/tw-06.wav"
+    },
+    {
+      "slug": "tw-07",
+      "source_sfxmint": "click.wav",
+      "chaine_dsp": [
+        "atrim=0:0.06",
+        "asetrate=53760",
+        "aresample=48000",
+        "lowpass=f=6500",
+        "aecho=0.5:0.3:45:0.22",
+        "afade=t=out:st=0.024:d=0.03",
+        "volume=32.29dB (normalisation crête à -6 dBFS)"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives-v3/tw-07.wav"
+    },
+    {
+      "slug": "tw-08",
+      "source_sfxmint": "click.wav",
+      "chaine_dsp": [
+        "atrim=0:0.06",
+        "asetrate=57600",
+        "aresample=48000",
+        "lowpass=f=6500",
+        "aecho=0.5:0.3:45:0.22",
+        "afade=t=out:st=0.020000000000000004:d=0.03",
+        "volume=32.55dB (normalisation crête à -6 dBFS)"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives-v3/tw-08.wav"
+    },
+    {
+      "slug": "tw-09",
+      "source_sfxmint": "click.wav",
+      "chaine_dsp": [
+        "atrim=0:0.06",
+        "asetrate=61440",
+        "aresample=48000",
+        "lowpass=f=6500",
+        "aecho=0.5:0.3:45:0.22",
+        "afade=t=out:st=0.017:d=0.03",
+        "volume=32.76dB (normalisation crête à -6 dBFS)"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives-v3/tw-09.wav"
+    },
+    {
+      "slug": "tw-10",
+      "source_sfxmint": "click.wav",
+      "chaine_dsp": [
+        "atrim=0:0.06",
+        "asetrate=39360",
+        "aresample=48000",
+        "lowpass=f=6500",
+        "aecho=0.5:0.3:45:0.22",
+        "afade=t=out:st=0.043:d=0.03",
+        "volume=30.50dB (normalisation crête à -6 dBFS)"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives-v3/tw-10.wav"
+    },
+    {
+      "slug": "tw-11",
+      "source_sfxmint": "click.wav",
+      "chaine_dsp": [
+        "atrim=0:0.06",
+        "asetrate=47040",
+        "aresample=48000",
+        "lowpass=f=6500",
+        "aecho=0.5:0.3:45:0.22",
+        "afade=t=out:st=0.031:d=0.03",
+        "volume=31.78dB (normalisation crête à -6 dBFS)"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives-v3/tw-11.wav"
+    },
+    {
+      "slug": "tw-12",
+      "source_sfxmint": "click.wav",
+      "chaine_dsp": [
+        "atrim=0:0.06",
+        "asetrate=52320",
+        "aresample=48000",
+        "lowpass=f=6500",
+        "aecho=0.5:0.3:45:0.22",
+        "afade=t=out:st=0.025:d=0.03",
+        "volume=32.25dB (normalisation crête à -6 dBFS)"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives-v3/tw-12.wav"
+    },
+    {
+      "slug": "pp-01",
+      "source_sfxmint": "click.wav",
+      "chaine_dsp": [
+        "atrim=0.18:0.31",
+        "asetrate=57600",
+        "aresample=48000",
+        "lowpass=f=9000",
+        "aecho=0.5:0.3:45:0.22",
+        "afade=t=out:st=0.057999999999999996:d=0.05",
+        "volume=84.00dB (normalisation crête à -6 dBFS)"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives-v3/pp-01.wav"
+    },
+    {
+      "slug": "pp-02",
+      "source_sfxmint": "click.wav",
+      "chaine_dsp": [
+        "atrim=0.18:0.31",
+        "asetrate=62400",
+        "aresample=48000",
+        "lowpass=f=9000",
+        "aecho=0.5:0.3:45:0.22",
+        "afade=t=out:st=0.05:d=0.05",
+        "volume=84.00dB (normalisation crête à -6 dBFS)"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives-v3/pp-02.wav"
+    },
+    {
+      "slug": "pp-03",
+      "source_sfxmint": "click.wav",
+      "chaine_dsp": [
+        "atrim=0.18:0.31",
+        "asetrate=67200",
+        "aresample=48000",
+        "lowpass=f=9000",
+        "aecho=0.5:0.3:45:0.22",
+        "afade=t=out:st=0.043:d=0.05",
+        "volume=84.00dB (normalisation crête à -6 dBFS)"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives-v3/pp-03.wav"
+    },
+    {
+      "slug": "pp-04",
+      "source_sfxmint": "click.wav",
+      "chaine_dsp": [
+        "atrim=0.18:0.31",
+        "asetrate=72000",
+        "aresample=48000",
+        "lowpass=f=9000",
+        "aecho=0.5:0.3:45:0.22",
+        "afade=t=out:st=0.03699999999999999:d=0.05",
+        "volume=84.00dB (normalisation crête à -6 dBFS)"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives-v3/pp-04.wav"
+    },
+    {
+      "slug": "pp-05",
+      "source_sfxmint": "click.wav",
+      "chaine_dsp": [
+        "atrim=0.18:0.31",
+        "asetrate=64800",
+        "aresample=48000",
+        "lowpass=f=9000",
+        "aecho=0.5:0.3:45:0.22",
+        "afade=t=out:st=0.046:d=0.05",
+        "volume=84.00dB (normalisation crête à -6 dBFS)"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives-v3/pp-05.wav"
+    },
+    {
+      "slug": "wh-A",
+      "source_sfxmint": "transition.wav",
+      "chaine_dsp": [
+        "volume=-0.65dB (normalisation crête à -6 dBFS)"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives-v3/wh-A.wav"
+    },
+    {
+      "slug": "wh-B",
+      "source_sfxmint": "transition.wav",
+      "chaine_dsp": [
+        "asetrate=53760",
+        "aresample=48000",
+        "volume=-0.67dB (normalisation crête à -6 dBFS)"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives-v3/wh-B.wav"
+    },
+    {
+      "slug": "wh-C",
+      "source_sfxmint": "transition.wav",
+      "chaine_dsp": [
+        "asetrate=42240",
+        "aresample=48000",
+        "volume=-0.66dB (normalisation crête à -6 dBFS)"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives-v3/wh-C.wav"
+    },
+    {
+      "slug": "wh-E",
+      "source_sfxmint": "transition.wav",
+      "chaine_dsp": [
+        "asetrate=45600",
+        "aresample=48000",
+        "lowpass=f=3500",
+        "volume=-0.56dB (normalisation crête à -6 dBFS)"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives-v3/wh-E.wav"
+    },
+    {
+      "slug": "riser-1",
+      "source_sfxmint": "transition.wav",
+      "chaine_dsp": [
+        "areverse",
+        "asetrate=34560",
+        "aresample=48000",
+        "afade=t=in:st=0:d=0.35",
+        "afade=t=out:st=0.62:d=0.12",
+        "volume=-0.66dB (normalisation crête à -6 dBFS)"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives-v3/riser-1.wav"
+    },
+    {
+      "slug": "riser-2",
+      "source_sfxmint": "transition.wav",
+      "chaine_dsp": [
+        "areverse",
+        "asetrate=38400",
+        "aresample=48000",
+        "afade=t=in:st=0:d=0.35",
+        "afade=t=out:st=0.62:d=0.12",
+        "volume=-0.67dB (normalisation crête à -6 dBFS)"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives-v3/riser-2.wav"
+    },
+    {
+      "slug": "imp-1",
+      "source_sfxmint": "transition.wav",
+      "chaine_dsp": [
+        "asetrate=34560",
+        "aresample=48000",
+        "lowpass=f=900",
+        "aecho=0.5:0.3:45:0.22",
+        "afade=t=out:st=0.5:d=0.25",
+        "volume=16.35dB (normalisation crête à -6 dBFS)"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives-v3/imp-1.wav"
+    },
+    {
+      "slug": "imp-2",
+      "source_sfxmint": "transition.wav",
+      "chaine_dsp": [
+        "asetrate=39360",
+        "aresample=48000",
+        "lowpass=f=1300",
+        "aecho=0.5:0.3:45:0.22",
+        "afade=t=out:st=0.45:d=0.22",
+        "volume=15.79dB (normalisation crête à -6 dBFS)"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives-v3/imp-2.wav"
+    },
+    {
+      "slug": "gl-1",
+      "source_sfxmint": "transition.wav",
+      "chaine_dsp": [
+        "asetrate=40800",
+        "aresample=48000",
+        "lowpass=f=4000",
+        "afade=t=out:st=0.4:d=0.25",
+        "volume=-0.60dB (normalisation crête à -6 dBFS)"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives-v3/gl-1.wav"
+    },
+    {
+      "slug": "gl-2",
+      "source_sfxmint": "transition.wav",
+      "chaine_dsp": [
+        "areverse",
+        "asetrate=45600",
+        "aresample=48000",
+        "lowpass=f=5000",
+        "afade=t=out:st=0.4:d=0.2",
+        "volume=-0.59dB (normalisation crête à -6 dBFS)"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives-v3/gl-2.wav"
+    },
+    {
+      "slug": "ch-A",
+      "source_sfxmint": "success.wav",
+      "chaine_dsp": [
+        "atrim=0:1.0",
+        "aresample=48000",
+        "aecho=0.5:0.3:45:0.22",
+        "afade=t=out:st=0.55:d=0.45",
+        "volume=18.76dB (normalisation crête à -6 dBFS)"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives-v3/ch-A.wav"
+    },
+    {
+      "slug": "ch-B",
+      "source_sfxmint": "success.wav",
+      "chaine_dsp": [
+        "atrim=0:1.0",
+        "asetrate=51840",
+        "aresample=48000",
+        "aecho=0.5:0.3:45:0.22",
+        "afade=t=out:st=0.5:d=0.42",
+        "volume=18.76dB (normalisation crête à -6 dBFS)"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives-v3/ch-B.wav"
+    },
+    {
+      "slug": "ch-C",
+      "source_sfxmint": "success.wav",
+      "chaine_dsp": [
+        "atrim=0:1.0",
+        "asetrate=44640",
+        "aresample=48000",
+        "aecho=0.5:0.3:45:0.22",
+        "afade=t=out:st=0.58:d=0.42",
+        "volume=19.71dB (normalisation crête à -6 dBFS)"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives-v3/ch-C.wav"
+    },
+    {
+      "slug": "logo-final",
+      "source_sfxmint": "logo.wav",
+      "chaine_dsp": [
+        "atrim=0:1.25",
+        "aresample=48000",
+        "aecho=0.5:0.3:45:0.22",
+        "afade=t=out:st=0.72:d=0.5",
+        "volume=14.36dB (normalisation crête à -6 dBFS)"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives-v3/logo-final.wav"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+ "brand":{"word1":"CORTEX","word2":"BUSINESS"},
+ "colors":{"dark":"#0B121F","accent":"#9AE6DC"},
+ "energy":"dynamique",
+ "camera":0,
+ "sound":{"mood":"energique","music":false,"sfx":true},
+ "scenes":[
+  {"type":"compose","dur":3,"layout":"top","texts":[{"t":"tu noies dans les","size":"M"},{"t":"tableaux ?","size":"XL","hl":true}],"visual":{"kind":"icon","name":"table","bg":"warning"},"voix":"Tu passes tes journées dans des tableaux mal organisés ?"},
+  {"type":"compose","dur":4,"layout":"top","texts":[{"t":"il faut","size":"M"},{"t":"de l'ordre","size":"XL","hl":true}],"visual":{"kind":"checklist","title":"Le diagnostic","items":["Fichiers en vrac","Formules fragiles","Zéro suivi"]},"voix":"Fichiers en vrac, formules fragiles, aucun suivi fiable : ça suffit."},
+  {"type":"compose","dur":3,"layout":"top","texts":[{"t":"tes données deviennent","size":"M"},{"t":"claires","size":"XL","hl":true}],"visual":{"kind":"line","title":"Ta charge de travail","data":[100,70,45,20]},"voix":"Une méthode simple, et tes données deviennent enfin claires."},
+  {"type":"compose","dur":4,"layout":"top","texts":[{"t":"un tableau de bord","size":"M"},{"t":"en 30 jours","size":"XL","hl":true}],"visual":{"kind":"dashboard","title":"Le pilotage","kpi":{"label":"Ventes du mois","value":12400},"data":[30,55,40,80]},"voix":"En trente jours, tu piloteras tout depuis un vrai tableau de bord."},
+  {"type":"compose","dur":4,"layout":"top","texts":[{"t":"des ventes enfin","size":"M"},{"t":"visibles","size":"XL","hl":true}],"visual":{"kind":"funnel","title":"Le tunnel","steps":[{"label":"Vues","value":1000},{"label":"Clics","value":120},{"label":"Ventes","value":15}]},"voix":"Chaque vente devient visible, du premier clic jusqu'à la signature."},
+  {"type":"compose","dur":3,"pulse":true,"layout":"bottom","rings":true,"texts":[{"t":"prêt à tout","size":"M"},{"t":"piloter","size":"XL","hl":true}],"visual":{"kind":"icon","name":"target"},"voix":"Prêt à piloter ton activité avec confiance ?"},
+  {"type":"cta","dur":6,"voix":"Le lien est à l'écran.","pulse":true,"title":"Le Cortex Business","siteLabel":"SITE WEB","url":"le-cortex-business.netlify.app","socialLabel":"INSTAGRAM","handle":"@le_cortex_business","badge":"IG"}
+ ]
+}

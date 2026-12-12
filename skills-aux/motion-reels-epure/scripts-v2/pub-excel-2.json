@@ -1,0 +1,197 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "Ton budget, enfin",
+     "size": "M"
+    },
+    {
+     "t": "maîtrisé.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "wallet"
+   },
+   "layout": "top",
+   "pulse": true,
+   "voix": "Ton budget, enfin maîtrisé au centime près."
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "Ton stock sous contrôle.",
+     "size": "M"
+    }
+   ],
+   "visual": {
+    "kind": "grid",
+    "cols": 3,
+    "rows": 3,
+    "highlight": 4
+   },
+   "layout": "top",
+   "voix": "Ton stock reste sous contrôle, en temps réel."
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "Tes ventes suivies.",
+     "size": "M"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "chart-line-up"
+   },
+   "layout": "top",
+   "voix": "Et tes ventes suivies, semaine après semaine."
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "4 projets réels,",
+     "size": "M"
+    },
+    {
+     "t": "pas à pas.",
+     "size": "L",
+     "hl": "pas à pas"
+    }
+   ],
+   "visual": {
+    "kind": "pills",
+    "items": [
+     "Budget",
+     "Stock",
+     "Ventes",
+     "Contacts"
+    ]
+   },
+   "layout": "top",
+   "voix": "Quatre projets réels, guidés pas à pas."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "texts": [
+    {
+     "t": "Chaque exercice",
+     "size": "M"
+    },
+    {
+     "t": "est corrigé.",
+     "size": "L",
+     "hl": "corrigé"
+    }
+   ],
+   "visual": {
+    "kind": "card",
+    "icon": "check-circle",
+    "fill": "accent",
+    "lines": [
+     {
+      "t": "Chaque exercice",
+      "size": "M"
+     },
+     {
+      "t": "corrigé",
+      "size": "L",
+      "hl": true
+     }
+    ]
+   },
+   "layout": "top",
+   "voix": "Chaque exercice est corrigé et expliqué en détail."
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "De zéro à",
+     "size": "M"
+    },
+    {
+     "t": "l'autonomie.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "slider",
+    "value": 100,
+    "suffix": "%"
+   },
+   "layout": "top",
+   "pulse": true,
+   "voix": "De zéro jusqu'à l'autonomie complète."
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Maîtriser Excel",
+     "size": "L",
+     "hl": "Excel"
+    },
+    {
+     "t": "de A à Z",
+     "size": "L"
+    },
+    {
+     "t": "20 chapitres · corrigés",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "medal"
+   },
+   "layout": "top",
+   "voix": "La formation Maîtriser Excel de A à Z, vingt chapitres corrigés."
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG",
+   "voix": "Le lien est à l'écran."
+  }
+ ]
+}

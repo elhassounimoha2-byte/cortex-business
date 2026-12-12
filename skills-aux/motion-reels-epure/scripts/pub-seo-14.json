@@ -1,0 +1,219 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Ton site est en ligne. Mais Google, lui, ne le voit pas.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Ton site existe.",
+     "size": "M"
+    },
+    {
+     "t": "Google",
+     "size": "L"
+    },
+    {
+     "t": "l'ignore.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "globe-hemisphere-west"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Publié, mis à jour, soigné. Pourtant jamais montré aux clients.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Publié, mais",
+     "size": "M"
+    },
+    {
+     "t": "jamais montré.",
+     "size": "L",
+     "hl": "jamais"
+    }
+   ],
+   "visual": {
+    "kind": "notif",
+    "items": [
+     {
+      "t": "Ton site"
+     },
+     {
+      "t": "Google"
+     },
+     {
+      "t": "Invisible"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Aucune visite, aucun appel, aucune vente depuis ton site.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Et le silence",
+     "size": "M"
+    },
+    {
+     "t": "dure.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Aucune visite",
+     "Aucun appel",
+     "Aucune vente du site"
+    ],
+    "negative": true
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Tout commence par une simple recherche.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Tout part d'une",
+     "size": "M"
+    },
+    {
+     "t": "recherche.",
+     "size": "L",
+     "hl": "recherche"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "search"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Les bons mots, des pages claires, des positions qui montent.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Mots, pages,",
+     "size": "M"
+    },
+    {
+     "t": "positions.",
+     "size": "L",
+     "hl": "positions"
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "Mots-clés"
+     },
+     {
+      "t": "Pages"
+     },
+     {
+      "t": "Positions"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et ton site sort enfin du silence.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ton site sort",
+     "size": "M"
+    },
+    {
+     "t": "du silence.",
+     "size": "L",
+     "hl": "silence"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "jour 1",
+     "jour 90"
+    ],
+    "tag": "VISIBILITÉ"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Référencer son site sur Google de A à Z te montre tout.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Référencer",
+     "size": "L"
+    },
+    {
+     "t": "son site",
+     "size": "L"
+    },
+    {
+     "t": "sur Google",
+     "size": "XL",
+     "hl": true
+    },
+    {
+     "t": "de A à Z · 7 modules",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "trophy"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

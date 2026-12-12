@@ -1,0 +1,236 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "Ton site est en ligne,",
+     "size": "M"
+    },
+    {
+     "t": "et invisible.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "eyeoff"
+   },
+   "layout": "top",
+   "pulse": true,
+   "voix": "Ton site est en ligne, mais personne ne le voit."
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "On cherche ton métier,",
+     "size": "M"
+    },
+    {
+     "t": "mais on trouve",
+     "size": "M"
+    },
+    {
+     "t": "tes rivaux.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "crowd",
+    "highlight": true
+   },
+   "layout": "top",
+   "voix": "On tape ton métier sur Google, et on trouve surtout tes rivaux."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "texts": [
+    {
+     "t": "Des sites moins bons,",
+     "size": "M"
+    },
+    {
+     "t": "mais mieux placés.",
+     "size": "L",
+     "hl": "mieux placés"
+    }
+   ],
+   "visual": {
+    "kind": "compare",
+    "left": {
+     "icon": "cross",
+     "title": "Eux",
+     "sub": "page 1"
+    },
+    "right": {
+     "icon": "check",
+     "title": "Toi",
+     "sub": "page 9"
+    }
+   },
+   "layout": "top",
+   "voix": "Des sites moins bons que le tien sortent avant toi."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "texts": [
+    {
+     "t": "Alors tu paies la pub,",
+     "size": "M"
+    },
+    {
+     "t": "chaque mois.",
+     "size": "L",
+     "hl": "chaque mois"
+    }
+   ],
+   "visual": {
+    "kind": "bars",
+    "highlight": 1,
+    "items": [
+     {
+      "label": "Pub",
+      "value": 0.95,
+      "display": "300 €"
+     },
+     {
+      "label": "Google",
+      "value": 0.06
+     }
+    ]
+   },
+   "layout": "top",
+   "voix": "Alors tu paies la publicité, chaque mois, sans rien garder."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "texts": [
+    {
+     "t": "La méthode en 4 étapes :",
+     "size": "M"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Les mots-clés",
+     "Les pages",
+     "La technique",
+     "Search Console"
+    ]
+   },
+   "layout": "top",
+   "voix": "La méthode tient en quatre étapes simples."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "texts": [
+    {
+     "t": "30 mots-clés rattachés",
+     "size": "M"
+    },
+    {
+     "t": "à tes pages.",
+     "size": "L",
+     "hl": "tes pages"
+    }
+   ],
+   "visual": {
+    "kind": "counter",
+    "from": 0,
+    "to": 30,
+    "label": "mots-clés ciblés",
+    "icon": "search"
+   },
+   "layout": "top",
+   "voix": "Trente mots-clés rattachés à tes pages, et c'est parti."
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "Ta visibilité progresse,",
+     "size": "M"
+    },
+    {
+     "t": "sans dépenser 1 €.",
+     "size": "L",
+     "hl": "sans dépenser"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "jour 1",
+     "jour 90"
+    ],
+    "tag": "SANS PUB"
+   },
+   "layout": "top",
+   "voix": "Ta visibilité progresse chaque semaine, sans dépenser un euro."
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Référencer",
+     "size": "L"
+    },
+    {
+     "t": "son site",
+     "size": "L"
+    },
+    {
+     "t": "sur Google",
+     "size": "XL",
+     "hl": true
+    },
+    {
+     "t": "de A à Z · 7 modules",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "trophy"
+   },
+   "layout": "top",
+   "voix": "La formation Référencer son site sur Google de A à Z."
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG",
+   "voix": "Le lien est à l'écran."
+  }
+ ]
+}

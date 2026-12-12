@@ -1,0 +1,218 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Tu vends de beaux biens. Alors pourquoi si lentement ?",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Tes biens, vendus",
+     "size": "M"
+    },
+    {
+     "t": "vite.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "house"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Le problème, ce ne sont pas tes biens.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Le problème n'est",
+     "size": "M"
+    },
+    {
+     "t": "pas tes biens.",
+     "size": "L",
+     "hl": "biens"
+    }
+   ],
+   "visual": {
+    "kind": "icons",
+    "items": [
+     {
+      "icon": "house",
+      "label": "Biens"
+     },
+     {
+      "icon": "camera",
+      "label": "Photos"
+     },
+     {
+      "icon": "chats-circle",
+      "label": "Visites"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Personne ne te trouve : ton annonce dort au fond des portails.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Personne ne te",
+     "size": "M"
+    },
+    {
+     "t": "trouve.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Sans visites en ligne",
+     "Pas de description",
+     "Portail saturé"
+    ],
+    "negative": true
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "L'acheteur tape son quartier sur Google, avant tout.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "L'acheteur tape",
+     "size": "M"
+    },
+    {
+     "t": "son quartier.",
+     "size": "L",
+     "hl": "quartier"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "magnifying-glass"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Deux mondes : invisible, ou en tête des résultats.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Deux mondes.",
+     "size": "M"
+    }
+   ],
+   "visual": {
+    "kind": "compare",
+    "left": {
+     "icon": "x-circle",
+     "title": "Sans",
+     "sub": "invisible"
+    },
+    "right": {
+     "icon": "check-circle",
+     "title": "Toi",
+     "sub": "en tête"
+    }
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Des visites qui viennent de Google, sans payer le portail.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Des visites,",
+     "size": "M"
+    },
+    {
+     "t": "sans payer.",
+     "size": "L",
+     "hl": "sans payer"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "portails",
+     "Google"
+    ],
+    "tag": "LOCAL"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Référencer son site sur Google de A à Z te montre tout.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Référencer",
+     "size": "L"
+    },
+    {
+     "t": "son site",
+     "size": "L"
+    },
+    {
+     "t": "sur Google",
+     "size": "XL",
+     "hl": true
+    },
+    {
+     "t": "de A à Z · 7 modules",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "trophy"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

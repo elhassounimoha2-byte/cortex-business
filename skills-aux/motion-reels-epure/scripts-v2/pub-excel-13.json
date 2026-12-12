@@ -1,0 +1,221 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Tu décides à l'instinct. L'instinct, ça ne se partage pas.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Tu décides, à",
+     "size": "M"
+    },
+    {
+     "t": "l'instinct.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "compass"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Ton équipe exécute une intuition, pas un plan.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ton équipe suit",
+     "size": "M"
+    },
+    {
+     "t": "une intuition.",
+     "size": "L",
+     "hl": "intuition"
+    }
+   ],
+   "visual": {
+    "kind": "icons",
+    "items": [
+     {
+      "icon": "compass",
+      "label": "Décisions"
+     },
+     {
+      "icon": "chart-bar",
+      "label": "Données"
+     },
+     {
+      "icon": "users-three",
+      "label": "Équipe"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Pourtant, les chiffres existaient déjà dans tes fichiers.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Les chiffres",
+     "size": "M"
+    },
+    {
+     "t": "existaient déjà.",
+     "size": "L",
+     "hl": "déjà"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "chart-bar"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Une feuille bien bâtie contient toute la vérité.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Une feuille,",
+     "size": "M"
+    },
+    {
+     "t": "toute la vérité.",
+     "size": "L",
+     "hl": "vérité"
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "database",
+      "label": "Données"
+     },
+     {
+      "icon": "lightning",
+      "label": "Synthèse"
+     },
+     {
+      "icon": "compass",
+      "label": "Décision"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Piloter, ce n'est pas deviner.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Piloter, ce n'est",
+     "size": "M"
+    },
+    {
+     "t": "pas deviner.",
+     "size": "L",
+     "hl": "piloter"
+    }
+   ],
+   "visual": {
+    "kind": "counter",
+    "from": 0,
+    "to": 90,
+    "label": "jours de pilotage",
+    "icon": "calendar-check"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et tu décides désormais avec des preuves.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Tu décides,",
+     "size": "M"
+    },
+    {
+     "t": "avec preuves.",
+     "size": "L",
+     "hl": "preuves"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "instinct",
+     "données"
+    ],
+    "tag": "PILOTAGE"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Maîtriser Excel de A à Z t'apprend, par la pratique.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Maîtriser Excel",
+     "size": "L",
+     "hl": "Excel"
+    },
+    {
+     "t": "de A a Z",
+     "size": "L"
+    },
+    {
+     "t": "20 chapitres · corrigés",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "medal"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

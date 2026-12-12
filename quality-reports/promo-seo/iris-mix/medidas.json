@@ -1,0 +1,139 @@
+{
+ "video_arquivo": "promo-seo-avec-sfx.mp4",
+ "titulo": null,
+ "tema": null,
+ "estilo_visual": null,
+ "inspecionado_em": "2026-12-09T17:22:15",
+ "video": {
+  "duracao_s": 40.6,
+  "tamanho_mb": 2.4,
+  "largura": 1080,
+  "altura": 1920,
+  "fps": 30.0,
+  "tem_audio": true,
+  "audio_hz": 44100,
+  "audio_canais": 2
+ },
+ "audio": {
+  "lufs_integrado": -33.5,
+  "pico_dbfs": -17.2,
+  "picos_cortados": {
+   "trechos": 0,
+   "segundos": []
+  },
+  "silencios": [
+   {
+    "inicio_s": 0.5,
+    "dur_s": 2.4
+   },
+   {
+    "inicio_s": 3.2,
+    "dur_s": 1.9
+   },
+   {
+    "inicio_s": 5.3,
+    "dur_s": 2.0
+   },
+   {
+    "inicio_s": 7.6,
+    "dur_s": 3.7
+   },
+   {
+    "inicio_s": 12.3,
+    "dur_s": 2.8
+   },
+   {
+    "inicio_s": 15.4,
+    "dur_s": 2.2
+   },
+   {
+    "inicio_s": 17.8,
+    "dur_s": 1.7
+   },
+   {
+    "inicio_s": 19.8,
+    "dur_s": 1.9
+   },
+   {
+    "inicio_s": 21.9,
+    "dur_s": 1.6
+   },
+   {
+    "inicio_s": 23.8,
+    "dur_s": 2.3
+   },
+   {
+    "inicio_s": 26.9,
+    "dur_s": 0.9
+   },
+   {
+    "inicio_s": 28.2,
+    "dur_s": 1.4
+   },
+   {
+    "inicio_s": 29.9,
+    "dur_s": 1.7
+   },
+   {
+    "inicio_s": 32.7,
+    "dur_s": 3.4
+   },
+   {
+    "inicio_s": 37.0,
+    "dur_s": 2.4
+   }
+  ],
+  "saltos_volume": [
+   {
+    "segundo": 10.4,
+    "de_lufs": -40.4,
+    "para_lufs": -47.4
+   },
+   {
+    "segundo": 31.1,
+    "de_lufs": -39.3,
+    "para_lufs": -45.6
+   },
+   {
+    "segundo": 32.6,
+    "de_lufs": -45.7,
+    "para_lufs": -36.9
+   },
+   {
+    "segundo": 39.2,
+    "de_lufs": -40.1,
+    "para_lufs": -46.3
+   }
+  ],
+  "voz_abafada": [],
+  "como_ler": "picos_cortados.trechos > 0 = distorção; silencios = buraco de 0,7 s ou mais no meio do vídeo; saltos_volume = volume muda 6 LU ou mais em 1 s; voz_abafada = trecho em que a música (ou ruído) preenche os vãos da fala (heurística: confirme pela transcrição)"
+ },
+ "cenas": [
+  {
+   "n": 1,
+   "inicio_s": 0.0,
+   "fim_s": 40.6,
+   "dur_s": 40.6,
+   "brilho_ini": 227.2,
+   "brilho_fim": 211.9,
+   "saturacao_ini": 2.7,
+   "saturacao_fim": 8.4,
+   "cortes_internos_s": []
+  }
+ ],
+ "cortes_bruscos_s": [],
+ "congelamentos": [],
+ "telas_pretas": [],
+ "max_refazer": 3,
+ "folha": {
+  "quadros_por_segundo": 2,
+  "colunas": 6,
+  "segundos_por_imagem": 12
+ },
+ "folhas": [
+  "folha_1.jpg",
+  "folha_2.jpg",
+  "folha_3.jpg",
+  "folha_4.jpg"
+ ]
+}

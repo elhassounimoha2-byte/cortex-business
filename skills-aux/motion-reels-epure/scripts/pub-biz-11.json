@@ -1,0 +1,214 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Tu crées du contenu. Mais personne ne sait ce que tu vends.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Ton offre reste",
+     "size": "M"
+    },
+    {
+     "t": "floue.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "bulb"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Beaucoup de posts, aucune offre claire derrière.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Beaucoup de posts,",
+     "size": "M"
+    },
+    {
+     "t": "aucune offre.",
+     "size": "L",
+     "hl": "aucune"
+    }
+   ],
+   "visual": {
+    "kind": "notif",
+    "items": [
+     {
+      "t": "Idées"
+     },
+     {
+      "t": "Posts"
+     },
+     {
+      "t": "Offre"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Et si une seule phrase changeait tout ?",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Et si une phrase",
+     "size": "M"
+    },
+    {
+     "t": "changeait tout ?",
+     "size": "L",
+     "hl": "tout"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Personne ne comprend",
+     "Personne n'achète",
+     "Toi, épuisé"
+    ],
+    "negative": true
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Une promesse, une personne, un résultat.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Une promesse,",
+     "size": "M"
+    },
+    {
+     "t": "un client.",
+     "size": "L",
+     "hl": "client"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "target"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Vouloir plaire à tout le monde ne vend à personne.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Dire non, c'est",
+     "size": "M"
+    },
+    {
+     "t": "vendre mieux.",
+     "size": "L",
+     "hl": "vendre"
+    }
+   ],
+   "visual": {
+    "kind": "compare",
+    "left": {
+     "icon": "cross",
+     "title": "Flou",
+     "sub": "tout plaire"
+    },
+    "right": {
+     "icon": "check",
+     "title": "Net",
+     "sub": "un besoin"
+    }
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et ton offre devient évidente, pour les bonnes personnes.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ton offre devient",
+     "size": "M"
+    },
+    {
+     "t": "évidente.",
+     "size": "L",
+     "hl": "évidente"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "flou",
+     "clair"
+    ],
+    "tag": "OFFRE"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Développer son business sans publicité te guide, pas à pas.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Développer",
+     "size": "L"
+    },
+    {
+     "t": "son business",
+     "size": "L"
+    },
+    {
+     "t": "sans publicité",
+     "size": "L",
+     "hl": true
+    },
+    {
+     "t": "vidéo · contenu · communauté",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "rocket"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

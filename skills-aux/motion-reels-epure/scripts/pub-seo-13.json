@@ -1,0 +1,219 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Ton carnet de devis est vide, en ce moment.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Ton carnet de",
+     "size": "M"
+    },
+    {
+     "t": "devis : vide.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "hammer"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Les appels qui dénichent les chantiers, c'est fini.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Les appels,",
+     "size": "M"
+    },
+    {
+     "t": "c'est fini.",
+     "size": "L",
+     "hl": "fini"
+    }
+   ],
+   "visual": {
+    "kind": "notif",
+    "items": [
+     {
+      "t": "Chantiers"
+     },
+     {
+      "t": "Devis"
+     },
+     {
+      "t": "Appels"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Mythe : le hasard. Réalité : la méthode.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Le mythe, la",
+     "size": "M"
+    },
+    {
+     "t": "réalité.",
+     "size": "L",
+     "hl": "réalité"
+    }
+   ],
+   "visual": {
+    "kind": "compare",
+    "left": {
+     "icon": "cross",
+     "title": "Mythe",
+     "sub": "le hasard"
+    },
+    "right": {
+     "icon": "check",
+     "title": "Réalité",
+     "sub": "la méthode"
+    }
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Ta zone, tes chantiers : écris-les, montre-les.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Ta zone, tes",
+     "size": "M"
+    },
+    {
+     "t": "chantiers.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "pin"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Chaque chantier fini devient une page qui vend.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Chaque chantier",
+     "size": "M"
+    },
+    {
+     "t": "devient une page.",
+     "size": "L",
+     "hl": "page"
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "Photos"
+     },
+     {
+      "t": "Pages"
+     },
+     {
+      "t": "Devis"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et au printemps, le carnet se remplit.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Le carnet se",
+     "size": "M"
+    },
+    {
+     "t": "remplit.",
+     "size": "L",
+     "hl": "remplit"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "hiver",
+     "printemps"
+    ],
+    "tag": "DEVIS"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Référencer son site sur Google de A à Z te montre tout.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Référencer",
+     "size": "L"
+    },
+    {
+     "t": "son site",
+     "size": "L"
+    },
+    {
+     "t": "sur Google",
+     "size": "XL",
+     "hl": true
+    },
+    {
+     "t": "de A à Z · 7 modules",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "trophy"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

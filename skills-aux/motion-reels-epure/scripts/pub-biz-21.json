@@ -1,0 +1,215 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Mille abonnés, zéro vente. Le problème n'est pas le nombre.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Des abonnés,",
+     "size": "M"
+    },
+    {
+     "t": "zéro vente.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "users-three"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Tu as des curieux, pas encore des clients.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Des curieux,",
+     "size": "M"
+    },
+    {
+     "t": "pas des clients.",
+     "size": "L",
+     "hl": "clients"
+    }
+   ],
+   "visual": {
+    "kind": "notif",
+    "items": [
+     {
+      "t": "Abonnés"
+     },
+     {
+      "t": "J'aime"
+     },
+     {
+      "t": "Ventes"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "On regarde, on aime, puis on repart sans acheter.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "On regarde,",
+     "size": "M"
+    },
+    {
+     "t": "puis on repart.",
+     "size": "L",
+     "hl": "repart"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "On aime, on repart",
+     "Ton offre reste cachée",
+     "Aucune offre visible"
+    ],
+    "negative": true
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Montre ce que tu vends, simplement et souvent.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Montre ce que",
+     "size": "M"
+    },
+    {
+     "t": "tu vends.",
+     "size": "L",
+     "hl": "vends"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "tag"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Offre visible, preuve, achat : le chemin se trace.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Regarder devient",
+     "size": "M"
+    },
+    {
+     "t": "acheter.",
+     "size": "L",
+     "hl": "acheter"
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "L'offre"
+     },
+     {
+      "t": "La preuve"
+     },
+     {
+      "t": "L'achat"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et tes abonnés passent à l'achat.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Tes abonnés",
+     "size": "M"
+    },
+    {
+     "t": "passent à l'achat.",
+     "size": "L",
+     "hl": "achat"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "spectateur",
+     "client"
+    ],
+    "tag": "VENTES"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Développer son business sans publicité te guide, pas à pas.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Développer",
+     "size": "L"
+    },
+    {
+     "t": "son business",
+     "size": "L"
+    },
+    {
+     "t": "sans publicité",
+     "size": "L",
+     "hl": true
+    },
+    {
+     "t": "vidéo · contenu · communauté",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "rocket"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

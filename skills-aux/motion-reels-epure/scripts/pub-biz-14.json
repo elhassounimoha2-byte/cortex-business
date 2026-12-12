@@ -1,0 +1,218 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Tu maîtrises ton sujet. Mais ta formation ne se vend pas.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Ton savoir, sans",
+     "size": "M"
+    },
+    {
+     "t": "élèves.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "graduation-cap"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Et toujours la même objection : pourquoi toi ?",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "L'objection arrive",
+     "size": "M"
+    },
+    {
+     "t": "toujours :",
+     "size": "L"
+    }
+   ],
+   "visual": {
+    "kind": "notif",
+    "items": [
+     {
+      "t": "Formation"
+     },
+     {
+      "t": "Questions"
+     },
+     {
+      "t": "Ventes"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "La preuve vaut mieux que le plus beau discours.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "La preuve bat",
+     "size": "M"
+    },
+    {
+     "t": "le discours.",
+     "size": "L",
+     "hl": "preuve"
+    }
+   ],
+   "visual": {
+    "kind": "compare",
+    "left": {
+     "icon": "cross",
+     "title": "Discours",
+     "sub": "des mots"
+    },
+    "right": {
+     "icon": "check",
+     "title": "Preuve",
+     "sub": "des résultats"
+    }
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Montre tes résultats, un par un.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Montre tes",
+     "size": "M"
+    },
+    {
+     "t": "résultats.",
+     "size": "L",
+     "hl": "résultats"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "pen"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Un témoignage, un avis : la confiance se construit.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "La confiance",
+     "size": "M"
+    },
+    {
+     "t": "se construit.",
+     "size": "L",
+     "hl": "construit"
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "Témoignages"
+     },
+     {
+      "t": "Avis"
+     },
+     {
+      "t": "Ventes"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et les premiers élèves arrivent, en confiance.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Et les élèves",
+     "size": "M"
+    },
+    {
+     "t": "arrivent.",
+     "size": "L",
+     "hl": "arrivent"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "0",
+     "10"
+    ],
+    "tag": "ÉLÈVES"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Développer son business sans publicité te guide, pas à pas.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Développer",
+     "size": "L"
+    },
+    {
+     "t": "son business",
+     "size": "L"
+    },
+    {
+     "t": "sans publicité",
+     "size": "L",
+     "hl": true
+    },
+    {
+     "t": "vidéo · contenu · communauté",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "rocket"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

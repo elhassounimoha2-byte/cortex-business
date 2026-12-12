@@ -1,0 +1,208 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Lundi, ta réunion s'ouvre sur des chiffres faux.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Ta réunion de",
+     "size": "M"
+    },
+    {
+     "t": "lundi ment.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "presentation-chart"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Trois erreurs classiques, toujours les mêmes.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Trois erreurs",
+     "size": "M"
+    },
+    {
+     "t": "classiques.",
+     "size": "L",
+     "hl": "classiques"
+    }
+   ],
+   "visual": {
+    "kind": "notif",
+    "items": [
+     {
+      "t": "Chiffres"
+     },
+     {
+      "t": "Versions"
+     },
+     {
+      "t": "Écarts"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Et personne ne sait qui a raison.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Personne ne sait",
+     "size": "M"
+    },
+    {
+     "t": "qui a raison.",
+     "size": "L",
+     "hl": "raison"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Fichiers disparates",
+     "Formules cassées",
+     "Chiffres recopiés"
+    ],
+    "negative": true
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Une seule source, partagée, protégée.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Une seule source,",
+     "size": "M"
+    },
+    {
+     "t": "partagée.",
+     "size": "L",
+     "hl": "source"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "link"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Les formules vérifient, les chiffres s'accordent.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Les chiffres",
+     "size": "M"
+    },
+    {
+     "t": "s'accordent.",
+     "size": "L",
+     "hl": "s'accordent"
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "Source unique"
+     },
+     {
+      "t": "Contrôles"
+     },
+     {
+      "t": "Chiffres justes"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et lundi, ta réunion devient crédible.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ta réunion, enfin",
+     "size": "M"
+    },
+    {
+     "t": "crédible.",
+     "size": "L",
+     "hl": "crédible"
+    }
+   ],
+   "visual": {
+    "kind": "slider",
+    "value": 100,
+    "suffix": "%"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Maîtriser Excel de A à Z t'apprend, par la pratique.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Maîtriser Excel",
+     "size": "L",
+     "hl": "Excel"
+    },
+    {
+     "t": "de A a Z",
+     "size": "L"
+    },
+    {
+     "t": "20 chapitres · corrigés",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "medal"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

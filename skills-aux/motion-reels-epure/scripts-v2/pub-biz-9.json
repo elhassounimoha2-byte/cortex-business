@@ -1,0 +1,223 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Tes vêtements sont beaux. Tes posts, eux, sont plats.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Tes tenues, sans",
+     "size": "M"
+    },
+    {
+     "t": "vie.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "t-shirt"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Ta cliente voit une photo. Pas une envie.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ce que voit ta",
+     "size": "M"
+    },
+    {
+     "t": "cliente :",
+     "size": "L"
+    }
+   ],
+   "visual": {
+    "kind": "icons",
+    "items": [
+     {
+      "icon": "t-shirt",
+      "label": "Vêtements"
+     },
+     {
+      "icon": "camera",
+      "label": "Photos"
+     },
+     {
+      "icon": "heart",
+      "label": "Envie"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Une simple photo ne raconte rien.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Une photo ne",
+     "size": "M"
+    },
+    {
+     "t": "vend pas.",
+     "size": "L",
+     "hl": "vend"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Photo figée",
+     "Aucune idée tenue",
+     "Aucun conseil"
+    ],
+    "negative": true
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Habille chaque tenue d'une histoire.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Habille une",
+     "size": "M"
+    },
+    {
+     "t": "histoire.",
+     "size": "L",
+     "hl": "histoire"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "sparkle"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Le bon angle, la bonne légende : tout change.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Le bon angle",
+     "size": "M"
+    },
+    {
+     "t": "change tout.",
+     "size": "L",
+     "hl": "tout"
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "t-shirt",
+      "label": "La tenue"
+     },
+     {
+      "icon": "chat-circle",
+      "label": "Le conseil"
+     },
+     {
+      "icon": "heart",
+      "label": "L'envie"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et ta boutique en ligne suit le mouvement.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ta boutique suit,",
+     "size": "M"
+    },
+    {
+     "t": "en ligne.",
+     "size": "L",
+     "hl": "en ligne"
+    }
+   ],
+   "visual": {
+    "kind": "slider",
+    "value": 100,
+    "suffix": "%"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Développer son business sans publicité te guide, pas à pas.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Développer",
+     "size": "L"
+    },
+    {
+     "t": "son business",
+     "size": "L"
+    },
+    {
+     "t": "sans publicité",
+     "size": "L",
+     "hl": true
+    },
+    {
+     "t": "vidéo · contenu · communauté",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "rocket-launch"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

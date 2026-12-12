@@ -1,0 +1,247 @@
+{
+  "note": "Plan de sound design automatique (SFX uniquement). Timings exacts du lecteur motion-studio.html. Sources : fichiers SFXMint réels CC0 1.0 + variantes DSP documentées (atrim/asetrate/areverse/lowpass/afade).",
+  "script_source": "skills-aux/motion-reels-epure/scripts/pub-biz-16.json",
+  "duree_s": 30.6,
+  "cues": [
+    {
+      "t_s": 0.12,
+      "slug": "tick-1",
+      "type_evenement": "apparition",
+      "description": "texte « Tout ton contenu, »",
+      "scene": 1,
+      "gain_db": -12.0
+    },
+    {
+      "t_s": 0.72,
+      "slug": "tick-2",
+      "type_evenement": "apparition",
+      "description": "texte « invisible. »",
+      "scene": 1,
+      "gain_db": -12.0
+    },
+    {
+      "t_s": 0.85,
+      "slug": "pop-1",
+      "type_evenement": "surlignage",
+      "description": "surligneur « texte »",
+      "scene": 1,
+      "gain_db": -10.0
+    },
+    {
+      "t_s": 3.05,
+      "slug": "whoosh-A",
+      "type_evenement": "transition",
+      "description": "entree scene 2",
+      "scene": 2,
+      "gain_db": -9.0
+    },
+    {
+      "t_s": 3.72,
+      "slug": "tick-4",
+      "type_evenement": "apparition",
+      "description": "texte « l'aveugle. »",
+      "scene": 2,
+      "gain_db": -12.0
+    },
+    {
+      "t_s": 7.05,
+      "slug": "whoosh-B",
+      "type_evenement": "transition",
+      "description": "entree scene 3",
+      "scene": 3,
+      "gain_db": -9.0
+    },
+    {
+      "t_s": 7.45,
+      "slug": "tick-7",
+      "type_evenement": "apparition",
+      "description": "element liste 1",
+      "scene": 3,
+      "gain_db": -12.0
+    },
+    {
+      "t_s": 7.72,
+      "slug": "tick-6",
+      "type_evenement": "apparition",
+      "description": "texte « pas de portée. »",
+      "scene": 3,
+      "gain_db": -12.0
+    },
+    {
+      "t_s": 8.15,
+      "slug": "tick-9",
+      "type_evenement": "apparition",
+      "description": "element liste 3",
+      "scene": 3,
+      "gain_db": -12.0
+    },
+    {
+      "t_s": 11.05,
+      "slug": "whoosh-C",
+      "type_evenement": "transition",
+      "description": "entree scene 4",
+      "scene": 4,
+      "gain_db": -9.0
+    },
+    {
+      "t_s": 11.2,
+      "slug": "pop-1",
+      "type_evenement": "apparition",
+      "description": "visuel icon",
+      "scene": 4,
+      "gain_db": -10.0
+    },
+    {
+      "t_s": 11.72,
+      "slug": "tick-11",
+      "type_evenement": "apparition",
+      "description": "texte « fixe. »",
+      "scene": 4,
+      "gain_db": -12.0
+    },
+    {
+      "t_s": 14.05,
+      "slug": "whoosh-D",
+      "type_evenement": "transition",
+      "description": "entree scene 5",
+      "scene": 5,
+      "gain_db": -9.0
+    },
+    {
+      "t_s": 14.72,
+      "slug": "tick-1",
+      "type_evenement": "apparition",
+      "description": "texte « la visibilité. »",
+      "scene": 5,
+      "gain_db": -12.0
+    },
+    {
+      "t_s": 18.05,
+      "slug": "whoosh-A",
+      "type_evenement": "transition",
+      "description": "entree scene 6",
+      "scene": 6,
+      "gain_db": -9.0
+    },
+    {
+      "t_s": 18.35,
+      "slug": "glide-1",
+      "type_evenement": "glissement",
+      "description": "courbe qui se trace",
+      "scene": 6,
+      "gain_db": -8.0
+    },
+    {
+      "t_s": 18.72,
+      "slug": "tick-3",
+      "type_evenement": "apparition",
+      "description": "texte « vus. »",
+      "scene": 6,
+      "gain_db": -12.0
+    },
+    {
+      "t_s": 18.85,
+      "slug": "pop-3",
+      "type_evenement": "surlignage",
+      "description": "surligneur « vus »",
+      "scene": 6,
+      "gain_db": -10.0
+    },
+    {
+      "t_s": 19.0,
+      "slug": "tick-4",
+      "type_evenement": "apparition",
+      "description": "point de courbe 1",
+      "scene": 6,
+      "gain_db": -12.0
+    },
+    {
+      "t_s": 19.5,
+      "slug": "tick-5",
+      "type_evenement": "apparition",
+      "description": "point de courbe 2",
+      "scene": 6,
+      "gain_db": -12.0
+    },
+    {
+      "t_s": 21.05,
+      "slug": "whoosh-B",
+      "type_evenement": "transition",
+      "description": "entree scene 7",
+      "scene": 7,
+      "gain_db": -9.0
+    },
+    {
+      "t_s": 21.2,
+      "slug": "pop-5",
+      "type_evenement": "apparition",
+      "description": "visuel icon",
+      "scene": 7,
+      "gain_db": -10.0
+    },
+    {
+      "t_s": 21.42,
+      "slug": "tick-7",
+      "type_evenement": "apparition",
+      "description": "texte « Développer »",
+      "scene": 7,
+      "gain_db": -12.0
+    },
+    {
+      "t_s": 21.72,
+      "slug": "tick-8",
+      "type_evenement": "apparition",
+      "description": "texte « son business »",
+      "scene": 7,
+      "gain_db": -12.0
+    },
+    {
+      "t_s": 22.32,
+      "slug": "tick-9",
+      "type_evenement": "apparition",
+      "description": "texte « sans publicité »",
+      "scene": 7,
+      "gain_db": -12.0
+    },
+    {
+      "t_s": 24.65,
+      "slug": "whoosh-C",
+      "type_evenement": "transition",
+      "description": "entree scene 8",
+      "scene": 8,
+      "gain_db": -9.0
+    },
+    {
+      "t_s": 25.35,
+      "slug": "impact-1",
+      "type_evenement": "evenement",
+      "description": "barre turquoise",
+      "scene": 8,
+      "gain_db": -6.0
+    },
+    {
+      "t_s": 25.6,
+      "slug": "tick-11",
+      "type_evenement": "apparition",
+      "description": "titre CTA",
+      "scene": 8,
+      "gain_db": -12.0
+    },
+    {
+      "t_s": 26.4,
+      "slug": "pop-1",
+      "type_evenement": "apparition",
+      "description": "bloc instagram",
+      "scene": 8,
+      "gain_db": -10.0
+    },
+    {
+      "t_s": 26.9,
+      "slug": "logo-final",
+      "type_evenement": "validation",
+      "description": "ecran final marque",
+      "scene": 8,
+      "gain_db": -5.0
+    }
+  ]
+}

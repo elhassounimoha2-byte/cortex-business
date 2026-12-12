@@ -1,0 +1,203 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "camera": 0,
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "on juge ta vidéo, en",
+     "size": "M"
+    },
+    {
+     "t": "2 secondes.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "video-camera"
+   },
+   "voix": "Sur les réseaux, on juge ta vidéo en deux secondes, et la tienne fait amateur."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "tu fais trois erreurs",
+     "size": "M"
+    },
+    {
+     "t": "classiques.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Un cadrage tremblé",
+     "Une lumière plate",
+     "Un son qui grésille"
+    ]
+   },
+   "voix": "Ton cadrage tremble, ta lumière est plate, ton son fatigue."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "la bonne méthode",
+     "size": "M"
+    },
+    {
+     "t": "change tout.",
+     "size": "L",
+     "hl": "tout"
+    }
+   ],
+   "visual": {
+    "kind": "compare",
+    "left": {
+     "icon": "x-circle",
+     "title": "Amateur",
+     "sub": "filmé au feeling"
+    },
+    "right": {
+     "icon": "check-circle",
+     "title": "Pro",
+     "sub": "avec méthode"
+    }
+   },
+   "voix": "Filmer au feeling, ça reste amateur. Avec une méthode, c'est pro."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "tu suis trois étapes,",
+     "size": "M"
+    },
+    {
+     "t": "pas plus.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "camera",
+      "label": "Filmer"
+     },
+     {
+      "icon": "scissors",
+      "label": "Monter"
+     },
+     {
+      "icon": "paper-plane-tilt",
+      "label": "Publier"
+     }
+    ]
+   },
+   "voix": "Tu filmes, tu montes, tu publies : trois étapes, rien de plus."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "tu choisis tes outils,",
+     "size": "M"
+    },
+    {
+     "t": "une bonne fois.",
+     "size": "L",
+     "hl": "bonne"
+    }
+   ],
+   "visual": {
+    "kind": "icons",
+    "items": [
+     {
+      "icon": "video-camera",
+      "label": "Caméra"
+     },
+     {
+      "icon": "magic-wand",
+      "label": "Montage"
+     },
+     {
+      "icon": "clock",
+      "label": "Efficace"
+     }
+    ]
+   },
+   "voix": "Caméra, montage, efficacité : tu choisis tes bons outils une fois pour toutes."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "pulse": true,
+   "layout": "bottom",
+   "rings": true,
+   "texts": [
+    {
+     "t": "la formation",
+     "size": "M"
+    },
+    {
+     "t": "Développer son business",
+     "size": "S",
+     "hl": "business"
+    },
+    {
+     "t": "sans pub.",
+     "size": "S",
+     "hl": "pub"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "graduation-cap"
+   },
+   "voix": "La formation Développer son business sans pub, pas à pas."
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

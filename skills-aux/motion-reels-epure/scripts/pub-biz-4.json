@@ -1,0 +1,216 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Imagine une fleuriste : tout repose sur le bouche à oreille.",
+   "texts": [
+    {
+     "t": "Ton savoir-faire reste",
+     "size": "M"
+    },
+    {
+     "t": "invisible.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "flower-lotus",
+    "anim": "float"
+   },
+   "layout": "bottom",
+   "rings": true,
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Entre les bouquets, la boutique et les commandes, tu n'as plus le temps.",
+   "texts": [
+    {
+     "t": "Une journée type :",
+     "size": "M"
+    }
+   ],
+   "visual": {
+    "kind": "notif",
+    "items": [
+     {
+      "t": "Bouquets"
+     },
+     {
+      "t": "Boutique"
+     },
+     {
+      "t": "Commandes"
+     },
+     {
+      "t": "Journées"
+     }
+    ]
+   },
+   "layout": "top"
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Et pour être vue, rien : le bouche à oreille ne suffit plus.",
+   "texts": [
+    {
+     "t": "Et pour être vue ?",
+     "size": "M"
+    },
+    {
+     "t": "Rien.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "negative": true,
+    "items": [
+     "Bouche à oreille seul",
+     "Jours creux",
+     "Vitrine vide"
+    ]
+   },
+   "layout": "top",
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "La solution : montrer ton métier, en vidéo.",
+   "texts": [
+    {
+     "t": "Montre ton atelier,",
+     "size": "M"
+    },
+    {
+     "t": "en vidéo.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "video",
+    "anim": "pulse"
+   },
+   "layout": "top"
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Tu filmes, tu publies, et les clientes arrivent.",
+   "texts": [
+    {
+     "t": "Trois gestes,",
+     "size": "M"
+    },
+    {
+     "t": "chaque semaine.",
+     "size": "L",
+     "hl": "semaine"
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "Filmer"
+     },
+     {
+      "t": "Publier"
+     },
+     {
+      "t": "Attirer"
+     }
+    ]
+   },
+   "layout": "top"
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et ta vitrine se remplit, même en semaine, sans pub.",
+   "texts": [
+    {
+     "t": "Vitrine pleine,",
+     "size": "M"
+    },
+    {
+     "t": "même en semaine.",
+     "size": "L",
+     "hl": "même en semaine"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "un mardi",
+     "samedi"
+    ],
+    "tag": "SANS PUB"
+   },
+   "layout": "top",
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Développer son business sans publicité te guide, pas à pas.",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Développer",
+     "size": "L"
+    },
+    {
+     "t": "son business",
+     "size": "L"
+    },
+    {
+     "t": "sans publicité",
+     "size": "L",
+     "hl": true
+    },
+    {
+     "t": "vidéo · contenu · communauté",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "rocket"
+   },
+   "layout": "top"
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

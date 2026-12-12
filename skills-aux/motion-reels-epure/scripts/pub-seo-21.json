@@ -1,0 +1,211 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Sur Google, ton site se juge sur deux lignes de texte.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Google te juge",
+     "size": "M"
+    },
+    {
+     "t": "en 2 lignes.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "eye"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Ton titre et ta description décident du clic.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ton titre, ta",
+     "size": "M"
+    },
+    {
+     "t": "description.",
+     "size": "L",
+     "hl": "description"
+    }
+   ],
+   "visual": {
+    "kind": "notif",
+    "items": [
+     {
+      "t": "Le titre"
+     },
+     {
+      "t": "Description"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Mal écrites, elles te coûtent le clic, à chaque recherche.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Mal écrites,",
+     "size": "M"
+    },
+    {
+     "t": "tu perds le clic.",
+     "size": "L",
+     "hl": "clic"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Trop vague",
+     "Trop long",
+     "Sans mots-clés"
+    ],
+    "negative": true
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Écris-les pour convaincre, pas pour remplir.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Écris pour",
+     "size": "M"
+    },
+    {
+     "t": "convaincre.",
+     "size": "L",
+     "hl": "convaincre"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "pen"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Deux lignes retravaillées, et tes clics décollent.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Deux lignes,",
+     "size": "M"
+    },
+    {
+     "t": "plus de clics.",
+     "size": "L",
+     "hl": "clics"
+    }
+   ],
+   "visual": {
+    "kind": "compare",
+    "left": {
+     "icon": "cross",
+     "title": "Vague",
+     "sub": "personne clique"
+    },
+    "right": {
+     "icon": "check",
+     "title": "Net",
+     "sub": "tout le monde"
+    }
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Le même site, mais plus de visites, enfin.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Le même site,",
+     "size": "M"
+    },
+    {
+     "t": "plus de visites.",
+     "size": "L",
+     "hl": "visites"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "10 %",
+     "25 %"
+    ],
+    "tag": "CLICS"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Référencer son site sur Google de A à Z te montre tout.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Référencer",
+     "size": "L"
+    },
+    {
+     "t": "son site",
+     "size": "L"
+    },
+    {
+     "t": "sur Google",
+     "size": "XL",
+     "hl": true
+    },
+    {
+     "t": "de A à Z · 7 modules",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "trophy"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}
