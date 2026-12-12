@@ -176,16 +176,16 @@
      "hl": "business"
     },
     {
-     "t": "sans publicité.",
+     "t": "sans pub.",
      "size": "S",
-     "hl": "publicité"
+     "hl": "pub"
     }
    ],
    "visual": {
     "kind": "icon",
     "name": "graduation-cap"
    },
-   "voix": "La formation Développer son business sans publicité, pas à pas."
+   "voix": "La formation Développer son business sans pub, pas à pas."
   },
   {
    "type": "cta",
