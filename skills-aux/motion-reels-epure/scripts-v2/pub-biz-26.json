@@ -59,7 +59,7 @@
      "Un calendrier vide"
     ]
    },
-   "voix": "Plus d'idées, des brouillons à moitié écrits, un calendrier vide."
+   "voix": "Plus d'idées, des brouillons inachevés, un calendrier vide."
   },
   {
    "type": "compose",
@@ -89,7 +89,7 @@
      "sub": "des idées prêtes"
     }
    },
-   "voix": "À gauche, la page blanche ; à droite, une méthode qui produit."
+   "voix": "À gauche, la page blanche. À droite, une méthode qui donne des idées."
   },
   {
    "type": "compose",
@@ -123,7 +123,7 @@
      }
     ]
    },
-   "voix": "Trouver l'idée, écrire le script, publier : tout devient un réflexe."
+   "voix": "Tu trouves l'idée, tu écris le script, tu publies."
   },
   {
    "type": "compose",
@@ -151,30 +151,30 @@
      8
     ]
    },
-   "voix": "Et ta courbe de régularité grimpe, mois après mois."
+   "voix": "Et ta régularité monte, mois après mois."
   },
   {
    "type": "compose",
-   "dur": 3,
+   "dur": 4,
    "pulse": true,
    "layout": "bottom",
    "rings": true,
    "texts": [
     {
-     "t": "prêt à",
+     "t": "la formation",
      "size": "M"
     },
     {
-     "t": "publier ?",
+     "t": "Business.",
      "size": "XL",
      "hl": true
     }
    ],
    "visual": {
     "kind": "icon",
-    "name": "notebook"
+    "name": "graduation-cap"
    },
-   "voix": "Alors, on remplit ton calendrier ?"
+   "voix": "La formation Développer son business sans publicité, pas à pas."
   },
   {
    "type": "cta",

@@ -34,7 +34,7 @@
     "kind": "icon",
     "name": "medal"
    },
-   "voix": "Lire des leçons sans jamais pratiquer, ça ne suffit jamais."
+   "voix": "Pour apprendre Excel, il faut pratiquer."
   },
   {
    "type": "compose",
@@ -61,7 +61,7 @@
      "Une base de contacts"
     ]
    },
-   "voix": "Un budget, un stock, des ventes, des contacts : tu les construis toi-même."
+   "voix": "Un budget, un stock, des ventes, des contacts : tu les fais toi-même."
   },
   {
    "type": "compose",
@@ -95,7 +95,7 @@
      }
     ]
    },
-   "voix": "Tu fais l'exercice, on le corrige, et tu progresses."
+   "voix": "Tu fais l'exercice, on te corrige, tu progresses."
   },
   {
    "type": "compose",
@@ -129,7 +129,7 @@
      }
     ]
    },
-   "voix": "Aide-mémoire, raccourcis, plan de trente jours : tout te reste en main."
+   "voix": "Des aide-mémoires, des raccourcis, et un plan de trente jours."
   },
   {
    "type": "compose",
@@ -157,30 +157,30 @@
      8
     ]
    },
-   "voix": "Et ta progression monte, jusqu'à l'autonomie complète."
+   "voix": "Ta progression monte, jusqu'à l'autonomie complète."
   },
   {
    "type": "compose",
-   "dur": 3,
+   "dur": 4,
    "pulse": true,
    "layout": "bottom",
    "rings": true,
    "texts": [
     {
-     "t": "ton premier projet",
+     "t": "la formation",
      "size": "M"
     },
     {
-     "t": "t'attend.",
+     "t": "Excel.",
      "size": "XL",
      "hl": true
     }
    ],
    "visual": {
     "kind": "icon",
-    "name": "medal"
+    "name": "graduation-cap"
    },
-   "voix": "Ton premier projet t'attend dès le premier chapitre."
+   "voix": "La formation Apprendre à utiliser Excel, étape par étape."
   },
   {
    "type": "cta",

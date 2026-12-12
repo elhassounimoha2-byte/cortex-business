@@ -34,7 +34,7 @@
     "kind": "icon",
     "name": "robot"
    },
-   "voix": "Créer du contenu chaque semaine, tout seul, c'est épuisant."
+   "voix": "Créer ton contenu chaque semaine, tout seul, c'est épuisant."
   },
   {
    "type": "compose",
@@ -64,7 +64,7 @@
      "À personnaliser"
     ]
    },
-   "voix": "Des points forts, des limites : regardons les deux faces."
+   "voix": "L'IA a des points forts et des limites. Regarde les deux."
   },
   {
    "type": "compose",
@@ -98,7 +98,7 @@
      }
     ]
    },
-   "voix": "Tu demandes, tu ajustes, tu publies : la boucle est tenue."
+   "voix": "Tu demandes, tu ajustes, tu publies."
   },
   {
    "type": "compose",
@@ -132,7 +132,7 @@
      }
     ]
    },
-   "voix": "Des prompts prêts pour les idées, les scripts, l'analyse."
+   "voix": "Des prompts prêts pour les idées, les scripts et l'analyse."
   },
   {
    "type": "compose",
@@ -160,30 +160,30 @@
      5
     ]
    },
-   "voix": "Et ta régularité finit par tenir toute seule."
+   "voix": "Et ta régularité tient, enfin."
   },
   {
    "type": "compose",
-   "dur": 3,
+   "dur": 4,
    "pulse": true,
    "layout": "bottom",
    "rings": true,
    "texts": [
     {
-     "t": "prêt à",
+     "t": "la formation",
      "size": "M"
     },
     {
-     "t": "tester ?",
+     "t": "Business.",
      "size": "XL",
      "hl": true
     }
    ],
    "visual": {
     "kind": "icon",
-    "name": "robot"
+    "name": "graduation-cap"
    },
-   "voix": "Alors, prêt à essayer tes premiers prompts ?"
+   "voix": "La formation Développer son business sans publicité, pas à pas."
   },
   {
    "type": "cta",

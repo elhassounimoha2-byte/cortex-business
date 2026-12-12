@@ -59,7 +59,7 @@
      "La page 1 t'échappe"
     ]
    },
-   "voix": "Tes clients cherchent, trouvent tes concurrents, et passent leur chemin."
+   "voix": "Tes clients cherchent, ils trouvent tes concurrents."
   },
   {
    "type": "compose",
@@ -93,7 +93,7 @@
      }
     ]
    },
-   "voix": "Ils cherchent, Google compare, et cette fois, c'est ton site qui sort."
+   "voix": "Ils cherchent, Google compare, et c'est ton site qui sort."
   },
   {
    "type": "compose",
@@ -117,7 +117,7 @@
     "label": "mots-clés ciblés",
     "icon": "target"
    },
-   "voix": "Trente mots-clés précis, chacun relié à une page de ton site."
+   "voix": "Trente mots-clés, chacun relié à une page de ton site."
   },
   {
    "type": "compose",
@@ -149,26 +149,26 @@
   },
   {
    "type": "compose",
-   "dur": 3,
+   "dur": 4,
    "pulse": true,
    "layout": "bottom",
    "rings": true,
    "texts": [
     {
-     "t": "on remonte",
+     "t": "la formation",
      "size": "M"
     },
     {
-     "t": "ton site ?",
+     "t": "SEO.",
      "size": "XL",
      "hl": true
     }
    ],
    "visual": {
     "kind": "icon",
-    "name": "rocket-launch"
+    "name": "graduation-cap"
    },
-   "voix": "Alors, on fait décoller ton site ?"
+   "voix": "La formation Référencer son site sur Google de A à Z."
   },
   {
    "type": "cta",

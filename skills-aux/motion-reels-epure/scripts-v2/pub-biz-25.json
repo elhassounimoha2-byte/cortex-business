@@ -34,7 +34,7 @@
     "kind": "icon",
     "name": "compass"
    },
-   "voix": "Tu publies sur cinq réseaux, et personne ne te suit."
+   "voix": "Tu publies partout, et personne ne te suit."
   },
   {
    "type": "compose",
@@ -46,7 +46,7 @@
      "size": "M"
     },
     {
-     "t": "zéro ligne.",
+     "t": "zéro effet.",
      "size": "XL",
      "hl": true
     }
@@ -59,7 +59,7 @@
      "Une audience dispersée"
     ]
    },
-   "voix": "Trois comptes ouverts, des posts au hasard, aucune ligne directe."
+   "voix": "Trois comptes, des posts au hasard, une audience dispersée."
   },
   {
    "type": "compose",
@@ -89,7 +89,7 @@
      "sub": "choisi, net"
     }
    },
-   "voix": "Partout, tu te dilues ; sur un seul canal, tu deviens net."
+   "voix": "Partout, tu te disperses. Sur un seul canal, tu deviens visible."
   },
   {
    "type": "compose",
@@ -123,7 +123,7 @@
      }
     ]
    },
-   "voix": "Choisir, créer, publier : une méthode simple, répétable."
+   "voix": "Tu choisis ton canal, tu crées, tu publies : voilà la méthode."
   },
   {
    "type": "compose",
@@ -147,30 +147,30 @@
     "label": "jours d'application",
     "icon": "flag"
    },
-   "voix": "Trente jours pour passer à l'action, sans te disperser."
+   "voix": "Trente jours pour appliquer, sans te disperser."
   },
   {
    "type": "compose",
-   "dur": 3,
+   "dur": 4,
    "pulse": true,
    "layout": "bottom",
    "rings": true,
    "texts": [
     {
-     "t": "ton audience",
+     "t": "la formation",
      "size": "M"
     },
     {
-     "t": "devient clientèle.",
-     "size": "L",
-     "hl": "clientèle"
+     "t": "Business.",
+     "size": "XL",
+     "hl": true
     }
    ],
    "visual": {
     "kind": "icon",
-    "name": "rocket-launch"
+    "name": "graduation-cap"
    },
-   "voix": "Et ton audience finit par devenir clientèle."
+   "voix": "La formation Développer son business sans publicité, pas à pas."
   },
   {
    "type": "cta",

@@ -34,7 +34,7 @@
     "kind": "icon",
     "name": "calendar-check"
    },
-   "voix": "Un site bien référencé, ça se construit avec un plan."
+   "voix": "Un bon référencement, ça se construit avec un plan."
   },
   {
    "type": "compose",
@@ -58,7 +58,7 @@
     "label": "jours de plan d'action",
     "icon": "flag"
    },
-   "voix": "Quatre-vingt-dix jours, étape par étape, jusqu'au résultat."
+   "voix": "Quatre-vingt-dix jours, étape par étape."
   },
   {
    "type": "compose",
@@ -83,7 +83,7 @@
      "Un plan écrit et daté"
     ]
    },
-   "voix": "Search Console validée, rapports décodés, plan écrit et daté."
+   "voix": "La Search Console validée, les rapports lus, un plan écrit."
   },
   {
    "type": "compose",
@@ -145,30 +145,30 @@
      3
     ]
    },
-   "voix": "Et ta place sur Google remonte, semaine après semaine."
+   "voix": "Et ta position sur Google remonte, semaine après semaine."
   },
   {
    "type": "compose",
-   "dur": 3,
+   "dur": 4,
    "pulse": true,
    "layout": "bottom",
    "rings": true,
    "texts": [
     {
-     "t": "on démarre",
+     "t": "la formation",
      "size": "M"
     },
     {
-     "t": "quand ?",
+     "t": "SEO.",
      "size": "XL",
      "hl": true
     }
    ],
    "visual": {
     "kind": "icon",
-    "name": "target"
+    "name": "graduation-cap"
    },
-   "voix": "Alors, on démarre ton plan ?"
+   "voix": "La formation Référencer son site sur Google de A à Z."
   },
   {
    "type": "cta",

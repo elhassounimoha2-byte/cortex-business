@@ -34,7 +34,7 @@
     "kind": "icon",
     "name": "table"
    },
-   "voix": "Des milliers de lignes dans ton fichier, et aucune ne te répond."
+   "voix": "Ton fichier est plein de lignes, mais il ne te dit rien."
   },
   {
    "type": "compose",
@@ -59,7 +59,7 @@
      "Aucune vue d'ensemble"
     ]
    },
-   "voix": "Tu relis tout, tu recroises de tête, et rien ne devient plus clair."
+   "voix": "Des lignes, des colonnes, et aucune vue d'ensemble."
   },
   {
    "type": "compose",
@@ -93,7 +93,7 @@
      }
     ]
    },
-   "voix": "On croise les colonnes, on résume, et tu décides enfin."
+   "voix": "On croise les colonnes, on résume tout, et tu décides."
   },
   {
    "type": "compose",
@@ -127,7 +127,7 @@
      }
     ]
    },
-   "voix": "D'un seul regard, tu vois ce qui pèse le plus lourd."
+   "voix": "Ventes, stock, divers : tu vois tout d'un coup d'œil."
   },
   {
    "type": "compose",
@@ -155,30 +155,30 @@
      11
     ]
    },
-   "voix": "Ta lecture devient nette, et tes décisions suivent la courbe."
+   "voix": "Ta courbe monte, et tes décisions suivent."
   },
   {
    "type": "compose",
-   "dur": 3,
+   "dur": 4,
    "pulse": true,
    "layout": "bottom",
    "rings": true,
    "texts": [
     {
-     "t": "prêt à",
+     "t": "la formation",
      "size": "M"
     },
     {
-     "t": "essayer ?",
+     "t": "Excel.",
      "size": "XL",
      "hl": true
     }
    ],
    "visual": {
     "kind": "icon",
-    "name": "chart-pie"
+    "name": "graduation-cap"
    },
-   "voix": "Alors, prêt à croiser tes premières données ?"
+   "voix": "La formation Apprendre à utiliser Excel, étape par étape."
   },
   {
    "type": "cta",

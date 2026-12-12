@@ -34,7 +34,7 @@
     "kind": "icon",
     "name": "video-camera"
    },
-   "voix": "Tu publies du bon contenu, mais l'image ne le montre pas."
+   "voix": "Ton contenu est bon, mais ta vidéo fait amateur."
   },
   {
    "type": "compose",
@@ -89,7 +89,7 @@
      "sub": "avec méthode"
     }
    },
-   "voix": "Au feeling, ça reste amateur ; avec une méthode, ça devient pro."
+   "voix": "Filmer au feeling, ça reste amateur. Avec une méthode, c'est pro."
   },
   {
    "type": "compose",
@@ -123,7 +123,7 @@
      }
     ]
    },
-   "voix": "Filmer, monter, publier : trois étapes, et rien de plus."
+   "voix": "Tu filmes, tu montes, tu publies : trois étapes, rien de plus."
   },
   {
    "type": "compose",
@@ -157,30 +157,30 @@
      }
     ]
    },
-   "voix": "Caméra, montage, efficacité : des outils choisis une fois pour toutes."
+   "voix": "Caméra, montage, efficacité : tu choisis tes outils une fois."
   },
   {
    "type": "compose",
-   "dur": 3,
+   "dur": 4,
    "pulse": true,
    "layout": "bottom",
    "rings": true,
    "texts": [
     {
-     "t": "prêt à tout",
+     "t": "la formation",
      "size": "M"
     },
     {
-     "t": "montrer ?",
+     "t": "Business.",
      "size": "XL",
      "hl": true
     }
    ],
    "visual": {
     "kind": "icon",
-    "name": "star"
+    "name": "graduation-cap"
    },
-   "voix": "Alors, prêt à montrer ton vrai niveau ?"
+   "voix": "La formation Développer son business sans publicité, pas à pas."
   },
   {
    "type": "cta",

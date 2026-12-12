@@ -34,7 +34,7 @@
     "kind": "icon",
     "name": "hourglass"
    },
-   "voix": "Ta page tourne, tourne, et tes visiteurs ferment l'onglet."
+   "voix": "Ta page tourne, tourne, et tes visiteurs partent."
   },
   {
    "type": "compose",
@@ -57,7 +57,7 @@
     "value": 40,
     "label": "Vitesse mobile mesurée"
    },
-   "voix": "Ton score de vitesse s'affiche, et il fait grise mine."
+   "voix": "Ton score de vitesse est bas, il faut agir."
   },
   {
    "type": "compose",
@@ -82,7 +82,7 @@
      "Des images trop lourdes"
     ]
    },
-   "voix": "Des titres flous, des pages qui rament, des images trop lourdes."
+   "voix": "Des titres flous, des pages lentes, des images trop lourdes."
   },
   {
    "type": "compose",
@@ -146,30 +146,30 @@
      }
     ]
    },
-   "voix": "Mobile, vitesse, sécurité : l'audit vérifie tout, point par point."
+   "voix": "Mobile, vitesse, sécurité : l'audit vérifie tout."
   },
   {
    "type": "compose",
-   "dur": 3,
+   "dur": 4,
    "pulse": true,
    "layout": "bottom",
    "rings": true,
    "texts": [
     {
-     "t": "on passe",
+     "t": "la formation",
      "size": "M"
     },
     {
-     "t": "à l'audit ?",
+     "t": "SEO.",
      "size": "XL",
      "hl": true
     }
    ],
    "visual": {
     "kind": "icon",
-    "name": "target"
+    "name": "graduation-cap"
    },
-   "voix": "Alors, on passe ton site à l'audit ?"
+   "voix": "La formation Référencer son site sur Google de A à Z."
   },
   {
    "type": "cta",

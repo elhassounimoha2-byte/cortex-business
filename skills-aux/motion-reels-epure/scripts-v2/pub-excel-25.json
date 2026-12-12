@@ -34,7 +34,7 @@
     "kind": "icon",
     "name": "mouse"
    },
-   "voix": "Tu passes ta journée à cliquer, et le temps file."
+   "voix": "Tu passes ta journée à cliquer dans Excel."
   },
   {
    "type": "compose",
@@ -64,7 +64,7 @@
      "sub": "deux touches"
     }
    },
-   "voix": "À gauche, tu cliques ; à droite, tu tapes, et c'est réglé."
+   "voix": "À gauche, la souris. À droite, le clavier : bien plus rapide."
   },
   {
    "type": "compose",
@@ -98,7 +98,7 @@
      }
     ]
    },
-   "voix": "Copier, chronométrer, avancer : tout passe par le clavier."
+   "voix": "Copier, coller, chronométrer : tout se fait au clavier."
   },
   {
    "type": "compose",
@@ -121,7 +121,7 @@
     "value": 80,
     "label": "Moins de clics, plus d'allure"
    },
-   "voix": "Et ton aiguille de vitesse grimpe aussitôt."
+   "voix": "L'aiguille monte : ta vitesse grimpe tout de suite."
   },
   {
    "type": "compose",
@@ -149,30 +149,30 @@
      9
     ]
    },
-   "voix": "Et la courbe continue de monter, fichier après fichier."
+   "voix": "Et la courbe continue de monter, jour après jour."
   },
   {
    "type": "compose",
-   "dur": 3,
+   "dur": 4,
    "pulse": true,
    "layout": "bottom",
    "rings": true,
    "texts": [
     {
-     "t": "tu commences",
+     "t": "la formation",
      "size": "M"
     },
     {
-     "t": "quand ?",
+     "t": "Excel.",
      "size": "XL",
      "hl": true
     }
    ],
    "visual": {
     "kind": "icon",
-    "name": "lightning"
+    "name": "graduation-cap"
    },
-   "voix": "Alors, tu commences dès aujourd'hui ?"
+   "voix": "La formation Apprendre à utiliser Excel, étape par étape."
   },
   {
    "type": "cta",
