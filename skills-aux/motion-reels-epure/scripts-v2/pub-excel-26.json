@@ -21,7 +21,7 @@
    "layout": "top",
    "texts": [
     {
-     "t": "tu apprends",
+     "t": "apprendre Excel,",
      "size": "M"
     },
     {
@@ -34,7 +34,7 @@
     "kind": "icon",
     "name": "medal"
    },
-   "voix": "Pour apprendre Excel, il faut pratiquer."
+   "voix": "Pour apprendre Excel, il faut pratiquer, pas seulement lire."
   },
   {
    "type": "compose",

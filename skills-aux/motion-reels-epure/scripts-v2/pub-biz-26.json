@@ -21,11 +21,11 @@
    "layout": "top",
    "texts": [
     {
-     "t": "la page,",
+     "t": "ta page reste blanche,",
      "size": "M"
     },
     {
-     "t": "encore vide ?",
+     "t": "encore ?",
      "size": "XL",
      "hl": true
     }
@@ -34,7 +34,7 @@
     "kind": "icon",
     "name": "notebook"
    },
-   "voix": "Il est dix-huit heures, et ta page est toujours vide."
+   "voix": "Il faut publier, et ta page reste encore blanche."
   },
   {
    "type": "compose",

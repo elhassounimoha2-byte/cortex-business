@@ -21,11 +21,11 @@
    "layout": "top",
    "texts": [
     {
-     "t": "et si l'IA",
+     "t": "créer ton contenu,",
      "size": "M"
     },
     {
-     "t": "t'aidait ?",
+     "t": "l'IA t'aide ?",
      "size": "XL",
      "hl": true
     }
@@ -34,7 +34,7 @@
     "kind": "icon",
     "name": "robot"
    },
-   "voix": "Créer ton contenu chaque semaine, tout seul, c'est épuisant."
+   "voix": "Créer ton contenu chaque semaine, et si l'IA t'aidait ?"
   },
   {
    "type": "compose",

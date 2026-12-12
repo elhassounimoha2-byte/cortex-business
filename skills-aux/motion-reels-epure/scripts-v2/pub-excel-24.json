@@ -21,7 +21,7 @@
    "layout": "top",
    "texts": [
     {
-     "t": "des milliers de lignes,",
+     "t": "ton fichier Excel,",
      "size": "M"
     },
     {
@@ -34,7 +34,7 @@
     "kind": "icon",
     "name": "table"
    },
-   "voix": "Ton fichier est plein de lignes, mais il ne te dit rien."
+   "voix": "Ton fichier Excel est plein de lignes, mais il ne te dit rien."
   },
   {
    "type": "compose",

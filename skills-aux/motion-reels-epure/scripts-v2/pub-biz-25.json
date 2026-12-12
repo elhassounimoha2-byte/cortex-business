@@ -21,11 +21,11 @@
    "layout": "top",
    "texts": [
     {
-     "t": "tu es partout,",
+     "t": "tu postes partout,",
      "size": "M"
     },
     {
-     "t": "nulle part ?",
+     "t": "zéro client ?",
      "size": "XL",
      "hl": true
     }
@@ -34,7 +34,7 @@
     "kind": "icon",
     "name": "compass"
    },
-   "voix": "Tu publies partout, et personne ne te suit."
+   "voix": "Tu postes partout sur les réseaux, mais personne n'achète."
   },
   {
    "type": "compose",

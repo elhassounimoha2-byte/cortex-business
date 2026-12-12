@@ -21,7 +21,7 @@
    "layout": "top",
    "texts": [
     {
-     "t": "tu cliques sans arrêt,",
+     "t": "dans Excel, tu cliques,",
      "size": "M"
     },
     {
@@ -34,7 +34,7 @@
     "kind": "icon",
     "name": "mouse"
    },
-   "voix": "Tu passes ta journée à cliquer dans Excel."
+   "voix": "Tu passes ta journée à cliquer dans Excel, pour rien."
   },
   {
    "type": "compose",
