@@ -11,10 +11,16 @@ function stubCtx() {
   const base = {
     canvas: { width: 1080, height: 1920 },
     measureText: (s) => ({ width: String(s == null ? '' : s).length * 30 }),
+    getTransform: () => ({ a: 1, b: 0, c: 0, d: 1, e: 0, f: 0 }),
   };
+  const grad = { addColorStop() {} };
   return new Proxy(base, {
     get(t, k) {
       if (k in t) return t[k];
+      if (k === 'createLinearGradient' || k === 'createRadialGradient' || k === 'createConicGradient')
+        return () => grad;
+      if (k === 'createPattern') return () => ({});
+      if (k === 'gradient' || k === 'getLineDash') return () => [];
       return () => undefined;
     },
     set(t, k, v) { t[k] = v; return true; },

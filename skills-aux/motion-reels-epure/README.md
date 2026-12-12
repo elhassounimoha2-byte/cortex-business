@@ -118,6 +118,12 @@ Règle inscrite dans le skill (v6, avec marque `CORTEX`/`BUSINESS` et accent `#9
 - **Son** : voix Tristan obligatoire + SFX, **AUCUNE musique** (`sound:{music:false,sfx:true}`), CTA finale avec nom/site/Instagram de la fiche marque — cohérent avec `motion-reels-epure` v8 et la règle v12.6.1.
 - Répartition : `motion-reels-epure` (v8) reste la spec de référence quand l'utilisateur fournit le sujet/cadrage ; `pub-video-autonome` prend le relais quand il veut une pub entièrement inventée ; `cortex-advertising-intelligence` reste mobilisé en amont pour le périmètre (formations uniquement) et la bibliothèque créative.
 
+## v12.11 — lecteur motion-studio-2.html mis à jour (version utilisateur 2026-12-12)
+
+- **Remplacement du lecteur** `motion-studio-2.html` par la dernière version fournie par l'utilisateur (1 465 Ko, ex-`index 2.html` de son projet build/) : ajout du moteur de couches 3D (`layer()`, `getTransform`), texte en volume (`FX.slab`), icônes dessinées sur pool de canvas hors écran, renfort voix/SFX.
+- **Compatibilité vérifiée** : les 70 scripts de `scripts-v2/` restent **VALIDE** au validateur (icônes et types de scènes identiques, `const PH={` et `PH_ALIAS` inchangés) et passent tous le **rendu de contrôle headless** (test_lecteur_v2.js, stub enrichi : dégradés + `getTransform`).
+- `PROMPT-v4-400-icones-40-visuels.md` archivé ici : cahier des charges de la prochaine évolution du lecteur (400 icônes colorées, 40+ visuels, skill Mistral, caméra) — pas encore appliqué.
+
 ## v12.4 — rendu final des 9 pubs corrigées (voie Python)
 
 - **Conversion v2 → moteur** : `quality-reports/motion-reels-epure/convertir_v2_moteur.py` traduit chaque JSON v2 (`scripts-v2/`) vers le vocabulaire du moteur Python (`scripts/pub-*.json`) : mapping des icônes Phosphor → noms v11 (`eye-slash`→`eyeoff`, `chart-line-up`→`trend`, `mouse-simple`→`mouse`, `rocket-launch`→`rocket`…), `flow`→`timeline`, `icons`→`notif`, suppression des champs `energy`/`sound`/`transition` (gérés par le pipeline). Les narrations corrigées en v12.1–v12.3 sont conservées à l'identique.

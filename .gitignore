@@ -2,3 +2,6 @@
 # Système qualité : liens binaires générés localement
 .iris-bin/
 __pycache__/
+node_modules/
+package-lock.json
+package.json
