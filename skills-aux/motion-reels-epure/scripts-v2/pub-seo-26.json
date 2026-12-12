@@ -159,9 +159,14 @@
      "size": "M"
     },
     {
-     "t": "SEO.",
-     "size": "XL",
-     "hl": true
+     "t": "Référencer son site",
+     "size": "S",
+     "hl": "site"
+    },
+    {
+     "t": "sur Google de A à Z.",
+     "size": "S",
+     "hl": "Google"
     }
    ],
    "visual": {

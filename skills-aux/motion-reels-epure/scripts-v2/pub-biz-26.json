@@ -59,7 +59,7 @@
      "Un calendrier vide"
     ]
    },
-   "voix": "Plus d'idées, des brouillons inachevés, un calendrier vide."
+   "voix": "Tu n'as plus d'idées, tes brouillons restent inachevés, ton calendrier est vide."
   },
   {
    "type": "compose",
@@ -165,9 +165,14 @@
      "size": "M"
     },
     {
-     "t": "Business.",
-     "size": "XL",
-     "hl": true
+     "t": "Développer son business",
+     "size": "S",
+     "hl": "business"
+    },
+    {
+     "t": "sans publicité.",
+     "size": "S",
+     "hl": "publicité"
     }
    ],
    "visual": {

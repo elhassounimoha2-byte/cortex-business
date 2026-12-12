@@ -160,7 +160,7 @@
      5
     ]
    },
-   "voix": "Et ta régularité tient, enfin."
+   "voix": "Et ta courbe de régularité finit par monter."
   },
   {
    "type": "compose",
@@ -174,9 +174,14 @@
      "size": "M"
     },
     {
-     "t": "Business.",
-     "size": "XL",
-     "hl": true
+     "t": "Développer son business",
+     "size": "S",
+     "hl": "business"
+    },
+    {
+     "t": "sans publicité.",
+     "size": "S",
+     "hl": "publicité"
     }
    ],
    "visual": {

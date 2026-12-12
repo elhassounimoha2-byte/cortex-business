@@ -157,7 +157,7 @@
      }
     ]
    },
-   "voix": "Caméra, montage, efficacité : tu choisis tes outils une fois."
+   "voix": "Caméra, montage, efficacité : tu choisis tes bons outils une fois pour toutes."
   },
   {
    "type": "compose",
@@ -171,9 +171,14 @@
      "size": "M"
     },
     {
-     "t": "Business.",
-     "size": "XL",
-     "hl": true
+     "t": "Développer son business",
+     "size": "S",
+     "hl": "business"
+    },
+    {
+     "t": "sans publicité.",
+     "size": "S",
+     "hl": "publicité"
     }
    ],
    "visual": {

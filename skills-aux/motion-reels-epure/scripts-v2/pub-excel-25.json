@@ -98,7 +98,7 @@
      }
     ]
    },
-   "voix": "Copier, coller, chronométrer : tout se fait au clavier."
+   "voix": "Copier, gagner du temps, aller plus vite : tout passe par le clavier."
   },
   {
    "type": "compose",
@@ -121,7 +121,7 @@
     "value": 80,
     "label": "Moins de clics, plus d'allure"
    },
-   "voix": "L'aiguille monte : ta vitesse grimpe tout de suite."
+   "voix": "L'indicateur monte : tu deviens bien plus rapide."
   },
   {
    "type": "compose",
@@ -163,9 +163,9 @@
      "size": "M"
     },
     {
-     "t": "Excel.",
-     "size": "XL",
-     "hl": true
+     "t": "Apprendre à utiliser Excel.",
+     "size": "S",
+     "hl": "Excel"
     }
    ],
    "visual": {

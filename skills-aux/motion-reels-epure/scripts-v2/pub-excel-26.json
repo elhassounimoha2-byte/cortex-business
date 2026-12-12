@@ -171,9 +171,9 @@
      "size": "M"
     },
     {
-     "t": "Excel.",
-     "size": "XL",
-     "hl": true
+     "t": "Apprendre à utiliser Excel.",
+     "size": "S",
+     "hl": "Excel"
     }
    ],
    "visual": {

@@ -147,7 +147,7 @@
     "label": "jours d'application",
     "icon": "flag"
    },
-   "voix": "Trente jours pour appliquer, sans te disperser."
+   "voix": "Trente jours pour passer à l'action, sans te disperser."
   },
   {
    "type": "compose",
@@ -161,9 +161,14 @@
      "size": "M"
     },
     {
-     "t": "Business.",
-     "size": "XL",
-     "hl": true
+     "t": "Développer son business",
+     "size": "S",
+     "hl": "business"
+    },
+    {
+     "t": "sans publicité.",
+     "size": "S",
+     "hl": "publicité"
     }
    ],
    "visual": {
