@@ -42,7 +42,7 @@
    "layout": "top",
    "texts": [
     {
-     "t": "trois comptes,",
+     "t": "tu ouvres trois comptes,",
      "size": "M"
     },
     {
@@ -59,7 +59,7 @@
      "Une audience dispersée"
     ]
    },
-   "voix": "Trois comptes, des posts au hasard, une audience dispersée."
+   "voix": "Tu multiplies les comptes, et ton audience se disperse."
   },
   {
    "type": "compose",
@@ -97,13 +97,13 @@
    "layout": "top",
    "texts": [
     {
-     "t": "une méthode simple,",
+     "t": "tu appliques une méthode",
      "size": "M"
     },
     {
-     "t": "et répétable.",
+     "t": "qui marche.",
      "size": "L",
-     "hl": "répétable"
+     "hl": "marche"
     }
    ],
    "visual": {
@@ -131,11 +131,11 @@
    "layout": "top",
    "texts": [
     {
-     "t": "trente jours",
+     "t": "tu passes à l'action,",
      "size": "M"
     },
     {
-     "t": "pour agir.",
+     "t": "30 jours.",
      "size": "XL",
      "hl": true
     }

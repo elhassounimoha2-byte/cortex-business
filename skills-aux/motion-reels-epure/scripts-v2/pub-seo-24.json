@@ -101,11 +101,11 @@
    "layout": "top",
    "texts": [
     {
-     "t": "trente mots-clés,",
+     "t": "tu cibles 30 mots-clés,",
      "size": "M"
     },
     {
-     "t": "ciblés.",
+     "t": "un par un.",
      "size": "XL",
      "hl": true
     }
@@ -117,7 +117,7 @@
     "label": "mots-clés ciblés",
     "icon": "target"
    },
-   "voix": "Trente mots-clés, chacun relié à une page de ton site."
+   "voix": "Tu choisis trente mots-clés, chacun relié à une page."
   },
   {
    "type": "compose",

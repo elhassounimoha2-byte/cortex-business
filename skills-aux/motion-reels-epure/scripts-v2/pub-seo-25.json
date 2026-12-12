@@ -42,11 +42,11 @@
    "layout": "top",
    "texts": [
     {
-     "t": "ta page,",
+     "t": "ta page charge",
      "size": "M"
     },
     {
-     "t": "trop lente.",
+     "t": "lentement.",
      "size": "XL",
      "hl": true
     }
@@ -65,7 +65,7 @@
    "layout": "top",
    "texts": [
     {
-     "t": "les défauts",
+     "t": "tu corriges les défauts",
      "size": "M"
     },
     {
@@ -82,7 +82,7 @@
      "Des images trop lourdes"
     ]
    },
-   "voix": "Des titres flous, des pages lentes, des images trop lourdes."
+   "voix": "Tes titres restent flous, tes images restent lourdes."
   },
   {
    "type": "compose",
@@ -90,13 +90,13 @@
    "layout": "top",
    "texts": [
     {
-     "t": "le même site,",
+     "t": "le même site",
      "size": "M"
     },
     {
-     "t": "tout en vitesse.",
+     "t": "devient rapide.",
      "size": "L",
-     "hl": "vitesse"
+     "hl": "rapide"
     }
    ],
    "visual": {
@@ -120,11 +120,11 @@
    "layout": "top",
    "texts": [
     {
-     "t": "trois points,",
+     "t": "l'audit vérifie",
      "size": "M"
     },
     {
-     "t": "un audit.",
+     "t": "3 points.",
      "size": "XL",
      "hl": true
     }

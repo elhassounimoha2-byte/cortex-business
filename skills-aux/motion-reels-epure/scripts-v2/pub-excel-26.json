@@ -42,13 +42,13 @@
    "layout": "top",
    "texts": [
     {
-     "t": "quatre vrais projets,",
+     "t": "tu crées 4 projets,",
      "size": "M"
     },
     {
-     "t": "faits par toi.",
+     "t": "pas en théorie.",
      "size": "L",
-     "hl": "toi"
+     "hl": "théorie"
     }
    ],
    "visual": {
@@ -103,7 +103,7 @@
    "layout": "top",
    "texts": [
     {
-     "t": "des bonus,",
+     "t": "tu reçois des bonus,",
      "size": "M"
     },
     {
@@ -129,7 +129,7 @@
      }
     ]
    },
-   "voix": "Des aide-mémoires, des raccourcis, et un plan de trente jours."
+   "voix": "Tu reçois des aide-mémoires, des raccourcis et un plan."
   },
   {
    "type": "compose",
@@ -137,7 +137,7 @@
    "layout": "top",
    "texts": [
     {
-     "t": "en trente jours,",
+     "t": "tu deviens",
      "size": "M"
     },
     {

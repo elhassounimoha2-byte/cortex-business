@@ -106,7 +106,7 @@
    "layout": "top",
    "texts": [
     {
-     "t": "des prompts",
+     "t": "tu reçois des prompts",
      "size": "M"
     },
     {
@@ -132,7 +132,7 @@
      }
     ]
    },
-   "voix": "Des prompts prêts pour les idées, les scripts et l'analyse."
+   "voix": "Tu reçois des prompts prêts pour les idées et les scripts."
   },
   {
    "type": "compose",

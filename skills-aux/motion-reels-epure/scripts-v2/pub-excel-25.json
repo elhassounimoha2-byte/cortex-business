@@ -64,7 +64,7 @@
      "sub": "deux touches"
     }
    },
-   "voix": "À gauche, la souris. À droite, le clavier : bien plus rapide."
+   "voix": "À gauche, la souris. À droite, le clavier va bien plus vite."
   },
   {
    "type": "compose",
@@ -72,7 +72,7 @@
    "layout": "top",
    "texts": [
     {
-     "t": "deux touches,",
+     "t": "deux touches suffisent,",
      "size": "M"
     },
     {

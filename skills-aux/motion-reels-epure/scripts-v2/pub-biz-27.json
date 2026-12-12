@@ -42,7 +42,7 @@
    "layout": "top",
    "texts": [
     {
-     "t": "trois erreurs",
+     "t": "tu fais trois erreurs",
      "size": "M"
     },
     {
@@ -59,7 +59,7 @@
      "Un son qui grésille"
     ]
    },
-   "voix": "Un cadrage qui tremble, une lumière plate, un son fatigué."
+   "voix": "Ton cadrage tremble, ta lumière est plate, ton son fatigue."
   },
   {
    "type": "compose",
@@ -97,7 +97,7 @@
    "layout": "top",
    "texts": [
     {
-     "t": "trois étapes,",
+     "t": "tu suis trois étapes,",
      "size": "M"
     },
     {
@@ -131,13 +131,13 @@
    "layout": "top",
    "texts": [
     {
-     "t": "les bons outils,",
+     "t": "tu choisis tes outils,",
      "size": "M"
     },
     {
-     "t": "bien choisis.",
+     "t": "une bonne fois.",
      "size": "L",
-     "hl": "choisis"
+     "hl": "bonne"
     }
    ],
    "visual": {

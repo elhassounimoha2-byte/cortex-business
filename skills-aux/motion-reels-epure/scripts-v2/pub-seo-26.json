@@ -42,7 +42,7 @@
    "layout": "top",
    "texts": [
     {
-     "t": "ton plan d'action",
+     "t": "ton plan dure",
      "size": "M"
     },
     {
@@ -58,7 +58,7 @@
     "label": "jours de plan d'action",
     "icon": "flag"
    },
-   "voix": "Quatre-vingt-dix jours, étape par étape."
+   "voix": "Ton plan se déroule sur quatre-vingt-dix jours, étape par étape."
   },
   {
    "type": "compose",
@@ -66,7 +66,7 @@
    "layout": "top",
    "texts": [
     {
-     "t": "la méthode,",
+     "t": "la méthode est",
      "size": "M"
     },
     {
@@ -83,7 +83,7 @@
      "Un plan écrit et daté"
     ]
    },
-   "voix": "La Search Console validée, les rapports lus, un plan écrit."
+   "voix": "Tu valides la Search Console, tu lis tes rapports, tu écris ton plan."
   },
   {
    "type": "compose",
@@ -95,9 +95,9 @@
      "size": "M"
     },
     {
-     "t": "un pas de plus.",
+     "t": "tu avances.",
      "size": "L",
-     "hl": "plus"
+     "hl": "avances"
     }
    ],
    "visual": {

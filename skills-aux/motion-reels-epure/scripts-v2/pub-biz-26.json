@@ -97,13 +97,13 @@
    "layout": "top",
    "texts": [
     {
-     "t": "de l'idée",
+     "t": "tu trouves l'idée,",
      "size": "M"
     },
     {
-     "t": "à la publication.",
+     "t": "tu publies.",
      "size": "L",
-     "hl": "publication"
+     "hl": "publies"
     }
    ],
    "visual": {
@@ -131,7 +131,7 @@
    "layout": "top",
    "texts": [
     {
-     "t": "un mois de contenus,",
+     "t": "tu prends un mois",
      "size": "M"
     },
     {
