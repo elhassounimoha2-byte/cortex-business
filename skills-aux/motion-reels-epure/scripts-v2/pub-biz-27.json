@@ -1,0 +1,198 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "camera": 0,
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "tes vidéos font",
+     "size": "M"
+    },
+    {
+     "t": "amateur.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "video-camera"
+   },
+   "voix": "Ton contenu est bon, mais l'image ne le montre pas."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "les fautes,",
+     "size": "M"
+    },
+    {
+     "t": "classiques.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Un cadrage tremblé",
+     "Une lumière plate",
+     "Un son qui grésille"
+    ]
+   },
+   "voix": "Un cadrage tremblé, une lumière plate, un son fatigué."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "la différence,",
+     "size": "M"
+    },
+    {
+     "t": "est là.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "compare",
+    "left": {
+     "icon": "x-circle",
+     "title": "Amateur",
+     "sub": "filmé au feeling"
+    },
+    "right": {
+     "icon": "check-circle",
+     "title": "Pro",
+     "sub": "avec méthode"
+    }
+   },
+   "voix": "Entre filmer au feeling et filmer avec méthode, tout change."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "chaque étape,",
+     "size": "M"
+    },
+    {
+     "t": "simplement.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "camera",
+      "label": "Filmer"
+     },
+     {
+      "icon": "scissors",
+      "label": "Monter"
+     },
+     {
+      "icon": "paper-plane-tilt",
+      "label": "Publier"
+     }
+    ]
+   },
+   "voix": "Filmer, monter, publier : des étapes que tu maîtrises."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "tes outils,",
+     "size": "M"
+    },
+    {
+     "t": "en main.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icons",
+    "items": [
+     {
+      "icon": "video-camera",
+      "label": "Caméra"
+     },
+     {
+      "icon": "magic-wand",
+      "label": "Montage"
+     },
+     {
+      "icon": "clock",
+      "label": "Efficace"
+     }
+    ]
+   },
+   "voix": "Les bons outils, choisis une fois pour toutes."
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "pulse": true,
+   "layout": "bottom",
+   "rings": true,
+   "texts": [
+    {
+     "t": "prêt à",
+     "size": "M"
+    },
+    {
+     "t": "briller ?",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "star"
+   },
+   "voix": "Alors, prêt à montrer ton vrai niveau ?"
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

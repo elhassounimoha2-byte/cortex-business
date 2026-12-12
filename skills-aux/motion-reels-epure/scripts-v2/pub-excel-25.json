@@ -1,0 +1,190 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "camera": 0,
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "des dizaines de clics,",
+     "size": "M"
+    },
+    {
+     "t": "pour rien ?",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "mouse"
+   },
+   "voix": "Ta main court sur la souris, et le temps file."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "un raccourci,",
+     "size": "M"
+    },
+    {
+     "t": "c'est fait.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "compare",
+    "left": {
+     "icon": "mouse",
+     "title": "Souris",
+     "sub": "clic par clic"
+    },
+    "right": {
+     "icon": "keyboard",
+     "title": "Clavier",
+     "sub": "deux touches"
+    }
+   },
+   "voix": "Les pros ne cliquent presque plus, ils tapent."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "tes gestes,",
+     "size": "M"
+    },
+    {
+     "t": "en mémoire.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icons",
+    "items": [
+     {
+      "icon": "keyboard",
+      "label": "Ctrl+Z"
+     },
+     {
+      "icon": "timer",
+      "label": "Chrono"
+     },
+     {
+      "icon": "lightning",
+      "label": "Vitesse"
+     }
+    ]
+   },
+   "voix": "Quelques raccourcis, et tout devient plus fluide."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "moins de clics,",
+     "size": "M"
+    },
+    {
+     "t": "plus de résultat.",
+     "size": "L",
+     "hl": "résultat"
+    }
+   ],
+   "visual": {
+    "kind": "gauge",
+    "title": "Ta vitesse",
+    "value": 80,
+    "label": "Moins de clics, plus d'allure"
+   },
+   "voix": "Moins de gestes, plus de résultat, à chaque fichier."
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "chaque fichier,",
+     "size": "M"
+    },
+    {
+     "t": "plus vite.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "line",
+    "title": "Ta vitesse",
+    "data": [
+     1,
+     2,
+     4,
+     6,
+     9
+    ]
+   },
+   "voix": "Et ce gain se répète, sur chaque fichier, chaque jour."
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "pulse": true,
+   "layout": "bottom",
+   "rings": true,
+   "texts": [
+    {
+     "t": "prêt à",
+     "size": "M"
+    },
+    {
+     "t": "gagner ?",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "lightning"
+   },
+   "voix": "Alors, prêt à gagner du temps dès demain ?"
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

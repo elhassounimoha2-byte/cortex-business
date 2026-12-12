@@ -1,0 +1,196 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "camera": 0,
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "mille lignes,",
+     "size": "M"
+    },
+    {
+     "t": "et le sens ?",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "table"
+   },
+   "voix": "Tes données dorment dans un fichier, sans jamais te répondre."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "des données,",
+     "size": "M"
+    },
+    {
+     "t": "pas de sens.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Des centaines de lignes",
+     "Des colonnes qui se répètent",
+     "Aucune vue d'ensemble"
+    ]
+   },
+   "voix": "Tu as toutes les données, mais aucune vue d'ensemble."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "croise,",
+     "size": "M"
+    },
+    {
+     "t": "et ça parle.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "table",
+      "label": "Croiser"
+     },
+     {
+      "icon": "funnel",
+      "label": "Résumer"
+     },
+     {
+      "icon": "chart-pie",
+      "label": "Décider"
+     }
+    ]
+   },
+   "voix": "Croise tes colonnes, et les réponses apparaissent."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "la répartition,",
+     "size": "M"
+    },
+    {
+     "t": "en un regard.",
+     "size": "L",
+     "hl": "regard"
+    }
+   ],
+   "visual": {
+    "kind": "pie",
+    "slices": [
+     {
+      "label": "Ventes",
+      "value": 45
+     },
+     {
+      "label": "Stock",
+      "value": 30
+     },
+     {
+      "label": "Divers",
+      "value": 25
+     }
+    ]
+   },
+   "voix": "Un tableau croisé résume tout, en un seul écran."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "de la donnée,",
+     "size": "M"
+    },
+    {
+     "t": "la décision.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "title": "Ta lecture",
+    "data": [
+     1,
+     2,
+     4,
+     7,
+     11
+    ]
+   },
+   "voix": "Et tu décides avec des preuves, plus avec des impressions."
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "pulse": true,
+   "layout": "bottom",
+   "rings": true,
+   "texts": [
+    {
+     "t": "prêt à",
+     "size": "M"
+    },
+    {
+     "t": "croiser ?",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "chart-pie"
+   },
+   "voix": "Alors, prêt à croiser tes premières données ?"
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

@@ -731,6 +731,72 @@
    "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-biz-25.json",
    "statut": "accepté",
    "raison": "Angle 5 (limites méthode actuelle) relié au module réel Choisir ses plateformes"
+  },
+  {
+   "date": "2026-12-12",
+   "formation": "Apprendre à utiliser Excel",
+   "segment": "analyste noyé dans les lignes",
+   "angle": "démonstration : tableaux croisés dynamiques",
+   "accroche": "Mille lignes, et le sens ?",
+   "resume_scenario": "Mille lignes sans réponse ; flow croiser-résumer-décider ; pie répartition ; de la donnée à la décision.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-excel-24.json",
+   "statut": "accepté",
+   "raison": "Angle relié au contenu réel de la formation, non recyclé (72 vérifiées)"
+  },
+  {
+   "date": "2026-12-12",
+   "formation": "Apprendre à utiliser Excel",
+   "segment": "manipulateur à la souris",
+   "angle": "erreur fréquente : trop de clics",
+   "accroche": "Des dizaines de clics, pour rien ?",
+   "resume_scenario": "Souris vs clavier ; raccourcis ; gauge vitesse ; gain répété sur chaque fichier.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-excel-25.json",
+   "statut": "accepté",
+   "raison": "Angle relié au contenu réel de la formation, non recyclé (72 vérifiées)"
+  },
+  {
+   "date": "2026-12-12",
+   "formation": "Apprendre à utiliser Excel",
+   "segment": "débutant théorique",
+   "angle": "valeur pratique : apprendre en faisant",
+   "accroche": "Tu apprends, en faisant.",
+   "resume_scenario": "4 projets réels (budget, stock, ventes, contacts) ; tu fais, on corrige ; bonus ; de zéro à autonome.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-excel-26.json",
+   "statut": "accepté",
+   "raison": "Angle relié au contenu réel de la formation, non recyclé (72 vérifiées)"
+  },
+  {
+   "date": "2026-12-12",
+   "formation": "Développer son business sans publicité",
+   "segment": "créateur en panne d'idées",
+   "angle": "problème : page blanche",
+   "accroche": "La page, encore vide ?",
+   "resume_scenario": "Blocage classique ; compare Page/Méthode ; flow idée-script-publication ; un mois de contenus.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-biz-26.json",
+   "statut": "accepté",
+   "raison": "Angle relié au contenu réel de la formation, non recyclé (72 vérifiées)"
+  },
+  {
+   "date": "2026-12-12",
+   "formation": "Développer son business sans publicité",
+   "segment": "entrepreneur au contenu amateur",
+   "angle": "erreur fréquente : vidéos non professionnelles",
+   "accroche": "Tes vidéos font amateur.",
+   "resume_scenario": "Fautes classiques ; compare Amateur/Pro ; flow filmer-monter-publier ; bons outils.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-biz-27.json",
+   "statut": "accepté",
+   "raison": "Angle relié au contenu réel de la formation, non recyclé (72 vérifiées)"
+  },
+  {
+   "date": "2026-12-12",
+   "formation": "Développer son business sans publicité",
+   "segment": "créateur épuisé seul",
+   "angle": "idée reçue : l'IA remplace",
+   "accroche": "Et si l'IA t'aidait ?",
+   "resume_scenario": "Pas une baguette, une méthode ; proscons honnête ; flow demander-ajuster-publier ; prompts prêts ; rythme tient.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-biz-28.json",
+   "statut": "accepté",
+   "raison": "Angle relié au contenu réel de la formation, non recyclé (72 vérifiées)"
   }
  ],
  "generated": "2026-12-10",

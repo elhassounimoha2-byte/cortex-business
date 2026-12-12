@@ -1,0 +1,201 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "camera": 0,
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "et si l'IA",
+     "size": "M"
+    },
+    {
+     "t": "t'aidait ?",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "robot"
+   },
+   "voix": "Créer du contenu chaque semaine, c'est épuisant, seul."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "pas une baguette,",
+     "size": "M"
+    },
+    {
+     "t": "une méthode.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "proscons",
+    "pros": [
+     "Des idées à la demande",
+     "Des scripts structurés",
+     "Un premier jet rapide"
+    ],
+    "cons": [
+     "À guider",
+     "À vérifier",
+     "À personnaliser"
+    ]
+   },
+   "voix": "L'IA ne remplace pas ton regard, elle accélère ta production."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "tu demandes,",
+     "size": "M"
+    },
+    {
+     "t": "tu ajustes.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "chat-circle-text",
+      "label": "Tu demandes"
+     },
+     {
+      "icon": "pencil-simple",
+      "label": "Tu ajustes"
+     },
+     {
+      "icon": "paper-plane-tilt",
+      "label": "Tu publies"
+     }
+    ]
+   },
+   "voix": "Tu demandes, tu ajustes, tu publies : le rythme tient."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "des prompts,",
+     "size": "M"
+    },
+    {
+     "t": "prêts.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icons",
+    "items": [
+     {
+      "icon": "lightbulb",
+      "label": "Idées"
+     },
+     {
+      "icon": "pencil-simple",
+      "label": "Scripts"
+     },
+     {
+      "icon": "chart-line-up",
+      "label": "Analyse"
+     }
+    ]
+   },
+   "voix": "Une bibliothèque de prompts couvre chaque étape du travail."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "ton rythme,",
+     "size": "M"
+    },
+    {
+     "t": "tient.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "title": "Ta régularité",
+    "data": [
+     1,
+     2,
+     2,
+     3,
+     5
+    ]
+   },
+   "voix": "Résultat : tu publies régulièrement, sans y passer tes soirées."
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "pulse": true,
+   "layout": "bottom",
+   "rings": true,
+   "texts": [
+    {
+     "t": "prêt à",
+     "size": "M"
+    },
+    {
+     "t": "tester ?",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "robot"
+   },
+   "voix": "Alors, prêt à essayer avec tes premiers prompts ?"
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "camera": 0,
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "tu apprends,",
+     "size": "M"
+    },
+    {
+     "t": "en faisant.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "medal"
+   },
+   "voix": "Finir la théorie sans jamais pratiquer, ça ne marche pas."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "quatre projets,",
+     "size": "M"
+    },
+    {
+     "t": "de vrais cas.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "checklist",
+    "title": "Au programme",
+    "items": [
+     "Un budget mensuel",
+     "Une gestion de stock",
+     "Un suivi des ventes",
+     "Une base de contacts"
+    ]
+   },
+   "voix": "Quatre projets réels : un budget, un stock, des ventes, des contacts."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "tu pratiques,",
+     "size": "M"
+    },
+    {
+     "t": "ça rentre.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "pencil-simple",
+      "label": "Tu fais"
+     },
+     {
+      "icon": "check-circle",
+      "label": "On corrige"
+     },
+     {
+      "icon": "trend-up",
+      "label": "Tu progresses"
+     }
+    ]
+   },
+   "voix": "Tu pratiques, on corrige, et ça rentre vraiment."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "des bonus,",
+     "size": "M"
+    },
+    {
+     "t": "utiles.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icons",
+    "items": [
+     {
+      "icon": "book-open",
+      "label": "Aide-mémo"
+     },
+     {
+      "icon": "keyboard",
+      "label": "Raccourcis"
+     },
+     {
+      "icon": "calendar-check",
+      "label": "Plan 30 j"
+     }
+    ]
+   },
+   "voix": "Aide-mémoire, raccourcis, glossaire : tout reste à portée de main."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "de zéro à",
+     "size": "M"
+    },
+    {
+     "t": "autonome.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "title": "Ta progression",
+    "data": [
+     1,
+     2,
+     3,
+     5,
+     8
+    ]
+   },
+   "voix": "En trente jours, tu passes de zéro à autonome."
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "pulse": true,
+   "layout": "bottom",
+   "rings": true,
+   "texts": [
+    {
+     "t": "ton fichier,",
+     "size": "M"
+    },
+    {
+     "t": "t'attend.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "medal"
+   },
+   "voix": "Ton premier projet t'attend dès le premier chapitre."
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

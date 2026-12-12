@@ -1,0 +1,192 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "camera": 0,
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "la page,",
+     "size": "M"
+    },
+    {
+     "t": "encore vide ?",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "notebook"
+   },
+   "voix": "Il est dix-huit heures, et tu ne sais toujours pas quoi publier."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "le blocage,",
+     "size": "M"
+    },
+    {
+     "t": "classique.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Plus d'idées de posts",
+     "Des posts écrits à moitié",
+     "Un calendrier vide"
+    ]
+   },
+   "voix": "Plus d'idées, des brouillons inachevés, un calendrier vide."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "une méthode,",
+     "size": "M"
+    },
+    {
+     "t": "existe.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "compare",
+    "left": {
+     "icon": "x-circle",
+     "title": "Page",
+     "sub": "blanche et vide"
+    },
+    "right": {
+     "icon": "check-circle",
+     "title": "Méthode",
+     "sub": "des idées prêtes"
+    }
+   },
+   "voix": "Des scripts structurés, écrits à partir d'une méthode simple."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "de l'idée,",
+     "size": "M"
+    },
+    {
+     "t": "au post.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "lightbulb",
+      "label": "L'idée"
+     },
+     {
+      "icon": "pencil-simple",
+      "label": "Le script"
+     },
+     {
+      "icon": "paper-plane-tilt",
+      "label": "La publication"
+     }
+    ]
+   },
+   "voix": "Trouver l'idée, écrire le script, publier : chaque semaine."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "un mois,",
+     "size": "M"
+    },
+    {
+     "t": "de contenus.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "title": "Ton rythme",
+    "data": [
+     1,
+     2,
+     3,
+     5,
+     8
+    ]
+   },
+   "voix": "Un calendrier plein, rempli une bonne fois pour toutes."
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "pulse": true,
+   "layout": "bottom",
+   "rings": true,
+   "texts": [
+    {
+     "t": "prêt à",
+     "size": "M"
+    },
+    {
+     "t": "publier ?",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "notebook"
+   },
+   "voix": "Alors, prêt à ne plus jamais sécher ?"
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}
