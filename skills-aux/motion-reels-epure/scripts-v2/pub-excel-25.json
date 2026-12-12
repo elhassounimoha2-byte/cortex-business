@@ -34,7 +34,7 @@
     "kind": "icon",
     "name": "mouse"
    },
-   "voix": "Ta main court sur la souris, et le temps file."
+   "voix": "Tu passes ta journée à cliquer, et le temps file."
   },
   {
    "type": "compose",
@@ -64,7 +64,7 @@
      "sub": "deux touches"
     }
    },
-   "voix": "Les pros ne cliquent presque plus : ils tapent."
+   "voix": "À gauche, tu cliques ; à droite, tu tapes, et c'est réglé."
   },
   {
    "type": "compose",
@@ -98,7 +98,7 @@
      }
     ]
    },
-   "voix": "Quelques raccourcis, et tout devient plus fluide."
+   "voix": "Copier, chronométrer, avancer : tout passe par le clavier."
   },
   {
    "type": "compose",
@@ -121,7 +121,7 @@
     "value": 80,
     "label": "Moins de clics, plus d'allure"
    },
-   "voix": "Moins de gestes, plus de résultat, fichier après fichier."
+   "voix": "Et ton aiguille de vitesse grimpe aussitôt."
   },
   {
    "type": "compose",
@@ -149,7 +149,7 @@
      9
     ]
    },
-   "voix": "Et ce gain revient chaque fois que tu ouvres un fichier."
+   "voix": "Et la courbe continue de monter, fichier après fichier."
   },
   {
    "type": "compose",

@@ -34,7 +34,7 @@
     "kind": "icon",
     "name": "robot"
    },
-   "voix": "Créer du contenu chaque semaine, c'est épuisant, seul."
+   "voix": "Créer du contenu chaque semaine, tout seul, c'est épuisant."
   },
   {
    "type": "compose",
@@ -64,7 +64,7 @@
      "À personnaliser"
     ]
    },
-   "voix": "L'IA ne remplace pas ton regard, elle accélère ta production."
+   "voix": "Des points forts, des limites : regardons les deux faces."
   },
   {
    "type": "compose",
@@ -98,7 +98,7 @@
      }
     ]
    },
-   "voix": "Tu demandes, tu ajustes, tu publies : le rythme tient."
+   "voix": "Tu demandes, tu ajustes, tu publies : la boucle est tenue."
   },
   {
    "type": "compose",
@@ -132,7 +132,7 @@
      }
     ]
    },
-   "voix": "Une bibliothèque de prompts couvre chaque étape du travail."
+   "voix": "Des prompts prêts pour les idées, les scripts, l'analyse."
   },
   {
    "type": "compose",
@@ -160,7 +160,7 @@
      5
     ]
    },
-   "voix": "Résultat : tu publies chaque semaine, sans y passer tes soirées."
+   "voix": "Et ta régularité finit par tenir toute seule."
   },
   {
    "type": "compose",

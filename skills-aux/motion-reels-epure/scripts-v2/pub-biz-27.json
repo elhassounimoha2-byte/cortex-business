@@ -34,7 +34,7 @@
     "kind": "icon",
     "name": "video-camera"
    },
-   "voix": "Ton contenu est bon, mais l'image ne le montre pas."
+   "voix": "Tu publies du bon contenu, mais l'image ne le montre pas."
   },
   {
    "type": "compose",
@@ -59,7 +59,7 @@
      "Un son qui grésille"
     ]
    },
-   "voix": "Un cadrage tremblé, une lumière plate, un son fatigué."
+   "voix": "Un cadrage qui tremble, une lumière plate, un son fatigué."
   },
   {
    "type": "compose",
@@ -89,7 +89,7 @@
      "sub": "avec méthode"
     }
    },
-   "voix": "Filmer avec une méthode, c'est le jour et la nuit."
+   "voix": "Au feeling, ça reste amateur ; avec une méthode, ça devient pro."
   },
   {
    "type": "compose",
@@ -123,7 +123,7 @@
      }
     ]
    },
-   "voix": "Filmer, monter, publier : trois étapes à maîtriser."
+   "voix": "Filmer, monter, publier : trois étapes, et rien de plus."
   },
   {
    "type": "compose",
@@ -157,7 +157,7 @@
      }
     ]
    },
-   "voix": "Les bons outils, choisis une fois pour toutes."
+   "voix": "Caméra, montage, efficacité : des outils choisis une fois pour toutes."
   },
   {
    "type": "compose",

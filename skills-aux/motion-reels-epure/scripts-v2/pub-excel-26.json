@@ -34,7 +34,7 @@
     "kind": "icon",
     "name": "medal"
    },
-   "voix": "Finir la théorie sans jamais pratiquer, ça ne marche pas."
+   "voix": "Lire des leçons sans jamais pratiquer, ça ne suffit jamais."
   },
   {
    "type": "compose",
@@ -61,7 +61,7 @@
      "Une base de contacts"
     ]
    },
-   "voix": "Quatre projets réels : un budget, un stock, des ventes, des contacts."
+   "voix": "Un budget, un stock, des ventes, des contacts : tu les construis toi-même."
   },
   {
    "type": "compose",
@@ -95,7 +95,7 @@
      }
     ]
    },
-   "voix": "Tu pratiques, on corrige, et ça rentre vraiment."
+   "voix": "Tu fais l'exercice, on le corrige, et tu progresses."
   },
   {
    "type": "compose",
@@ -129,7 +129,7 @@
      }
     ]
    },
-   "voix": "Aide-mémoire, raccourcis, glossaire : tout reste à portée de main."
+   "voix": "Aide-mémoire, raccourcis, plan de trente jours : tout te reste en main."
   },
   {
    "type": "compose",
@@ -157,7 +157,7 @@
      8
     ]
    },
-   "voix": "En un mois, tu passes de zéro à autonome sur Excel."
+   "voix": "Et ta progression monte, jusqu'à l'autonomie complète."
   },
   {
    "type": "compose",

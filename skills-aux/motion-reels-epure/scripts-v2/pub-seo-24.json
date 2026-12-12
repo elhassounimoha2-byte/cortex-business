@@ -59,7 +59,7 @@
      "La page 1 t'échappe"
     ]
    },
-   "voix": "Pendant ce temps, tes clients achètent chez tes concurrents."
+   "voix": "Tes clients cherchent, trouvent tes concurrents, et passent leur chemin."
   },
   {
    "type": "compose",
@@ -93,7 +93,7 @@
      }
     ]
    },
-   "voix": "Ils tapent, Google compare, et ton site doit en sortir."
+   "voix": "Ils cherchent, Google compare, et cette fois, c'est ton site qui sort."
   },
   {
    "type": "compose",
@@ -117,7 +117,7 @@
     "label": "mots-clés ciblés",
     "icon": "target"
    },
-   "voix": "Trente mots-clés précis, reliés à tes pages."
+   "voix": "Trente mots-clés précis, chacun relié à une page de ton site."
   },
   {
    "type": "compose",
@@ -145,7 +145,7 @@
      11
     ]
    },
-   "voix": "Et ta visibilité monte, semaine après semaine."
+   "voix": "Et ta visibilité grimpe, semaine après semaine."
   },
   {
    "type": "compose",
@@ -168,7 +168,7 @@
     "kind": "icon",
     "name": "rocket-launch"
    },
-   "voix": "Alors, on fait remonter ton site ?"
+   "voix": "Alors, on fait décoller ton site ?"
   },
   {
    "type": "cta",

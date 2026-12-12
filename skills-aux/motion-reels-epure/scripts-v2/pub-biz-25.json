@@ -34,7 +34,7 @@
     "kind": "icon",
     "name": "compass"
    },
-   "voix": "Tu publies partout, et pourtant personne ne te trouve."
+   "voix": "Tu publies sur cinq réseaux, et personne ne te suit."
   },
   {
    "type": "compose",
@@ -59,7 +59,7 @@
      "Une audience dispersée"
     ]
    },
-   "voix": "Trois comptes, des posts au hasard, zéro ligne directe."
+   "voix": "Trois comptes ouverts, des posts au hasard, aucune ligne directe."
   },
   {
    "type": "compose",
@@ -89,7 +89,7 @@
      "sub": "choisi, net"
     }
    },
-   "voix": "Un seul canal bien choisi finit par tout changer."
+   "voix": "Partout, tu te dilues ; sur un seul canal, tu deviens net."
   },
   {
    "type": "compose",
@@ -123,7 +123,7 @@
      }
     ]
    },
-   "voix": "Choisis, crée, publie : un plan simple, répétable."
+   "voix": "Choisir, créer, publier : une méthode simple, répétable."
   },
   {
    "type": "compose",
@@ -147,7 +147,7 @@
     "label": "jours d'application",
     "icon": "flag"
    },
-   "voix": "Trente jours pour appliquer, pas à pas, sans te disperser."
+   "voix": "Trente jours pour passer à l'action, sans te disperser."
   },
   {
    "type": "compose",

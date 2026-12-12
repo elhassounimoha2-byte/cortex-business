@@ -34,7 +34,7 @@
     "kind": "icon",
     "name": "hourglass"
    },
-   "voix": "Ton site s'ouvre lentement, et les visiteurs partent."
+   "voix": "Ta page tourne, tourne, et tes visiteurs ferment l'onglet."
   },
   {
    "type": "compose",
@@ -57,7 +57,7 @@
     "value": 40,
     "label": "Vitesse mobile mesurée"
    },
-   "voix": "Un titre vague, une page lente, rien n'aide Google."
+   "voix": "Ton score de vitesse s'affiche, et il fait grise mine."
   },
   {
    "type": "compose",
@@ -82,7 +82,7 @@
      "Des images trop lourdes"
     ]
    },
-   "voix": "Des titres flous, des pages lentes, des images trop lourdes."
+   "voix": "Des titres flous, des pages qui rament, des images trop lourdes."
   },
   {
    "type": "compose",
@@ -112,7 +112,7 @@
      "sub": "chargement net"
     }
    },
-   "voix": "Corrigé et optimisé, le même site se charge en un éclair."
+   "voix": "Le même site, une fois corrigé : il s'ouvre en un éclair."
   },
   {
    "type": "compose",
@@ -146,7 +146,7 @@
      }
     ]
    },
-   "voix": "Mobile, vitesse, clarté : l'audit technique passe tout au crible."
+   "voix": "Mobile, vitesse, sécurité : l'audit vérifie tout, point par point."
   },
   {
    "type": "compose",

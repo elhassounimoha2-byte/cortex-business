@@ -34,7 +34,7 @@
     "kind": "icon",
     "name": "table"
    },
-   "voix": "Ton fichier contient tout, mais il ne te répond jamais."
+   "voix": "Des milliers de lignes dans ton fichier, et aucune ne te répond."
   },
   {
    "type": "compose",
@@ -59,7 +59,7 @@
      "Aucune vue d'ensemble"
     ]
    },
-   "voix": "Tu as toutes les données, mais aucune vue d'ensemble."
+   "voix": "Tu relis tout, tu recroises de tête, et rien ne devient plus clair."
   },
   {
    "type": "compose",
@@ -93,7 +93,7 @@
      }
     ]
    },
-   "voix": "Croise tes colonnes, et les bonnes réponses sortent."
+   "voix": "On croise les colonnes, on résume, et tu décides enfin."
   },
   {
    "type": "compose",
@@ -127,7 +127,7 @@
      }
     ]
    },
-   "voix": "Un tableau croisé résume tout, en un seul écran."
+   "voix": "D'un seul regard, tu vois ce qui pèse le plus lourd."
   },
   {
    "type": "compose",
@@ -155,7 +155,7 @@
      11
     ]
    },
-   "voix": "Finies les impressions : tu décides sur des preuves."
+   "voix": "Ta lecture devient nette, et tes décisions suivent la courbe."
   },
   {
    "type": "compose",
@@ -178,7 +178,7 @@
     "kind": "icon",
     "name": "chart-pie"
    },
-   "voix": "Alors, on croise tes premières données ?"
+   "voix": "Alors, prêt à croiser tes premières données ?"
   },
   {
    "type": "cta",

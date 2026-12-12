@@ -34,7 +34,7 @@
     "kind": "icon",
     "name": "calendar-check"
    },
-   "voix": "Un site bien référencé, ça se construit avec une méthode."
+   "voix": "Un site bien référencé, ça se construit avec un plan."
   },
   {
    "type": "compose",
@@ -58,7 +58,7 @@
     "label": "jours de plan d'action",
     "icon": "flag"
    },
-   "voix": "Quatre-vingt-dix jours pour installer ta visibilité, pas à pas."
+   "voix": "Quatre-vingt-dix jours, étape par étape, jusqu'au résultat."
   },
   {
    "type": "compose",
@@ -83,7 +83,7 @@
      "Un plan écrit et daté"
     ]
    },
-   "voix": "Search Console validée, rapports compris, plan d'action écrit."
+   "voix": "Search Console validée, rapports décodés, plan écrit et daté."
   },
   {
    "type": "compose",
@@ -117,7 +117,7 @@
      }
     ]
    },
-   "voix": "Tu comprends, tu optimises, tu mesures : chaque semaine."
+   "voix": "Chaque semaine, tu comprends, tu optimises, tu mesures."
   },
   {
    "type": "compose",
@@ -145,7 +145,7 @@
      3
     ]
    },
-   "voix": "Et ta position sur Google grimpe, semaine après semaine."
+   "voix": "Et ta place sur Google remonte, semaine après semaine."
   },
   {
    "type": "compose",
