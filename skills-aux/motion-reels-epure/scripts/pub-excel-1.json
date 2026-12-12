@@ -27,7 +27,8 @@
     "name": "hourglass"
    },
    "layout": "top",
-   "pulse": true
+   "pulse": true,
+   "voix": "Tu passes des heures sur Excel, pour un résultat moyen."
   },
   {
    "type": "compose",
@@ -52,7 +53,8 @@
      "Tout à refaire"
     ]
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "Un #REF! apparaît, et tout ton fichier casse."
   },
   {
    "type": "compose",
@@ -72,7 +74,8 @@
     "kind": "icon",
     "name": "mouse"
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "Excel, ça s'apprend vraiment par la pratique."
   },
   {
    "type": "compose",
@@ -95,7 +98,8 @@
     "label": "minutes par jour",
     "icon": "stopwatch"
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "Vingt minutes par jour, pas plus, promis."
   },
   {
    "type": "compose",
@@ -114,7 +118,8 @@
      "Recherches auto"
     ]
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "D'abord, tu poses des bases solides."
   },
   {
    "type": "compose",
@@ -136,7 +141,8 @@
     "rows": 3,
     "highlight": 4
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "Ensuite, les tableaux croisés et les graphiques."
   },
   {
    "type": "compose",
@@ -174,7 +180,8 @@
     ]
    },
    "layout": "top",
-   "pulse": true
+   "pulse": true,
+   "voix": "Et enfin, le tableau de bord complet, prêt à l'emploi."
   },
   {
    "type": "compose",
@@ -202,7 +209,8 @@
     "kind": "icon",
     "name": "medal"
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "La formation Maîtriser Excel de A à Z, vingt chapitres corrigés."
   },
   {
    "type": "cta",
@@ -213,7 +221,8 @@
    "url": "le-cortex-business.netlify.app",
    "socialLabel": "INSTAGRAM",
    "handle": "@le_cortex_business",
-   "badge": "IG"
+   "badge": "IG",
+   "voix": "Le lien est à l'écran."
   }
  ]
 }

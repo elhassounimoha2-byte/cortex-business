@@ -32,7 +32,8 @@
    },
    "layout": "bottom",
    "pulse": true,
-   "rings": true
+   "rings": true,
+   "voix": "Un client tape ton métier, suivi de près de chez moi."
   },
   {
    "type": "compose",
@@ -51,7 +52,8 @@
      "des horaires"
     ]
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "Et Google répond à sa place, sans toi."
   },
   {
    "type": "compose",
@@ -71,7 +73,8 @@
     "kind": "icon",
     "name": "cross"
    },
-   "layout": "bottom"
+   "layout": "bottom",
+   "voix": "Ton site, lui, est totalement absent des résultats."
   },
   {
    "type": "compose",
@@ -100,7 +103,8 @@
      "sub": "la vraie réponse"
     }
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "Pourtant, ton savoir-faire répond mieux que leurs pages."
   },
   {
    "type": "compose",
@@ -124,7 +128,8 @@
      "mots-clés justes"
     ]
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "Réponds aux vraies questions que se posent tes clients."
   },
   {
    "type": "compose",
@@ -146,7 +151,8 @@
     "rows": 3,
     "highlight": 0
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "Et Google finit par te montrer aux bons clients."
   },
   {
    "type": "compose",
@@ -178,7 +184,8 @@
     "kind": "icon",
     "name": "trophy"
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "La formation Référencer son site sur Google de A à Z."
   },
   {
    "type": "cta",
@@ -189,7 +196,8 @@
    "url": "le-cortex-business.netlify.app",
    "socialLabel": "INSTAGRAM",
    "handle": "@le_cortex_business",
-   "badge": "IG"
+   "badge": "IG",
+   "voix": "Le lien est à l'écran."
   }
  ]
 }

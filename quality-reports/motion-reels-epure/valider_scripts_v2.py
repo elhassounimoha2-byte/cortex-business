@@ -14,8 +14,8 @@ CTA_EXACTE = {"type": "cta", "dur": 6, "pulse": True, "title": "Le Cortex Busine
 
 SC_OK = {"profile", "grid", "eye", "person", "followers", "audience", "slider", "card",
          "reels", "counter", "growth", "bars", "statement", "phone", "cta", "compose", "blank"}
-VIS_OK = {"icon", "grid", "crowd", "counter", "bars", "curve", "slider", "card", "list",
-          "pills", "compare", "profile", "orbit", "flow", "icons"}
+VIS_OK_LEGACY = {"icon", "grid", "crowd", "counter", "bars", "curve", "slider", "card", "list",
+                 "pills", "compare", "profile", "orbit", "flow", "icons"}
 TRANSITIONS = {"zoom", "swipe", "push", "circle", "fade"}
 MAXC = {"S": 30, "M": 24, "L": 18, "XL": 13}
 DUR_4 = {"counter", "list", "card", "compare"}
@@ -71,7 +71,7 @@ def icones_visual(v, orbital=False):
     return out
 
 
-def valider(chemin, noms_ph, alias):
+def valider(chemin, noms_ph, alias, vis_ok):
     erreurs = []
     with open(chemin, encoding="utf-8") as f:
         brut = f.read()
@@ -127,7 +127,7 @@ def valider(chemin, noms_ph, alias):
             err(f"s{i} : dur {d} hors 2,5-4 s")
         v = s.get("visual")
         kind = v.get("kind") if isinstance(v, dict) else None
-        if v is not None and kind not in VIS_OK:
+        if v is not None and kind not in vis_ok:
             err(f"s{i} : visual.kind '{kind}' inconnu du lecteur")
         kinds.append(kind or "texte")
         if s.get("transition") and s["transition"] not in TRANSITIONS:
@@ -260,14 +260,35 @@ def valider(chemin, noms_ph, alias):
     return erreurs
 
 
+def extraire_vis(html):
+    """Kinds VIS du lecteur : anciens (dans const VIS={...}) + v4 (VIS.nom=)."""
+    i = html.find("const VIS={")
+    j = html.find("{", i)
+    d = 0
+    k = j
+    while k < len(html):
+        if html[k] == "{":
+            d += 1
+        elif html[k] == "}":
+            d -= 1
+            if d == 0:
+                break
+        k += 1
+    vis = set(re.findall(r'([a-z_0-9]+)\(l,v\)', html[j:k]))
+    vis |= set(re.findall(r'VIS\.([a-z_0-9]+)=', html))
+    return vis | VIS_OK_LEGACY
+
+
 def main():
     dossier = sys.argv[1] if len(sys.argv) > 1 else DEFAUT
     with open(LECTEUR, encoding="utf-8") as f:
-        noms_ph, alias = extraire_ph(f.read())
+        html = f.read()
+    noms_ph, alias = extraire_ph(html)
+    vis_ok = extraire_vis(html)
     fichiers = sorted(f for f in os.listdir(dossier) if f.endswith(".json"))
     total_err = 0
     for fic in fichiers:
-        errs = valider(os.path.join(dossier, fic), noms_ph, alias)
+        errs = valider(os.path.join(dossier, fic), noms_ph, alias, vis_ok)
         if errs:
             total_err += len(errs)
             print(f"✗ {fic}")

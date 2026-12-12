@@ -33,7 +33,8 @@
     "name": "eye-slash"
    },
    "layout": "top",
-   "pulse": true
+   "pulse": true,
+   "voix": "Ton site est en ligne, mais personne ne le voit."
   },
   {
    "type": "compose",
@@ -57,7 +58,8 @@
     "kind": "crowd",
     "highlight": true
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "On tape ton métier sur Google, et on trouve surtout tes rivaux."
   },
   {
    "type": "compose",
@@ -86,7 +88,8 @@
      "sub": "page 9"
     }
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "Des sites moins bons que le tien sortent avant toi."
   },
   {
    "type": "compose",
@@ -117,7 +120,8 @@
      }
     ]
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "Alors tu paies la publicité, chaque mois, sans rien garder."
   },
   {
    "type": "compose",
@@ -137,7 +141,8 @@
      "Search Console"
     ]
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "La méthode tient en quatre étapes simples."
   },
   {
    "type": "compose",
@@ -160,7 +165,8 @@
     "label": "mots-clés ciblés",
     "icon": "magnifying-glass"
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "Trente mots-clés rattachés à tes pages, et c'est parti."
   },
   {
    "type": "compose",
@@ -185,7 +191,8 @@
     "tag": "SANS PUB"
    },
    "layout": "top",
-   "transition": "circle"
+   "transition": "circle",
+   "voix": "Ta visibilité progresse chaque semaine, sans dépenser un euro."
   },
   {
    "type": "compose",
@@ -217,7 +224,8 @@
     "kind": "icon",
     "name": "trophy"
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "La formation Référencer son site sur Google de A à Z."
   },
   {
    "type": "cta",
@@ -228,7 +236,8 @@
    "url": "le-cortex-business.netlify.app",
    "socialLabel": "INSTAGRAM",
    "handle": "@le_cortex_business",
-   "badge": "IG"
+   "badge": "IG",
+   "voix": "Le lien est à l'écran."
   }
  ]
 }

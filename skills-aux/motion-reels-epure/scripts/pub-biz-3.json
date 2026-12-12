@@ -27,7 +27,8 @@
     "name": "heart"
    },
    "layout": "top",
-   "pulse": true
+   "pulse": true,
+   "voix": "Tu n'as pas besoin d'un gros budget pour démarrer."
   },
   {
    "type": "compose",
@@ -47,7 +48,8 @@
     "kind": "crowd",
     "highlight": true
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "Tu as besoin d'une audience qui te fait confiance."
   },
   {
    "type": "compose",
@@ -67,7 +69,8 @@
     "kind": "icon",
     "name": "chat"
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "Des vidéos qui parlent vrai, sans artifice."
   },
   {
    "type": "compose",
@@ -94,7 +97,8 @@
      }
     ]
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "Un contenu utile attire des clients, sans jamais forcer."
   },
   {
    "type": "compose",
@@ -113,11 +117,12 @@
      "Tes clients"
     ]
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "La publicité, elle, ne construit jamais ça."
   },
   {
    "type": "compose",
-   "dur": 3,
+   "dur": 4,
    "texts": [
     {
      "t": "Ça commence à zéro,",
@@ -143,7 +148,8 @@
     ]
    },
    "layout": "top",
-   "pulse": true
+   "pulse": true,
+   "voix": "Et ça commence à zéro, comme tout le monde."
   },
   {
    "type": "compose",
@@ -175,7 +181,8 @@
     "kind": "icon",
     "name": "rocket"
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "La formation Développer son business sans publicité, étape par étape."
   },
   {
    "type": "cta",
@@ -186,7 +193,8 @@
    "url": "le-cortex-business.netlify.app",
    "socialLabel": "INSTAGRAM",
    "handle": "@le_cortex_business",
-   "badge": "IG"
+   "badge": "IG",
+   "voix": "Le lien est à l'écran."
   }
  ]
 }

@@ -50,7 +50,8 @@
     ]
    },
    "layout": "top",
-   "pulse": true
+   "pulse": true,
+   "voix": "Ton site peut devenir visible en quatre-vingt-dix jours."
   },
   {
    "type": "compose",
@@ -69,7 +70,8 @@
      "Pages à corriger"
     ]
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "Jour quinze, on pose un diagnostic complet de ton site."
   },
   {
    "type": "compose",
@@ -91,7 +93,8 @@
     "rows": 3,
     "highlight": 4
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "Jour trente, tes pages parlent enfin la langue de Google."
   },
   {
    "type": "compose",
@@ -110,7 +113,8 @@
     "kind": "icon",
     "name": "gear"
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "Jour soixante, on soigne l'indexation, la vitesse et le mobile."
   },
   {
    "type": "compose",
@@ -133,7 +137,8 @@
     "label": "contenus publiés",
     "icon": "pencil-simple"
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "Jour soixante-quinze, tu publies ce que les clients tapent vraiment."
   },
   {
    "type": "compose",
@@ -158,7 +163,8 @@
     "tag": "impressions · clics"
    },
    "layout": "top",
-   "pulse": true
+   "pulse": true,
+   "voix": "Et jour quatre-vingt-dix, les données confirment chaque effort."
   },
   {
    "type": "compose",
@@ -190,7 +196,8 @@
     "kind": "icon",
     "name": "trophy"
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "La formation Référencer son site sur Google de A à Z."
   },
   {
    "type": "cta",
@@ -201,7 +208,8 @@
    "url": "le-cortex-business.netlify.app",
    "socialLabel": "INSTAGRAM",
    "handle": "@le_cortex_business",
-   "badge": "IG"
+   "badge": "IG",
+   "voix": "Le lien est à l'écran."
   }
  ]
 }

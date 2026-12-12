@@ -11,7 +11,7 @@
   {
    "type": "compose",
    "dur": 3,
-   "voix": "Ton fichier casse, toujours ?",
+   "voix": "Ton fichier casse, encore et toujours ?",
    "layout": "bottom",
    "texts": [
     {

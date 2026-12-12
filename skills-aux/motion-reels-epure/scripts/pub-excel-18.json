@@ -11,7 +11,7 @@
   {
    "type": "compose",
    "dur": 3,
-   "voix": "Tu cherches, tu perds ?",
+   "voix": "Tu cherches, donc tu perds du temps ?",
    "layout": "bottom",
    "texts": [
     {

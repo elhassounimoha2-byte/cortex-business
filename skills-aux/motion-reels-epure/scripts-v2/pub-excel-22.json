@@ -17,7 +17,7 @@
   {
    "type": "compose",
    "dur": 3,
-   "voix": "Tu connais 5 % d'Excel ?",
+   "voix": "Tu ne connais que 5 % d'Excel ?",
    "layout": "bottom",
    "texts": [
     {

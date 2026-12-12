@@ -37,7 +37,8 @@
     "icon": "credit-card"
    },
    "layout": "top",
-   "pulse": true
+   "pulse": true,
+   "voix": "Trois cents euros de pub ce mois-ci, et ensuite ?"
   },
   {
    "type": "compose",
@@ -63,7 +64,8 @@
      }
     ]
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "Regarde ce que ça donne côté clients, honnêtement."
   },
   {
    "type": "compose",
@@ -83,7 +85,8 @@
     "kind": "icon",
     "name": "coins"
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "Le contenu organique, lui, ne coûte absolument rien."
   },
   {
    "type": "compose",
@@ -102,7 +105,8 @@
      "Shorts"
     ]
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "Trois plateformes à utiliser gratuitement, dès aujourd'hui."
   },
   {
    "type": "compose",
@@ -126,7 +130,8 @@
     "label": "de contenu planifié",
     "icon": "calendar-check"
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "Ce n'est pas du hasard, c'est une vraie stratégie."
   },
   {
    "type": "compose",
@@ -151,7 +156,8 @@
     "tag": "trafic organique"
    },
    "layout": "top",
-   "pulse": true
+   "pulse": true,
+   "voix": "La pub s'arrête un jour, mais l'audience reste."
   },
   {
    "type": "compose",
@@ -183,7 +189,8 @@
     "kind": "icon",
     "name": "rocket-launch"
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "La formation Développer son business sans publicité, étape par étape."
   },
   {
    "type": "cta",
@@ -194,7 +201,8 @@
    "url": "le-cortex-business.netlify.app",
    "socialLabel": "INSTAGRAM",
    "handle": "@le_cortex_business",
-   "badge": "IG"
+   "badge": "IG",
+   "voix": "Le lien est à l'écran."
   }
  ]
 }

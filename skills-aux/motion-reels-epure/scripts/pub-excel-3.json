@@ -27,7 +27,8 @@
     "name": "book"
    },
    "layout": "bottom",
-   "pulse": true
+   "pulse": true,
+   "voix": "On découpe Excel en quatre parties claires."
   },
   {
    "type": "compose",
@@ -47,7 +48,8 @@
      "Projets"
     ]
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "Un parcours complet, du premier clic au tableau final."
   },
   {
    "type": "compose",
@@ -67,7 +69,8 @@
     "kind": "icon",
     "name": "fx"
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "Formules, logique, conditions, dates : tout y passe."
   },
   {
    "type": "compose",
@@ -89,7 +92,8 @@
     "rows": 3,
     "highlight": 4
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "Tri, filtres, tableaux croisés et tableaux de bord."
   },
   {
    "type": "compose",
@@ -121,7 +125,8 @@
      }
     ]
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "Et tes propres projets, pour ancrer chaque notion."
   },
   {
    "type": "compose",
@@ -145,7 +150,8 @@
     "icon": "calendar"
    },
    "layout": "top",
-   "pulse": true
+   "pulse": true,
+   "voix": "Un plan sur trente jours, vingt à trente minutes par séance."
   },
   {
    "type": "compose",
@@ -173,7 +179,8 @@
     "kind": "icon",
     "name": "medal"
    },
-   "layout": "top"
+   "layout": "top",
+   "voix": "La formation Maîtriser Excel de A à Z, vingt chapitres corrigés."
   },
   {
    "type": "cta",
@@ -184,7 +191,8 @@
    "url": "le-cortex-business.netlify.app",
    "socialLabel": "INSTAGRAM",
    "handle": "@le_cortex_business",
-   "badge": "IG"
+   "badge": "IG",
+   "voix": "Le lien est à l'écran."
   }
  ]
 }
