@@ -720,6 +720,17 @@
    "resume_scenario": "Vingt chapitres guidés ; exercices corrigés ; débutant → maître.",
    "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-excel-23.json",
    "statut": "accepté"
+  },
+  {
+   "date": "2026-12-12",
+   "formation": "Développer son business sans publicité",
+   "segment": "entrepreneur débutant dispersé",
+   "angle": "limite de la dispersion multi-plateformes",
+   "accroche": "Tu es partout, nulle part ?",
+   "resume_scenario": "Trois comptes, posts au hasard ; compare Partout/Un canal ; flow choisir-créer-publier ; counter 30 jours ; audience devient clientèle.",
+   "fichier": "skills-aux/motion-reels-epure/scripts-v2/pub-biz-25.json",
+   "statut": "accepté",
+   "raison": "Angle 5 (limites méthode actuelle) relié au module réel Choisir ses plateformes"
   }
  ],
  "generated": "2026-12-10",

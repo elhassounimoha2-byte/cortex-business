@@ -1,0 +1,188 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "camera": 0,
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "tu es partout,",
+     "size": "M"
+    },
+    {
+     "t": "nulle part ?",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "compass"
+   },
+   "voix": "Tu publies partout, et pourtant personne ne te trouve."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "trois comptes,",
+     "size": "M"
+    },
+    {
+     "t": "zéro ligne.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Trois comptes ouverts",
+     "Des posts au hasard",
+     "Une audience dispersée"
+    ]
+   },
+   "voix": "Trois comptes, des posts au hasard, zéro ligne directe."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "choisis un canal,",
+     "size": "M"
+    },
+    {
+     "t": "maîtrise-le.",
+     "size": "L",
+     "hl": "maîtrise"
+    }
+   ],
+   "visual": {
+    "kind": "compare",
+    "left": {
+     "icon": "x-circle",
+     "title": "Partout",
+     "sub": "dilué, épuisé"
+    },
+    "right": {
+     "icon": "check-circle",
+     "title": "Un canal",
+     "sub": "choisi, net"
+    }
+   },
+   "voix": "Un seul canal bien choisi finit par tout changer."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "une méthode simple,",
+     "size": "M"
+    },
+    {
+     "t": "et répétable.",
+     "size": "L",
+     "hl": "répétable"
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "target",
+      "label": "Choisir"
+     },
+     {
+      "icon": "pencil-simple",
+      "label": "Créer"
+     },
+     {
+      "icon": "calendar-check",
+      "label": "Publier"
+     }
+    ]
+   },
+   "voix": "Choisis, crée, publie : un plan simple, répétable."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "trente jours,",
+     "size": "M"
+    },
+    {
+     "t": "à l'acte.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "counter",
+    "from": 0,
+    "to": 30,
+    "label": "jours d'application",
+    "icon": "flag"
+   },
+   "voix": "Trente jours pour appliquer, pas à pas, sans te disperser."
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "pulse": true,
+   "layout": "bottom",
+   "rings": true,
+   "texts": [
+    {
+     "t": "ton audience,",
+     "size": "M"
+    },
+    {
+     "t": "devient clientèle.",
+     "size": "L",
+     "hl": "clientèle"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "rocket-launch"
+   },
+   "voix": "Et ton audience finit par devenir clientèle."
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}
