@@ -1,0 +1,208 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Hors saison, ton site dort. Et si tu le réveillais ?",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Hors saison, ton",
+     "size": "M"
+    },
+    {
+     "t": "site dort.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "airplane-tilt"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "L'été se prépare en hiver, sur ton site.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "L'été se prépare",
+     "size": "M"
+    },
+    {
+     "t": "en hiver.",
+     "size": "L",
+     "hl": "hiver"
+    }
+   ],
+   "visual": {
+    "kind": "notif",
+    "items": [
+     {
+      "t": "Vols"
+     },
+     {
+      "t": "Séjours"
+     },
+     {
+      "t": "Été"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Ils rêvent déjà : week-ends, roadtrips, plages.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ce qu'ils rêvent :",
+     "size": "M"
+    }
+   ],
+   "visual": {
+    "kind": "pills",
+    "items": [
+     "week-end en Grèce",
+     "roadtrip Écosse"
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Écris leurs rêves en articles, avant l'été.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Écris leurs rêves",
+     "size": "M"
+    },
+    {
+     "t": "en articles.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "pen"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Un article par semaine : neuf contenus au printemps.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Un rythme simple,",
+     "size": "M"
+    },
+    {
+     "t": "qui dure.",
+     "size": "L",
+     "hl": "dure"
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "1 article"
+     },
+     {
+      "t": "Chaque semaine"
+     },
+     {
+      "t": "9 contenus"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et les réservations arrivent dès le printemps.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Les réservations",
+     "size": "M"
+    },
+    {
+     "t": "arrivent tôt.",
+     "size": "L",
+     "hl": "tôt"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "janvier",
+     "juillet"
+    ],
+    "tag": "RÉSERVATIONS"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Référencer son site sur Google de A à Z te montre tout.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Référencer",
+     "size": "L"
+    },
+    {
+     "t": "son site",
+     "size": "L"
+    },
+    {
+     "t": "sur Google",
+     "size": "XL",
+     "hl": true
+    },
+    {
+     "t": "de A à Z · 7 modules",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "trophy"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

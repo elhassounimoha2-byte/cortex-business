@@ -1,0 +1,214 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Tu fais les meilleurs croissants du quartier, mais qui le sait ?",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Les meilleurs",
+     "size": "M"
+    },
+    {
+     "t": "croissants,",
+     "size": "XL",
+     "hl": true
+    },
+    {
+     "t": "inconnus.",
+     "size": "L"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "bread"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Chaque matin, pareil : tu pétris, tu cuis, tu vends.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Chaque matin, pareil.",
+     "size": "M"
+    }
+   ],
+   "visual": {
+    "kind": "notif",
+    "items": [
+     {
+      "t": "Pétrir"
+     },
+     {
+      "t": "Cuire"
+     },
+     {
+      "t": "Vendre"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Et sur Google, quand on cherche une boulangerie ? Rien.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Sur Google ?",
+     "size": "M"
+    },
+    {
+     "t": "Rien.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Personne ne cherche ton nom",
+     "Aucun avis",
+     "Concurrents devant"
+    ],
+    "negative": true
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Pourtant, ils tapent leurs envies, juste là.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Tes clients tapent",
+     "size": "M"
+    },
+    {
+     "t": "leurs envies.",
+     "size": "L",
+     "hl": "envies"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "search"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "La méthode : les bons mots, des pages propres, des positions.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "La méthode :",
+     "size": "M"
+    },
+    {
+     "t": "être trouvé.",
+     "size": "L",
+     "hl": "trouvé"
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "Mots-clés"
+     },
+     {
+      "t": "Pages"
+     },
+     {
+      "t": "Positions"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et un matin, ton nom sort avant les autres.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ton nom sort",
+     "size": "M"
+    },
+    {
+     "t": "en premier.",
+     "size": "L",
+     "hl": "premier"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "jour 1",
+     "jour 90"
+    ],
+    "tag": "BOULANGERIE"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Référencer son site sur Google de A à Z te montre tout.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Référencer",
+     "size": "L"
+    },
+    {
+     "t": "son site",
+     "size": "L"
+    },
+    {
+     "t": "sur Google",
+     "size": "XL",
+     "hl": true
+    },
+    {
+     "t": "de A à Z · 7 modules",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "trophy"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

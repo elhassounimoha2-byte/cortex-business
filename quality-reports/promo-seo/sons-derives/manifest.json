@@ -1,0 +1,336 @@
+{
+  "note": "Variantes dérivées uniquement des fichiers SFXMint réels embarqués (sfxmint-original/examples/remotion/originals, CC0 1.0). Transformations DSP appliquées : atrim, asetrate, areverse, lowpass, afade. Aucune synthèse.",
+  "variantes": [
+    {
+      "slug": "whoosh-A",
+      "source_sfxmint": "transition.wav",
+      "chaine_dsp": [],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives/whoosh-A.wav"
+    },
+    {
+      "slug": "whoosh-B",
+      "source_sfxmint": "transition.wav",
+      "chaine_dsp": [
+        "asetrate=53760",
+        "aresample=48000"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives/whoosh-B.wav"
+    },
+    {
+      "slug": "whoosh-C",
+      "source_sfxmint": "transition.wav",
+      "chaine_dsp": [
+        "asetrate=42240",
+        "aresample=48000"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives/whoosh-C.wav"
+    },
+    {
+      "slug": "whoosh-D",
+      "source_sfxmint": "transition.wav",
+      "chaine_dsp": [
+        "areverse",
+        "afade=t=in:st=0:d=0.05",
+        "afade=t=out:st=0.35:d=0.2"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives/whoosh-D.wav"
+    },
+    {
+      "slug": "tick-1",
+      "source_sfxmint": "click.wav",
+      "chaine_dsp": [
+        "atrim=0:0.06",
+        "afade=t=out:st=0.03:d=0.03"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives/tick-1.wav"
+    },
+    {
+      "slug": "tick-2",
+      "source_sfxmint": "click.wav",
+      "chaine_dsp": [
+        "atrim=0:0.06",
+        "asetrate=53760",
+        "aresample=48000",
+        "afade=t=out:st=0.025:d=0.03"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives/tick-2.wav"
+    },
+    {
+      "slug": "tick-3",
+      "source_sfxmint": "click.wav",
+      "chaine_dsp": [
+        "atrim=0:0.06",
+        "asetrate=43200",
+        "aresample=48000",
+        "afade=t=out:st=0.033:d=0.033"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives/tick-3.wav"
+    },
+    {
+      "slug": "tick-4",
+      "source_sfxmint": "click.wav",
+      "chaine_dsp": [
+        "atrim=0:0.07",
+        "asetrate=58560",
+        "aresample=48000",
+        "afade=t=out:st=0.025:d=0.03"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives/tick-4.wav"
+    },
+    {
+      "slug": "tick-5",
+      "source_sfxmint": "click.wav",
+      "chaine_dsp": [
+        "atrim=0.005:0.075",
+        "asetrate=50880",
+        "aresample=48000",
+        "afade=t=out:st=0.03:d=0.03"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives/tick-5.wav"
+    },
+    {
+      "slug": "tick-6",
+      "source_sfxmint": "click.wav",
+      "chaine_dsp": [
+        "atrim=0:0.06",
+        "asetrate=39360",
+        "aresample=48000",
+        "afade=t=out:st=0.036:d=0.036"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives/tick-6.wav"
+    },
+    {
+      "slug": "tick-7",
+      "source_sfxmint": "click.wav",
+      "chaine_dsp": [
+        "atrim=0:0.07",
+        "asetrate=47040",
+        "aresample=48000",
+        "afade=t=out:st=0.03:d=0.03"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives/tick-7.wav"
+    },
+    {
+      "slug": "tick-8",
+      "source_sfxmint": "click.wav",
+      "chaine_dsp": [
+        "atrim=0:0.06",
+        "asetrate=55680",
+        "aresample=48000",
+        "afade=t=out:st=0.026:d=0.03"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives/tick-8.wav"
+    },
+    {
+      "slug": "tick-9",
+      "source_sfxmint": "click.wav",
+      "chaine_dsp": [
+        "atrim=0:0.07",
+        "asetrate=42240",
+        "aresample=48000",
+        "afade=t=out:st=0.034:d=0.034"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives/tick-9.wav"
+    },
+    {
+      "slug": "tick-10",
+      "source_sfxmint": "click.wav",
+      "chaine_dsp": [
+        "atrim=0.01:0.07",
+        "asetrate=52320",
+        "aresample=48000",
+        "afade=t=out:st=0.028:d=0.03"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives/tick-10.wav"
+    },
+    {
+      "slug": "tick-11",
+      "source_sfxmint": "click.wav",
+      "chaine_dsp": [
+        "atrim=0:0.065",
+        "asetrate=45600",
+        "aresample=48000",
+        "afade=t=out:st=0.032:d=0.032"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives/tick-11.wav"
+    },
+    {
+      "slug": "tick-12",
+      "source_sfxmint": "click.wav",
+      "chaine_dsp": [
+        "atrim=0.005:0.065",
+        "asetrate=57120",
+        "aresample=48000",
+        "afade=t=out:st=0.026:d=0.03"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives/tick-12.wav"
+    },
+    {
+      "slug": "pop-1",
+      "source_sfxmint": "click.wav",
+      "chaine_dsp": [
+        "atrim=0.18:0.30",
+        "asetrate=62400",
+        "aresample=48000",
+        "afade=t=out:st=0.07:d=0.05"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives/pop-1.wav"
+    },
+    {
+      "slug": "pop-2",
+      "source_sfxmint": "click.wav",
+      "chaine_dsp": [
+        "atrim=0.18:0.30",
+        "asetrate=69600",
+        "aresample=48000",
+        "afade=t=out:st=0.06:d=0.05"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives/pop-2.wav"
+    },
+    {
+      "slug": "pop-3",
+      "source_sfxmint": "click.wav",
+      "chaine_dsp": [
+        "atrim=0.19:0.31",
+        "asetrate=58560",
+        "aresample=48000",
+        "afade=t=out:st=0.075:d=0.05"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives/pop-3.wav"
+    },
+    {
+      "slug": "pop-4",
+      "source_sfxmint": "click.wav",
+      "chaine_dsp": [
+        "atrim=0.18:0.32",
+        "asetrate=65280",
+        "aresample=48000",
+        "afade=t=out:st=0.08:d=0.05"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives/pop-4.wav"
+    },
+    {
+      "slug": "pop-5",
+      "source_sfxmint": "click.wav",
+      "chaine_dsp": [
+        "atrim=0.18:0.30",
+        "asetrate=72960",
+        "aresample=48000",
+        "afade=t=out:st=0.055:d=0.05"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives/pop-5.wav"
+    },
+    {
+      "slug": "impact-1",
+      "source_sfxmint": "transition.wav",
+      "chaine_dsp": [
+        "asetrate=34560",
+        "aresample=48000",
+        "lowpass=f=900",
+        "afade=t=out:st=0.5:d=0.25"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives/impact-1.wav"
+    },
+    {
+      "slug": "impact-2",
+      "source_sfxmint": "transition.wav",
+      "chaine_dsp": [
+        "asetrate=39360",
+        "aresample=48000",
+        "lowpass=f=1300",
+        "afade=t=out:st=0.45:d=0.22"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives/impact-2.wav"
+    },
+    {
+      "slug": "glide-1",
+      "source_sfxmint": "transition.wav",
+      "chaine_dsp": [
+        "asetrate=40800",
+        "aresample=48000",
+        "afade=t=out:st=0.4:d=0.25"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives/glide-1.wav"
+    },
+    {
+      "slug": "glide-2",
+      "source_sfxmint": "transition.wav",
+      "chaine_dsp": [
+        "areverse",
+        "asetrate=45600",
+        "aresample=48000",
+        "afade=t=out:st=0.4:d=0.2"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives/glide-2.wav"
+    },
+    {
+      "slug": "success-A",
+      "source_sfxmint": "success.wav",
+      "chaine_dsp": [
+        "atrim=0:0.85",
+        "afade=t=out:st=0.45:d=0.4"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives/success-A.wav"
+    },
+    {
+      "slug": "success-B",
+      "source_sfxmint": "success.wav",
+      "chaine_dsp": [
+        "atrim=0:0.85",
+        "asetrate=51840",
+        "aresample=48000",
+        "afade=t=out:st=0.42:d=0.38"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives/success-B.wav"
+    },
+    {
+      "slug": "success-C",
+      "source_sfxmint": "success.wav",
+      "chaine_dsp": [
+        "atrim=0:0.85",
+        "asetrate=45120",
+        "aresample=48000",
+        "afade=t=out:st=0.48:d=0.37"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives/success-C.wav"
+    },
+    {
+      "slug": "logo-final",
+      "source_sfxmint": "logo.wav",
+      "chaine_dsp": [
+        "atrim=0:1.15",
+        "afade=t=out:st=0.7:d=0.45"
+      ],
+      "licence": "CC0-1.0",
+      "fichier": "quality-reports/promo-seo/sons-derives/logo-final.wav"
+    }
+  ]
+}

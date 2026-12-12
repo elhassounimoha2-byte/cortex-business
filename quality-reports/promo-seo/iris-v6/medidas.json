@@ -1,0 +1,49 @@
+{
+ "video_arquivo": "cortex-business-seo-motion-9x16.mp4",
+ "titulo": null,
+ "tema": null,
+ "estilo_visual": null,
+ "inspecionado_em": "2026-12-09T18:54:10",
+ "video": {
+  "duracao_s": 40.6,
+  "tamanho_mb": 2.4,
+  "largura": 1080,
+  "altura": 1920,
+  "fps": 30.0,
+  "tem_audio": false,
+  "audio_hz": 0,
+  "audio_canais": 0
+ },
+ "audio": {
+  "lufs_integrado": null,
+  "pico_dbfs": null
+ },
+ "cenas": [
+  {
+   "n": 1,
+   "inicio_s": 0.0,
+   "fim_s": 40.6,
+   "dur_s": 40.6,
+   "brilho_ini": 227.2,
+   "brilho_fim": 211.9,
+   "saturacao_ini": 2.7,
+   "saturacao_fim": 8.4,
+   "cortes_internos_s": []
+  }
+ ],
+ "cortes_bruscos_s": [],
+ "congelamentos": [],
+ "telas_pretas": [],
+ "max_refazer": 3,
+ "folha": {
+  "quadros_por_segundo": 2,
+  "colunas": 6,
+  "segundos_por_imagem": 12
+ },
+ "folhas": [
+  "folha_1.jpg",
+  "folha_2.jpg",
+  "folha_3.jpg",
+  "folha_4.jpg"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+  "script": "skills-aux/motion-reels-epure/scripts/pub-excel-11.json",
+  "erreurs": [],
+  "frames": 948,
+  "duree_attendue_s": 31.6,
+  "poses_sonores": 30,
+  "normalisation_boost_db": 2.5,
+  "video": "video/cortex-business-pub-excel-11-9x16.mp4",
+  "mp3": "video/cortex-business-pub-excel-11-sfx.mp3",
+  "duree_reelle_s": 31.62,
+  "mesures_audio": {
+    "lufs_integre": -24.8,
+    "pic_dbfs": -6.0,
+    "sans_saturation": true
+  },
+  "scan_frames": {
+    "frames_noires": [],
+    "frames_figees": []
+  },
+  "controles": {
+    "script_valide": true,
+    "duree_ok": true,
+    "sans_saturation": true,
+    "sfx_uniquement": true,
+    "pas_de_frames_noires": true,
+    "pas_de_frames_figees": true
+  },
+  "verdict": "VALIDE"
+}

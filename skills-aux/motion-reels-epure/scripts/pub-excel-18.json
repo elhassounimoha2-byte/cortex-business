@@ -1,0 +1,204 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Tu cherches, donc tu perds du temps ?",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Tu cherches,",
+     "size": "M"
+    },
+    {
+     "t": "tu perds.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "search"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Tu passes des minutes à chercher une valeur.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Des minutes",
+     "size": "M"
+    },
+    {
+     "t": "pour une valeur.",
+     "size": "L",
+     "hl": "valeur"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Ctrl+F sans fin",
+     "Lignes manquées",
+     "Croisements impossibles"
+    ],
+    "negative": true
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Une formule trouve tout, instantanément.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Une formule",
+     "size": "M"
+    },
+    {
+     "t": "trouve tout.",
+     "size": "L",
+     "hl": "tout"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "lightning"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Ta recherche devient un réflexe automatique.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Un réflexe",
+     "size": "M"
+    },
+    {
+     "t": "automatique.",
+     "size": "L",
+     "hl": "automatique"
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "Chercher"
+     },
+     {
+      "t": "Formule"
+     },
+     {
+      "t": "Trouvé"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Des minutes de recherche, réduites à des secondes.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Des minutes,",
+     "size": "M"
+    },
+    {
+     "t": "des secondes.",
+     "size": "L",
+     "hl": "secondes"
+    }
+   ],
+   "visual": {
+    "kind": "counter",
+    "from": 0,
+    "to": 10,
+    "label": "secondes par recherche",
+    "icon": "clock"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et tu ne perds plus jamais ton temps.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Tu ne perds",
+     "size": "M"
+    },
+    {
+     "t": "plus ton temps.",
+     "size": "L",
+     "hl": "temps"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "minutes",
+     "secondes"
+    ],
+    "tag": "RECHERCHE"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Maîtriser Excel de A à Z t'apprend, par la pratique.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Maîtriser Excel",
+     "size": "L",
+     "hl": "Excel"
+    },
+    {
+     "t": "de A a Z",
+     "size": "L"
+    },
+    {
+     "t": "20 chapitres · corrigés",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "medal"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

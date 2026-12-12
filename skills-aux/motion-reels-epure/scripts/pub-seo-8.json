@@ -1,0 +1,210 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Tes photos sont superbes. Mais ton portfolio, qui le voit ?",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Tes photos, vues",
+     "size": "M"
+    },
+    {
+     "t": "nulle part.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "camera"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Éparpillé partout, donc invisible pour Google.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Éparpillé partout,",
+     "size": "M"
+    },
+    {
+     "t": "donc invisible.",
+     "size": "L",
+     "hl": "invisible"
+    }
+   ],
+   "visual": {
+    "kind": "notif",
+    "items": [
+     {
+      "t": "Portfolio"
+     },
+     {
+      "t": "Réseaux"
+     },
+     {
+      "t": "Site"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Ce que les futurs mariés tapent : photographe mariage, leur ville.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ce qu'on tape :",
+     "size": "M"
+    }
+   ],
+   "visual": {
+    "kind": "pills",
+    "items": [
+     "portfolio",
+     "mariage",
+     "grossesse",
+     "tarifs"
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Écris exactement ce qu'ils tapent, sur chaque page.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Écris ce qu'ils",
+     "size": "M"
+    },
+    {
+     "t": "tapent.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "pen"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Une page par spécialité, par ville, avec tes plus belles images.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Une page par",
+     "size": "M"
+    },
+    {
+     "t": "spécialité.",
+     "size": "L",
+     "hl": "spécialité"
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "Une page"
+     },
+     {
+      "t": "Des photos"
+     },
+     {
+      "t": "Ta ville"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et ton portfolio remonte, là où on te cherche.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ton portfolio",
+     "size": "M"
+    },
+    {
+     "t": "remonte.",
+     "size": "L",
+     "hl": "remonte"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "page 9",
+     "page 1"
+    ],
+    "tag": "PORTFOLIO"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Référencer son site sur Google de A à Z te montre tout.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Référencer",
+     "size": "L"
+    },
+    {
+     "t": "son site",
+     "size": "L"
+    },
+    {
+     "t": "sur Google",
+     "size": "XL",
+     "hl": true
+    },
+    {
+     "t": "de A à Z · 7 modules",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "trophy"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

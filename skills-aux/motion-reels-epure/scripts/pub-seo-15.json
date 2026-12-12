@@ -1,0 +1,202 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Ce que tes clients tapent, tu ne l'écris nulle part.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Personne ne",
+     "size": "M"
+    },
+    {
+     "t": "te trouve.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "search"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Ils ne tapent pas ton nom. Ils tapent leurs besoins.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ils tapent des",
+     "size": "M"
+    },
+    {
+     "t": "besoins.",
+     "size": "L",
+     "hl": "besoins"
+    }
+   ],
+   "visual": {
+    "kind": "pills",
+    "items": [
+     "site rapide",
+     "bon prix",
+     "proche de moi"
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Alors Google passe son chemin, vers un autre site.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Et Google passe",
+     "size": "M"
+    },
+    {
+     "t": "son chemin.",
+     "size": "L",
+     "hl": "chemin"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Des mots trop vagues",
+     "Des pages génériques",
+     "Le bon client passe"
+    ],
+    "negative": true
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Écris leurs mots exacts, sur chaque page.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Écris leurs",
+     "size": "M"
+    },
+    {
+     "t": "mots exacts.",
+     "size": "L",
+     "hl": "mots"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "pen"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Trente mots-clés, trente portes d'entrée vers toi.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "30 mots-clés,",
+     "size": "M"
+    },
+    {
+     "t": "30 portes.",
+     "size": "L",
+     "hl": "portes"
+    }
+   ],
+   "visual": {
+    "kind": "counter",
+    "from": 0,
+    "to": 30,
+    "label": "mots-clés à viser",
+    "icon": "search"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et le bon client te trouve, tout simplement.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Le bon client",
+     "size": "M"
+    },
+    {
+     "t": "arrive.",
+     "size": "L",
+     "hl": "arrive"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "inconnu",
+     "trouvé"
+    ],
+    "tag": "CLIENTS"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Référencer son site sur Google de A à Z te montre tout.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Référencer",
+     "size": "L"
+    },
+    {
+     "t": "son site",
+     "size": "L"
+    },
+    {
+     "t": "sur Google",
+     "size": "XL",
+     "hl": true
+    },
+    {
+     "t": "de A à Z · 7 modules",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "trophy"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

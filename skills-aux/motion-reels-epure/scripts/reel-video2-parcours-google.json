@@ -1,0 +1,363 @@
+{
+  "brand": {
+    "word1": "CORTEX",
+    "word2": "BUSINESS"
+  },
+  "colors": {
+    "dark": "#0B121F",
+    "accent": "#9AE6DC"
+  },
+  "scenes": [
+    {
+      "type": "compose",
+      "dur": 3,
+      "layout": "bottom",
+      "texts": [
+        {
+          "t": "chaque jour, vos clients",
+          "size": "M"
+        },
+        {
+          "t": "vous cherchent",
+          "size": "L"
+        },
+        {
+          "t": "sur Google.",
+          "size": "XL",
+          "hl": true
+        }
+      ],
+      "visual": {
+        "kind": "icon",
+        "name": "search"
+      }
+    },
+    {
+      "type": "compose",
+      "dur": 4,
+      "layout": "top",
+      "texts": [
+        {
+          "t": "s'ils ne vous trouvent pas…",
+          "size": "S"
+        },
+        {
+          "t": "ils achètent",
+          "size": "L"
+        },
+        {
+          "t": "ailleurs.",
+          "size": "XL",
+          "hl": true
+        }
+      ],
+      "visual": {
+        "kind": "compare",
+        "left": {
+          "icon": "cross",
+          "title": "Ailleurs",
+          "sub": "la vente perdue"
+        },
+        "right": {
+          "icon": "check",
+          "title": "Vous",
+          "sub": "la vente gagnée"
+        }
+      }
+    },
+    {
+      "type": "compose",
+      "dur": 3,
+      "layout": "bottom",
+      "rings": true,
+      "pulse": true,
+      "texts": [
+        {
+          "t": "la solution :",
+          "size": "M"
+        },
+        {
+          "t": "le référencement",
+          "size": "L"
+        },
+        {
+          "t": "naturel.",
+          "size": "XL",
+          "hl": true
+        }
+      ],
+      "visual": {
+        "kind": "icon",
+        "name": "magnet"
+      }
+    },
+    {
+      "type": "compose",
+      "dur": 3,
+      "layout": "top",
+      "texts": [
+        {
+          "t": "prenons un exemple :",
+          "size": "M"
+        },
+        {
+          "t": "Atelier Brume",
+          "size": "XL",
+          "hl": true
+        }
+      ],
+      "visual": {
+        "kind": "icon",
+        "shapes": [
+          [
+            "rect",
+            -45,
+            -20,
+            90,
+            150,
+            14,
+            "white",
+            16
+          ],
+          [
+            "rect",
+            -45,
+            20,
+            90,
+            18,
+            9,
+            "dark",
+            0
+          ],
+          [
+            "path",
+            "M0 -20 L0 -55",
+            "none",
+            10
+          ],
+          [
+            "path",
+            "M0 -135 C30 -100 26 -72 0 -55 C-26 -72 -30 -100 0 -135 Z",
+            "accent",
+            14
+          ]
+        ]
+      }
+    },
+    {
+      "type": "compose",
+      "dur": 3,
+      "layout": "bottom",
+      "texts": [
+        {
+          "t": "étape 1 —",
+          "size": "S"
+        },
+        {
+          "t": "les mots-clés",
+          "size": "L",
+          "hl": true
+        },
+        {
+          "t": "que vos clients tapent.",
+          "size": "S"
+        }
+      ],
+      "visual": {
+        "kind": "pills",
+        "items": [
+          "bougie parfumée artisanale",
+          "coffret bougies cadeau",
+          "fabriquée en France"
+        ]
+      }
+    },
+    {
+      "type": "compose",
+      "dur": 4,
+      "layout": "top",
+      "texts": [
+        {
+          "t": "étape 2 — la page",
+          "size": "L",
+          "hl": "page"
+        },
+        {
+          "t": "produit.",
+          "size": "XL",
+          "hl": true
+        }
+      ],
+      "visual": {
+        "kind": "list",
+        "items": [
+          "Le titre",
+          "La description",
+          "Les liens internes"
+        ]
+      }
+    },
+    {
+      "type": "compose",
+      "dur": 3,
+      "layout": "bottom",
+      "rings": true,
+      "texts": [
+        {
+          "t": "étape 3 —",
+          "size": "S"
+        },
+        {
+          "t": "les coulisses",
+          "size": "XL",
+          "hl": true
+        },
+        {
+          "t": "techniques.",
+          "size": "L"
+        }
+      ],
+      "visual": {
+        "kind": "icon",
+        "name": "bolt"
+      }
+    },
+    {
+      "type": "compose",
+      "dur": 3,
+      "layout": "top",
+      "texts": [
+        {
+          "t": "étape 4 —",
+          "size": "S"
+        },
+        {
+          "t": "un contenu utile,",
+          "size": "L",
+          "hl": "contenu"
+        },
+        {
+          "t": "puis un plan.",
+          "size": "L"
+        }
+      ],
+      "visual": {
+        "kind": "icon",
+        "name": "calendar"
+      }
+    },
+    {
+      "type": "compose",
+      "dur": 3,
+      "layout": "bottom",
+      "rings": true,
+      "texts": [
+        {
+          "t": "étape 5 —",
+          "size": "S"
+        },
+        {
+          "t": "mesurer",
+          "size": "XL",
+          "hl": true
+        },
+        {
+          "t": "avec la Search Console.",
+          "size": "S"
+        }
+      ],
+      "visual": {
+        "kind": "icon",
+        "name": "eye"
+      }
+    },
+    {
+      "type": "compose",
+      "dur": 3,
+      "layout": "top",
+      "pulse": true,
+      "texts": [
+        {
+          "t": "la prochaine recherche ?",
+          "size": "M"
+        },
+        {
+          "t": "le site est prêt.",
+          "size": "L",
+          "hl": "prêt"
+        }
+      ],
+      "visual": {
+        "kind": "curve",
+        "labels": [
+          "J0",
+          "J90"
+        ],
+        "tag": "SEO"
+      }
+    },
+    {
+      "type": "compose",
+      "dur": 4,
+      "layout": "bottom",
+      "texts": [
+        {
+          "t": "la formation",
+          "size": "M"
+        },
+        {
+          "t": "5 modules",
+          "size": "XL",
+          "hl": true
+        },
+        {
+          "t": "de J0 à J90.",
+          "size": "L"
+        }
+      ],
+      "visual": {
+        "kind": "list",
+        "items": [
+          "Les bases du SEO",
+          "Les mots-clés",
+          "Vos pages optimisées"
+        ]
+      }
+    },
+    {
+      "type": "compose",
+      "dur": 3,
+      "layout": "top",
+      "texts": [
+        {
+          "t": "apprenez à rendre votre site",
+          "size": "S"
+        },
+        {
+          "t": "plus visible sur Google,",
+          "size": "M"
+        },
+        {
+          "t": "étape par étape.",
+          "size": "L",
+          "hl": true
+        }
+      ],
+      "visual": {
+        "kind": "icon",
+        "name": "rocket"
+      }
+    },
+    {
+      "type": "cta",
+      "dur": 6,
+      "pulse": true,
+      "title": "Le Cortex Business",
+      "siteLabel": "SITE WEB",
+      "url": "le-cortex-business.netlify.app",
+      "socialLabel": "INSTAGRAM",
+      "handle": "@le_cortex_business",
+      "badge": "IG"
+    }
+  ]
+}

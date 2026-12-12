@@ -1,0 +1,60 @@
+{
+  "skills": [
+    {
+      "name": "remotion-agent-skills"
+    },
+    {
+      "name": "kinetic-typography-skills"
+    },
+    {
+      "name": "data-animation-skills"
+    },
+    {
+      "name": "gsap-skills"
+    },
+    {
+      "name": "motion-design-skills"
+    },
+    {
+      "name": "continuity-supervisor"
+    },
+    {
+      "name": "text-typography-auditor"
+    },
+    {
+      "name": "motion-design-director"
+    },
+    {
+      "name": "opus-motion-library"
+    },
+    {
+      "name": "sfxmint-sound-designer"
+    },
+    {
+      "name": "iris-video-inspector"
+    },
+    {
+      "name": "cortex-motion-identity"
+    },
+    {
+      "name": "caveman"
+    },
+    {
+      "name": "animation-vocabulary"
+    },
+    {
+      "name": "antislop"
+    },
+    {
+      "name": "frontend-design"
+    },
+    {
+      "name": "cortex-skill-orchestrator"
+    },
+    {
+      "name": "motion-reels-epure"
+    }
+  ],
+  "source": "mistral_mcp_list_skills",
+  "generated": "2026-12-09T20:15:00Z"
+}

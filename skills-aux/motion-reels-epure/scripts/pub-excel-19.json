@@ -1,0 +1,215 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Trie, filtre, et décide enfin vite.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Trie, filtre,",
+     "size": "M"
+    },
+    {
+     "t": "décide vite.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "funnel"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Un tas de lignes ne raconte rien.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Un tas",
+     "size": "M"
+    },
+    {
+     "t": "de lignes.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "compare",
+    "left": {
+     "icon": "cross",
+     "title": "Le tas",
+     "sub": "écrasant"
+    },
+    "right": {
+     "icon": "check",
+     "title": "Le tri",
+     "sub": "limpide"
+    }
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Un filtre bien réglé change tout.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Un filtre",
+     "size": "M"
+    },
+    {
+     "t": "change tout.",
+     "size": "L",
+     "hl": "tout"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "funnel"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Tu filtres, tu visualises, tu décides, vite.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Tu filtres,",
+     "size": "M"
+    },
+    {
+     "t": "tu décides.",
+     "size": "L",
+     "hl": "décides"
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "Filtrer"
+     },
+     {
+      "t": "Visualiser"
+     },
+     {
+      "t": "Décider"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Ton fichier devient un vrai outil de pilotage.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Un vrai outil",
+     "size": "M"
+    },
+    {
+     "t": "de pilotage.",
+     "size": "L",
+     "hl": "pilotage"
+    }
+   ],
+   "visual": {
+    "kind": "notif",
+    "items": [
+     {
+      "t": "Filtres"
+     },
+     {
+      "t": "Résumés"
+     },
+     {
+      "t": "Pilotage"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et tes décisions reposent enfin sur des preuves.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Des preuves,",
+     "size": "M"
+    },
+    {
+     "t": "pas d'instinct.",
+     "size": "L",
+     "hl": "preuves"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "instinct",
+     "preuves"
+    ],
+    "tag": "DÉCISIONS"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Maîtriser Excel de A à Z t'apprend, par la pratique.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Maîtriser Excel",
+     "size": "L",
+     "hl": "Excel"
+    },
+    {
+     "t": "de A a Z",
+     "size": "L"
+    },
+    {
+     "t": "20 chapitres · corrigés",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "medal"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

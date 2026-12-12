@@ -1,0 +1,227 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Tu produis du contenu. Mais personne ne le voit.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Tout ton contenu,",
+     "size": "M"
+    },
+    {
+     "t": "invisible.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "eye"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Publié dans le vide, sans heure, sans sujet, sans plan.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Publié à",
+     "size": "M"
+    },
+    {
+     "t": "l'aveugle.",
+     "size": "L",
+     "hl": "l'aveugle"
+    }
+   ],
+   "visual": {
+    "kind": "icons",
+    "items": [
+     {
+      "icon": "camera",
+      "label": "Créer"
+     },
+     {
+      "icon": "clock",
+      "label": "Mardi 23 h"
+     },
+     {
+      "icon": "eye",
+      "label": "Personne"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Sans cadre, ton travail reste à jamais invisible.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Sans cadre,",
+     "size": "M"
+    },
+    {
+     "t": "pas de portée.",
+     "size": "L",
+     "hl": "portée"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Aucun moment fixe",
+     "Aucun sujet clair",
+     "Aucun appel à l'action"
+    ],
+    "negative": true
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Un créneau fixe, deux sujets qui aident vraiment.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Un créneau",
+     "size": "M"
+    },
+    {
+     "t": "fixe.",
+     "size": "L",
+     "hl": "fixe"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "calendar-check"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Le plan fait la visibilité, semaine après semaine.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Le plan fait",
+     "size": "M"
+    },
+    {
+     "t": "la visibilité.",
+     "size": "L",
+     "hl": "visibilité"
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "calendar-check",
+      "label": "Rituel"
+     },
+     {
+      "icon": "target",
+      "label": "Sujets utiles"
+     },
+     {
+      "icon": "users-three",
+      "label": "Visibilité"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et tes posts sont enfin vus, par les bonnes personnes.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Tes posts, enfin",
+     "size": "M"
+    },
+    {
+     "t": "vus.",
+     "size": "L",
+     "hl": "vus"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "3 vues",
+     "3 000 vues"
+    ],
+    "tag": "PORTÉE"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Développer son business sans publicité te guide, pas à pas.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Développer",
+     "size": "L"
+    },
+    {
+     "t": "son business",
+     "size": "L"
+    },
+    {
+     "t": "sans publicité",
+     "size": "L",
+     "hl": true
+    },
+    {
+     "t": "vidéo · contenu · communauté",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "rocket-launch"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

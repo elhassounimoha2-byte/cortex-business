@@ -1,0 +1,215 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Tu t'entraînes sérieusement, mais tu restes invisible.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Tu t'entraînes,",
+     "size": "M"
+    },
+    {
+     "t": "en cachette.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "barbell"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Le problème n'est pas tes séances. C'est la caméra.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ton vrai frein :",
+     "size": "M"
+    },
+    {
+     "t": "la caméra.",
+     "size": "L",
+     "hl": "caméra"
+    }
+   ],
+   "visual": {
+    "kind": "notif",
+    "items": [
+     {
+      "t": "Coaching"
+     },
+     {
+      "t": "Clients"
+     },
+     {
+      "t": "Reels"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Sans contenu, personne ne découvre ton coaching.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "En ligne,",
+     "size": "M"
+    },
+    {
+     "t": "tu n'existes.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Personne ne te voit",
+     "Zéro nouveau client",
+     "Bouche à oreille lent"
+    ],
+    "negative": true
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Montre simplement ce que tu sais faire.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Montre ce que tu",
+     "size": "M"
+    },
+    {
+     "t": "sais faire.",
+     "size": "L",
+     "hl": "faire"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "video"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Une vidéo par semaine suffit pour créer ta communauté.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Un rythme simple,",
+     "size": "M"
+    },
+    {
+     "t": "qui fidélise.",
+     "size": "L",
+     "hl": "fidélise"
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "1 vidéo"
+     },
+     {
+      "t": "Chaque semaine"
+     },
+     {
+      "t": "Communauté"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et tes futurs clients viennent vers toi, sans pub.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Tes clients viennent",
+     "size": "M"
+    },
+    {
+     "t": "vers toi.",
+     "size": "L",
+     "hl": "vers toi"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "semaine 1",
+     "semaine 12"
+    ],
+    "tag": "COACH"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Développer son business sans publicité te guide, pas à pas.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Développer",
+     "size": "L"
+    },
+    {
+     "t": "son business",
+     "size": "L"
+    },
+    {
+     "t": "sans publicité",
+     "size": "L",
+     "hl": true
+    },
+    {
+     "t": "vidéo · contenu · communauté",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "rocket"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

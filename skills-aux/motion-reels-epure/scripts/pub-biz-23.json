@@ -1,0 +1,215 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Ta journée déborde, et le contenu reste toujours le dernier.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Ta journée déborde,",
+     "size": "M"
+    },
+    {
+     "t": "encore.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "clock"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Le contenu passe toujours après, puis jamais.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Le contenu passe",
+     "size": "M"
+    },
+    {
+     "t": "toujours après.",
+     "size": "L",
+     "hl": "après"
+    }
+   ],
+   "visual": {
+    "kind": "notif",
+    "items": [
+     {
+      "t": "Temps"
+     },
+     {
+      "t": "Contenu"
+     },
+     {
+      "t": "Jamais"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Ce n'est pas le temps qui manque, c'est la place.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ce n'est pas",
+     "size": "M"
+    },
+    {
+     "t": "le temps.",
+     "size": "L",
+     "hl": "temps"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Pas de créneau",
+     "Pas de préparation",
+     "Pas de rituel"
+    ],
+    "negative": true
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Bloque trois minutes, au même endroit chaque jour.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Bloque trois",
+     "size": "M"
+    },
+    {
+     "t": "minutes.",
+     "size": "L",
+     "hl": "minutes"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "calendar"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Le rituel fait le travail, même les jours pleins.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Le rituel fait",
+     "size": "M"
+    },
+    {
+     "t": "le travail.",
+     "size": "L",
+     "hl": "rituel"
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "Un créneau"
+     },
+     {
+      "t": "Un geste"
+     },
+     {
+      "t": "C'est fait"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et ta journée respire enfin, contenu compris.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ta journée",
+     "size": "M"
+    },
+    {
+     "t": "respire.",
+     "size": "L",
+     "hl": "respire"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "chaos",
+     "rituel"
+    ],
+    "tag": "JOURNÉE"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Développer son business sans publicité te guide, pas à pas.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Développer",
+     "size": "L"
+    },
+    {
+     "t": "son business",
+     "size": "L"
+    },
+    {
+     "t": "sans publicité",
+     "size": "L",
+     "hl": true
+    },
+    {
+     "t": "vidéo · contenu · communauté",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "rocket"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

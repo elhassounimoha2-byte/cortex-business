@@ -1,0 +1,215 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Excel n'est pas ton truc ? C'est exactement pour toi.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Excel, c'est pas",
+     "size": "M"
+    },
+    {
+     "t": "ton truc ?",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "house"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Tes annonces, tes visites, tout dort dans des tableaux.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Tes dossiers dorment",
+     "size": "M"
+    },
+    {
+     "t": "dans des tableaux.",
+     "size": "L",
+     "hl": "tableaux"
+    }
+   ],
+   "visual": {
+    "kind": "notif",
+    "items": [
+     {
+      "t": "Biens"
+     },
+     {
+      "t": "Données"
+     },
+     {
+      "t": "Analyse"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Mythe : Excel réservé aux comptables. Réalité : fait pour toi.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Le mythe, la",
+     "size": "M"
+    },
+    {
+     "t": "réalité.",
+     "size": "L",
+     "hl": "réalité"
+    }
+   ],
+   "visual": {
+    "kind": "compare",
+    "left": {
+     "icon": "cross",
+     "title": "Mythe",
+     "sub": "pour comptables"
+    },
+    "right": {
+     "icon": "check",
+     "title": "Réalité",
+     "sub": "pour toi"
+    }
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Deux clics, et tes données parlent.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Deux clics,",
+     "size": "M"
+    },
+    {
+     "t": "un tableau.",
+     "size": "L",
+     "hl": "tableau"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "chart-pie"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Tu compares, tu ajustes, tu décides plus vite.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Tes prix se",
+     "size": "M"
+    },
+    {
+     "t": "calibrent.",
+     "size": "L",
+     "hl": "calibrent"
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "Saisir"
+     },
+     {
+      "t": "Résumer"
+     },
+     {
+      "t": "Décider"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et ton portefeuille grandit, sans y passer tes soirées.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ton portefeuille",
+     "size": "M"
+    },
+    {
+     "t": "suit.",
+     "size": "L",
+     "hl": "suit"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "1 bien",
+     "10 biens"
+    ],
+    "tag": "PORTEFEUILLE"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Maîtriser Excel de A à Z t'apprend, par la pratique.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Maîtriser Excel",
+     "size": "L",
+     "hl": "Excel"
+    },
+    {
+     "t": "de A a Z",
+     "size": "L"
+    },
+    {
+     "t": "20 chapitres · corrigés",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "medal"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

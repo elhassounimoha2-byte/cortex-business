@@ -1,0 +1,121 @@
+{
+  "brand": {
+    "word1": "COACH",
+    "word2": "SAM"
+  },
+  "colors": {
+    "dark": "#0B121F",
+    "accent": "#9AE6DC"
+  },
+  "scenes": [
+    {
+      "type": "compose",
+      "dur": 3,
+      "layout": "top",
+      "texts": [
+        {
+          "t": "tu t'entraînes",
+          "size": "M"
+        },
+        {
+          "t": "sans résultat ?",
+          "size": "L",
+          "hl": "résultat"
+        }
+      ],
+      "visual": {
+        "kind": "icon",
+        "shapes": [
+          [
+            "rect",
+            -110,
+            -20,
+            220,
+            40,
+            10,
+            "dark",
+            0
+          ],
+          [
+            "rect",
+            -185,
+            -95,
+            65,
+            190,
+            24,
+            "accent",
+            16
+          ],
+          [
+            "rect",
+            120,
+            -95,
+            65,
+            190,
+            24,
+            "accent",
+            16
+          ]
+        ]
+      }
+    },
+    {
+      "type": "compose",
+      "dur": 4,
+      "layout": "top",
+      "texts": [
+        {
+          "t": "3 erreurs",
+          "size": "XL",
+          "hl": true
+        }
+      ],
+      "visual": {
+        "kind": "list",
+        "negative": true,
+        "items": [
+          "Trop de cardio",
+          "Pas de plan",
+          "Peu de sommeil"
+        ]
+      }
+    },
+    {
+      "type": "compose",
+      "dur": 3,
+      "pulse": true,
+      "layout": "bottom",
+      "rings": true,
+      "texts": [
+        {
+          "t": "il te faut",
+          "size": "M"
+        },
+        {
+          "t": "un objectif",
+          "size": "L",
+          "hl": "objectif"
+        }
+      ],
+      "visual": {
+        "kind": "icon",
+        "name": "target"
+      }
+    },
+    {
+      "type": "compose",
+      "dur": 3,
+      "texts": [
+        {
+          "t": "écris-moi",
+          "size": "L"
+        },
+        {
+          "t": "« GO »",
+          "size": "XL",
+          "hl": true
+        }
+      ]
+    }
+  ]
+}

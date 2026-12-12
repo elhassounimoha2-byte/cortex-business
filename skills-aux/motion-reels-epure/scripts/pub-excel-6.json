@@ -1,0 +1,212 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Ton inventaire, c'est encore du papier et du stress.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Ton inventaire,",
+     "size": "M"
+    },
+    {
+     "t": "sur papier ?",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "clipboard-text"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Papier, stylo, calculs refaits trois fois.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Papier, stylo,",
+     "size": "M"
+    },
+    {
+     "t": "doublons.",
+     "size": "L",
+     "hl": "doublons"
+    }
+   ],
+   "visual": {
+    "kind": "notif",
+    "items": [
+     {
+      "t": "Papier"
+     },
+     {
+      "t": "Comptage"
+     },
+     {
+      "t": "Écarts"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Le même bilan, en vingt minutes chrono.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Le même bilan,",
+     "size": "M"
+    },
+    {
+     "t": "en 20 minutes.",
+     "size": "L",
+     "hl": "20 minutes"
+    }
+   ],
+   "visual": {
+    "kind": "compare",
+    "left": {
+     "icon": "cross",
+     "title": "Papier",
+     "sub": "2 heures"
+    },
+    "right": {
+     "icon": "check",
+     "title": "Feuille",
+     "sub": "20 minutes"
+    }
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Chaque cellule calcule, additionne, alerte.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Chaque cellule",
+     "size": "M"
+    },
+    {
+     "t": "calcule.",
+     "size": "L",
+     "hl": "calcule"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "calculator"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Tu vois enfin ta vraie marge par plat.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ta marge devient",
+     "size": "M"
+    },
+    {
+     "t": "lisible.",
+     "size": "L",
+     "hl": "lisible"
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "Entrées"
+     },
+     {
+      "t": "Sorties"
+     },
+     {
+      "t": "Marge"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et l'inventaire devient une formalité.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "L'inventaire, enfin",
+     "size": "M"
+    },
+    {
+     "t": "maîtrisé.",
+     "size": "L",
+     "hl": "maîtrisé"
+    }
+   ],
+   "visual": {
+    "kind": "slider",
+    "value": 100,
+    "suffix": "%"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Maîtriser Excel de A à Z t'apprend, par la pratique.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Maîtriser Excel",
+     "size": "L",
+     "hl": "Excel"
+    },
+    {
+     "t": "de A a Z",
+     "size": "L"
+    },
+    {
+     "t": "20 chapitres · corrigés",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "medal"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

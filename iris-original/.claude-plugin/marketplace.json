@@ -1,0 +1,14 @@
+{
+  "name": "iris",
+  "description": "ÍRIS: reviewer for AI-generated videos, for Claude Code.",
+  "owner": {
+    "name": "Isaque Moutta (HiveControlAgents)"
+  },
+  "plugins": [
+    {
+      "name": "iris",
+      "source": "./",
+      "description": "Reviewer for AI-generated videos: measures, watches, asks to redo and learns."
+    }
+  ]
+}

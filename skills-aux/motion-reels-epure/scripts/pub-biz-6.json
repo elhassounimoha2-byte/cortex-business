@@ -1,0 +1,214 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Tes gâteaux sont magnifiques. Mais en ligne, personne ne les voit.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Tes gâteaux, encore",
+     "size": "M"
+    },
+    {
+     "t": "invisibles.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "cake"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Ton excuse : je n'ai jamais rien à publier.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Le souci :",
+     "size": "M"
+    },
+    {
+     "t": "rien à publier.",
+     "size": "L",
+     "hl": "rien"
+    }
+   ],
+   "visual": {
+    "kind": "notif",
+    "items": [
+     {
+      "t": "Créations"
+     },
+     {
+      "t": "Photos"
+     },
+     {
+      "t": "Instagram"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Pourtant, chaque commande cache trois idées de contenus.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Trois idées,",
+     "size": "M"
+    },
+    {
+     "t": "chaque jour.",
+     "size": "L",
+     "hl": "jour"
+    }
+   ],
+   "visual": {
+    "kind": "pills",
+    "items": [
+     "gâteau du jour",
+     "coulisses",
+     "commande urgente"
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Filme tes mains au travail : c'est tout.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Filme tes mains,",
+     "size": "M"
+    },
+    {
+     "t": "travailler.",
+     "size": "L",
+     "hl": "travailler"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "camera"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Un rituel simple qui attire les commandes.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Un rituel simple,",
+     "size": "M"
+    },
+    {
+     "t": "qui attire.",
+     "size": "L",
+     "hl": "attire"
+    }
+   ],
+   "visual": {
+    "kind": "timeline",
+    "items": [
+     {
+      "t": "Filmer"
+     },
+     {
+      "t": "Légende"
+     },
+     {
+      "t": "Fidéliser"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et les commandes arrivent sans une pub.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Les commandes",
+     "size": "M"
+    },
+    {
+     "t": "arrivent seules.",
+     "size": "L",
+     "hl": "seules"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "octobre",
+     "décembre"
+    ],
+    "tag": "COMMANDES"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Développer son business sans publicité te guide, pas à pas.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Développer",
+     "size": "L"
+    },
+    {
+     "t": "son business",
+     "size": "L"
+    },
+    {
+     "t": "sans publicité",
+     "size": "L",
+     "hl": true
+    },
+    {
+     "t": "vidéo · contenu · communauté",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "rocket"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

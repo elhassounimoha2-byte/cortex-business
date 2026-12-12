@@ -1,0 +1,228 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "Des heures sur Excel,",
+     "size": "M"
+    },
+    {
+     "t": "pour rien.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "hourglass"
+   },
+   "layout": "top",
+   "pulse": true,
+   "voix": "Tu passes des heures sur Excel, pour un résultat moyen."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "texts": [
+    {
+     "t": "Un #REF! apparaît :",
+     "size": "M"
+    },
+    {
+     "t": "tout casse.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "negative": true,
+    "items": [
+     "#REF!",
+     "Liens cassés",
+     "Tout à refaire"
+    ]
+   },
+   "layout": "top",
+   "voix": "Un #REF! apparaît, et tout ton fichier casse."
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "Excel, ça s'apprend",
+     "size": "M"
+    },
+    {
+     "t": "par la pratique.",
+     "size": "L",
+     "hl": "pratique"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "mouse"
+   },
+   "layout": "top",
+   "voix": "Excel, ça s'apprend vraiment par la pratique."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "texts": [
+    {
+     "t": "20 minutes",
+     "size": "XL",
+     "hl": true
+    },
+    {
+     "t": "par jour.",
+     "size": "L"
+    }
+   ],
+   "visual": {
+    "kind": "counter",
+    "from": 0,
+    "to": 20,
+    "label": "minutes par jour",
+    "icon": "stopwatch"
+   },
+   "layout": "top",
+   "voix": "Vingt minutes par jour, pas plus, promis."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "texts": [
+    {
+     "t": "D'abord les bases :",
+     "size": "M"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Formules fiables",
+     "Tableaux propres",
+     "Recherches auto"
+    ]
+   },
+   "layout": "top",
+   "voix": "D'abord, tu poses des bases solides."
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "Ensuite, les TCD,",
+     "size": "M"
+    },
+    {
+     "t": "les graphiques.",
+     "size": "L",
+     "hl": "graphiques"
+    }
+   ],
+   "visual": {
+    "kind": "grid",
+    "cols": 3,
+    "rows": 3,
+    "highlight": 4
+   },
+   "layout": "top",
+   "voix": "Ensuite, les tableaux croisés et les graphiques."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "texts": [
+    {
+     "t": "Et enfin, le tableau",
+     "size": "M"
+    },
+    {
+     "t": "de bord complet.",
+     "size": "L",
+     "hl": "de bord"
+    }
+   ],
+   "visual": {
+    "kind": "bars",
+    "highlight": 2,
+    "items": [
+     {
+      "label": "Budget",
+      "value": 0.8,
+      "display": "OK"
+     },
+     {
+      "label": "Stock",
+      "value": 0.4,
+      "display": "−30 %"
+     },
+     {
+      "label": "Ventes",
+      "value": 0.9,
+      "display": "+42 %"
+     }
+    ]
+   },
+   "layout": "top",
+   "pulse": true,
+   "voix": "Et enfin, le tableau de bord complet, prêt à l'emploi."
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Maîtriser Excel",
+     "size": "L",
+     "hl": "Excel"
+    },
+    {
+     "t": "de A à Z",
+     "size": "L"
+    },
+    {
+     "t": "20 chapitres · corrigés",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "medal"
+   },
+   "layout": "top",
+   "voix": "La formation Maîtriser Excel de A à Z, vingt chapitres corrigés."
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG",
+   "voix": "Le lien est à l'écran."
+  }
+ ]
+}

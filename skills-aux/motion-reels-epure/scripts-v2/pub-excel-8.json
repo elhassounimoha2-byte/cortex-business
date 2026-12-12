@@ -1,0 +1,223 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Tes ventes, tes clients, tes marges : trois fichiers séparés.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Tes ventes, dans",
+     "size": "M"
+    },
+    {
+     "t": "3 fichiers.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "shopping-cart"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Trois fichiers séparés, aucune vue d'ensemble.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Aucune vue",
+     "size": "M"
+    },
+    {
+     "t": "d'ensemble.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icons",
+    "items": [
+     {
+      "icon": "shopping-cart",
+      "label": "Ventes"
+     },
+     {
+      "icon": "users-three",
+      "label": "Clients"
+     },
+     {
+      "icon": "tag",
+      "label": "Marges"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Le mode d'emploi tient en trois étapes.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Le mode d'emploi,",
+     "size": "M"
+    },
+    {
+     "t": "en 3 étapes.",
+     "size": "L",
+     "hl": "3 étapes"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Clients éclatés",
+     "Marges invisibles",
+     "Décisions à l'aveugle"
+    ],
+    "negative": true
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Une seule feuille de base, tout dedans.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Une seule base,",
+     "size": "M"
+    },
+    {
+     "t": "tout dedans.",
+     "size": "L",
+     "hl": "tout"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "database"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Des formules, puis un vrai tableau de bord.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ton tableau de",
+     "size": "M"
+    },
+    {
+     "t": "bord.",
+     "size": "L",
+     "hl": "bord"
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "database",
+      "label": "Base"
+     },
+     {
+      "icon": "lightning",
+      "label": "Formules"
+     },
+     {
+      "icon": "chart-line-up",
+      "label": "Tableau de bord"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et chaque décision devient claire, chiffrée.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Chaque décision",
+     "size": "M"
+    },
+    {
+     "t": "devient claire.",
+     "size": "L",
+     "hl": "claire"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "semaine 1",
+     "semaine 8"
+    ],
+    "tag": "MARGES"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Maîtriser Excel de A à Z t'apprend, par la pratique.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Maîtriser Excel",
+     "size": "L",
+     "hl": "Excel"
+    },
+    {
+     "t": "de A a Z",
+     "size": "L"
+    },
+    {
+     "t": "20 chapitres · corrigés",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "medal"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

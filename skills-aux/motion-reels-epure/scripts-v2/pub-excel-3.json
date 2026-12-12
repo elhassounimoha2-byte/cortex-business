@@ -1,0 +1,205 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "Excel,",
+     "size": "M"
+    },
+    {
+     "t": "en 4 parties.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "book-open"
+   },
+   "layout": "bottom",
+   "pulse": true,
+   "voix": "On découpe Excel en quatre parties claires."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "texts": [
+    {
+     "t": "Un parcours complet :",
+     "size": "M"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Les bases",
+     "Calculer",
+     "Analyser",
+     "Projets"
+    ]
+   },
+   "layout": "top",
+   "voix": "Un parcours complet, du premier clic au tableau final."
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "Formules, logique,",
+     "size": "M"
+    },
+    {
+     "t": "conditions, dates.",
+     "size": "L",
+     "hl": "dates"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "math-operations"
+   },
+   "layout": "top",
+   "voix": "Formules, logique, conditions, dates : tout y passe."
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "Tri, filtres, TCD,",
+     "size": "M"
+    },
+    {
+     "t": "tableaux de bord.",
+     "size": "L",
+     "hl": "de bord"
+    }
+   ],
+   "visual": {
+    "kind": "grid",
+    "cols": 3,
+    "rows": 3,
+    "highlight": 4
+   },
+   "layout": "top",
+   "transition": "circle",
+   "voix": "Tri, filtres, tableaux croisés et tableaux de bord."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "texts": [
+    {
+     "t": "Et tes propres",
+     "size": "M"
+    },
+    {
+     "t": "projets.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "card",
+    "icon": "medal",
+    "fill": "white",
+    "lines": [
+     {
+      "t": "De zéro",
+      "size": "M"
+     },
+     {
+      "t": "à ton projet",
+      "size": "L",
+      "hl": true
+     }
+    ]
+   },
+   "layout": "top",
+   "voix": "Et tes propres projets, pour ancrer chaque notion."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "texts": [
+    {
+     "t": "Un plan sur 30 jours.",
+     "size": "M"
+    },
+    {
+     "t": "20 à 30 min par séance.",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "counter",
+    "from": 0,
+    "to": 30,
+    "suffix": " jours",
+    "label": "vers l'autonomie",
+    "icon": "calendar-check"
+   },
+   "layout": "top",
+   "pulse": true,
+   "voix": "Un plan sur trente jours, vingt à trente minutes par séance."
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Maîtriser Excel",
+     "size": "L",
+     "hl": "Excel"
+    },
+    {
+     "t": "de A à Z",
+     "size": "L"
+    },
+    {
+     "t": "20 chapitres · corrigés",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "medal"
+   },
+   "layout": "top",
+   "voix": "La formation Maîtriser Excel de A à Z, vingt chapitres corrigés."
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG",
+   "voix": "Le lien est à l'écran."
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "video_arquivo": "promo-seo.mp4",
+ "titulo": "Promo SEO — Le Cortex Business",
+ "tema": "formation référencement Google",
+ "estilo_visual": "motion design flat, fond blanc #FDFDFD, navy #0B121F, turquoise #9CE6DE, sans IA générative",
+ "inspecionado_em": "2026-12-09T17:19:45",
+ "video": {
+  "duracao_s": 40.6,
+  "tamanho_mb": 2.0,
+  "largura": 1080,
+  "altura": 1920,
+  "fps": 30.0,
+  "tem_audio": false,
+  "audio_hz": 0,
+  "audio_canais": 0
+ },
+ "audio": {
+  "lufs_integrado": null,
+  "pico_dbfs": null
+ },
+ "cenas": [
+  {
+   "n": 1,
+   "inicio_s": 0.0,
+   "fim_s": 2.9,
+   "dur_s": 2.9,
+   "brilho_ini": 227.0,
+   "brilho_fim": 220.0,
+   "saturacao_ini": 2.7,
+   "saturacao_fim": 3.2,
+   "cortes_internos_s": []
+  },
+  {
+   "n": 2,
+   "inicio_s": 3.6,
+   "fim_s": 7.3,
+   "dur_s": 3.7,
+   "brilho_ini": 227.0,
+   "brilho_fim": 215.5,
+   "saturacao_ini": 1.5,
+   "saturacao_fim": 4.9,
+   "cortes_internos_s": []
+  },
+  {
+   "n": 3,
+   "inicio_s": 8.0,
+   "fim_s": 11.3,
+   "dur_s": 3.3,
+   "brilho_ini": 227.3,
+   "brilho_fim": 220.4,
+   "saturacao_ini": 1.5,
+   "saturacao_fim": 4.7,
+   "cortes_internos_s": []
+  },
+  {
+   "n": 4,
+   "inicio_s": 12.0,
+   "fim_s": 15.1,
+   "dur_s": 3.1,
+   "brilho_ini": 225.1,
+   "brilho_fim": 218.8,
+   "saturacao_ini": 2.0,
+   "saturacao_fim": 2.6,
+   "cortes_internos_s": []
+  },
+  {
+   "n": 5,
+   "inicio_s": 15.8,
+   "fim_s": 19.5,
+   "dur_s": 3.7,
+   "brilho_ini": 226.1,
+   "brilho_fim": 219.0,
+   "saturacao_ini": 1.6,
+   "saturacao_fim": 2.3,
+   "cortes_internos_s": []
+  },
+  {
+   "n": 6,
+   "inicio_s": 20.2,
+   "fim_s": 23.5,
+   "dur_s": 3.3,
+   "brilho_ini": 225.4,
+   "brilho_fim": 215.8,
+   "saturacao_ini": 1.7,
+   "saturacao_fim": 2.8,
+   "cortes_internos_s": []
+  },
+  {
+   "n": 7,
+   "inicio_s": 24.2,
+   "fim_s": 27.9,
+   "dur_s": 3.7,
+   "brilho_ini": 224.9,
+   "brilho_fim": 219.9,
+   "saturacao_ini": 2.8,
+   "saturacao_fim": 4.3,
+   "cortes_internos_s": []
+  },
+  {
+   "n": 8,
+   "inicio_s": 28.6,
+   "fim_s": 31.7,
+   "dur_s": 3.1,
+   "brilho_ini": 226.1,
+   "brilho_fim": 219.5,
+   "saturacao_ini": 1.8,
+   "saturacao_fim": 2.5,
+   "cortes_internos_s": []
+  },
+  {
+   "n": 9,
+   "inicio_s": 32.4,
+   "fim_s": 36.1,
+   "dur_s": 3.7,
+   "brilho_ini": 224.7,
+   "brilho_fim": 218.8,
+   "saturacao_ini": 2.5,
+   "saturacao_fim": 2.6,
+   "cortes_internos_s": []
+  },
+  {
+   "n": 10,
+   "inicio_s": 36.8,
+   "fim_s": 40.6,
+   "dur_s": 3.8,
+   "brilho_ini": 214.9,
+   "brilho_fim": 211.9,
+   "saturacao_ini": 7.8,
+   "saturacao_fim": 8.4,
+   "cortes_internos_s": []
+  }
+ ],
+ "cortes_bruscos_s": [],
+ "congelamentos": [],
+ "telas_pretas": [],
+ "max_refazer": 3,
+ "folha": {
+  "quadros_por_segundo": 2,
+  "colunas": 6,
+  "segundos_por_imagem": 12
+ },
+ "folhas": [
+  "folha_1.jpg",
+  "folha_2.jpg",
+  "folha_3.jpg",
+  "folha_4.jpg"
+ ]
+}

@@ -1,0 +1,207 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Ton site ne remontera pas en un week-end. Mais en 90 jours, oui.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "90 jours pour",
+     "size": "M"
+    },
+    {
+     "t": "remonter.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "calendar"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Un plan clair, découpé en trois temps.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Un plan en",
+     "size": "M"
+    },
+    {
+     "t": "trois temps.",
+     "size": "L",
+     "hl": "trois"
+    }
+   ],
+   "visual": {
+    "kind": "notif",
+    "items": [
+     {
+      "t": "Mois 1"
+     },
+     {
+      "t": "Mois 2"
+     },
+     {
+      "t": "Mois 3"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "D'abord les fondations, puis les pages, puis la croissance.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Fondations, pages,",
+     "size": "M"
+    },
+    {
+     "t": "croissance.",
+     "size": "L",
+     "hl": "croissance"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "Mois 1 : les fondations",
+     "Mois 2 : les pages",
+     "Mois 3 : la croissance"
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Chaque semaine, une étape simple à faire.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Chaque semaine,",
+     "size": "M"
+    },
+    {
+     "t": "une étape.",
+     "size": "L",
+     "hl": "étape"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "flag"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Quatre-vingt-dix jours, zéro hasard.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "90 jours,",
+     "size": "M"
+    },
+    {
+     "t": "zéro hasard.",
+     "size": "L",
+     "hl": "zéro"
+    }
+   ],
+   "visual": {
+    "kind": "counter",
+    "from": 0,
+    "to": 90,
+    "label": "jours de méthode",
+    "icon": "calendar"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et le résultat arrive, jour après jour.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Le résultat",
+     "size": "M"
+    },
+    {
+     "t": "arrive.",
+     "size": "L",
+     "hl": "arrive"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "jour 1",
+     "jour 90"
+    ],
+    "tag": "TRAFIC"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Référencer son site sur Google de A à Z te montre tout.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Référencer",
+     "size": "L"
+    },
+    {
+     "t": "son site",
+     "size": "L"
+    },
+    {
+     "t": "sur Google",
+     "size": "XL",
+     "hl": true
+    },
+    {
+     "t": "de A à Z · 7 modules",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "trophy"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

@@ -1,0 +1,343 @@
+{
+ "video": "/tmp/promo-seo.mp4",
+ "etapes": {
+  "2_inspection_visuelle": {
+   "statut": "revision_ok",
+   "nota": 9.0
+  },
+  "3_sound_design": {
+   "statut": "plan_propose",
+   "evenements": 19,
+   "violations": [],
+   "note": "sélection à faire valider (écoute) avant mixage"
+  }
+ },
+ "valide": true,
+ "mix": {
+  "sortie": "/workspace/github__elhassounimoha2-byte__cortex-business/quality-reports/promo-seo/promo-seo-avec-sfx.mp4",
+  "poses": [
+   {
+    "slug": "ui-click-08",
+    "t_evenement_s": 0.45,
+    "peak_ms": 226,
+    "depart_s": 0.224,
+    "gain_db": -10.0,
+    "url_source": "https://sfxmint.com/dl/ui-click-08.wav",
+    "license": "CC0",
+    "type_evenement": "apparition",
+    "duree_s": 1.0
+   },
+   {
+    "slug": "short-video-whoosh-04",
+    "t_evenement_s": 2.95,
+    "peak_ms": 180,
+    "depart_s": 2.77,
+    "gain_db": -12.0,
+    "url_source": "https://sfxmint.com/dl/short-video-whoosh-04.wav",
+    "license": "CC0",
+    "type_evenement": "transition",
+    "duree_s": 0.55
+   },
+   {
+    "slug": "ui-click-08",
+    "t_evenement_s": 5.25,
+    "peak_ms": 226,
+    "depart_s": 5.024,
+    "gain_db": -10.0,
+    "url_source": "https://sfxmint.com/dl/ui-click-08.wav",
+    "license": "CC0",
+    "type_evenement": "apparition",
+    "duree_s": 1.0
+   },
+   {
+    "slug": "short-video-whoosh-04",
+    "t_evenement_s": 7.35,
+    "peak_ms": 180,
+    "depart_s": 7.17,
+    "gain_db": -12.0,
+    "url_source": "https://sfxmint.com/dl/short-video-whoosh-04.wav",
+    "license": "CC0",
+    "type_evenement": "transition",
+    "duree_s": 0.55
+   },
+   {
+    "slug": "short-video-whoosh-04",
+    "t_evenement_s": 11.35,
+    "peak_ms": 180,
+    "depart_s": 11.17,
+    "gain_db": -12.0,
+    "url_source": "https://sfxmint.com/dl/short-video-whoosh-04.wav",
+    "license": "CC0",
+    "type_evenement": "transition",
+    "duree_s": 0.55
+   },
+   {
+    "slug": "short-video-whoosh-04",
+    "t_evenement_s": 12.1,
+    "peak_ms": 180,
+    "depart_s": 11.92,
+    "gain_db": -12.0,
+    "url_source": "https://sfxmint.com/dl/short-video-whoosh-04.wav",
+    "license": "CC0",
+    "type_evenement": "transition",
+    "duree_s": 0.55
+   },
+   {
+    "slug": "short-video-whoosh-04",
+    "t_evenement_s": 15.15,
+    "peak_ms": 180,
+    "depart_s": 14.97,
+    "gain_db": -12.0,
+    "url_source": "https://sfxmint.com/dl/short-video-whoosh-04.wav",
+    "license": "CC0",
+    "type_evenement": "transition",
+    "duree_s": 0.55
+   },
+   {
+    "slug": "ui-click-08",
+    "t_evenement_s": 17.75,
+    "peak_ms": 226,
+    "depart_s": 17.524,
+    "gain_db": -10.0,
+    "url_source": "https://sfxmint.com/dl/ui-click-08.wav",
+    "license": "CC0",
+    "type_evenement": "apparition",
+    "duree_s": 1.0
+   },
+   {
+    "slug": "short-video-whoosh-04",
+    "t_evenement_s": 19.55,
+    "peak_ms": 180,
+    "depart_s": 19.37,
+    "gain_db": -12.0,
+    "url_source": "https://sfxmint.com/dl/short-video-whoosh-04.wav",
+    "license": "CC0",
+    "type_evenement": "transition",
+    "duree_s": 0.55
+   },
+   {
+    "slug": "ui-click-08",
+    "t_evenement_s": 21.85,
+    "peak_ms": 226,
+    "depart_s": 21.624,
+    "gain_db": -10.0,
+    "url_source": "https://sfxmint.com/dl/ui-click-08.wav",
+    "license": "CC0",
+    "type_evenement": "apparition",
+    "duree_s": 1.0
+   },
+   {
+    "slug": "short-video-whoosh-04",
+    "t_evenement_s": 23.55,
+    "peak_ms": 180,
+    "depart_s": 23.37,
+    "gain_db": -12.0,
+    "url_source": "https://sfxmint.com/dl/short-video-whoosh-04.wav",
+    "license": "CC0",
+    "type_evenement": "transition",
+    "duree_s": 0.55
+   },
+   {
+    "slug": "logo-reveal-03",
+    "t_evenement_s": 26.300000000000004,
+    "peak_ms": 435,
+    "depart_s": 25.865,
+    "gain_db": -14.0,
+    "url_source": "https://sfxmint.com/dl/logo-reveal-03.wav",
+    "license": "CC0",
+    "type_evenement": "glissement",
+    "duree_s": 2.195
+   },
+   {
+    "slug": "short-video-whoosh-04",
+    "t_evenement_s": 27.95,
+    "peak_ms": 180,
+    "depart_s": 27.77,
+    "gain_db": -12.0,
+    "url_source": "https://sfxmint.com/dl/short-video-whoosh-04.wav",
+    "license": "CC0",
+    "type_evenement": "transition",
+    "duree_s": 0.55
+   },
+   {
+    "slug": "feedback-success-51",
+    "t_evenement_s": 29.6,
+    "peak_ms": 162,
+    "depart_s": 29.438,
+    "gain_db": -9.0,
+    "url_source": "https://sfxmint.com/dl/feedback-success-51.wav",
+    "license": "CC0",
+    "type_evenement": "validation",
+    "duree_s": 2.0
+   },
+   {
+    "slug": "short-video-whoosh-04",
+    "t_evenement_s": 31.75,
+    "peak_ms": 180,
+    "depart_s": 31.57,
+    "gain_db": -12.0,
+    "url_source": "https://sfxmint.com/dl/short-video-whoosh-04.wav",
+    "license": "CC0",
+    "type_evenement": "transition",
+    "duree_s": 0.55
+   },
+   {
+    "slug": "short-video-whoosh-04",
+    "t_evenement_s": 32.5,
+    "peak_ms": 180,
+    "depart_s": 32.32,
+    "gain_db": -12.0,
+    "url_source": "https://sfxmint.com/dl/short-video-whoosh-04.wav",
+    "license": "CC0",
+    "type_evenement": "transition",
+    "duree_s": 0.55
+   },
+   {
+    "slug": "short-video-whoosh-04",
+    "t_evenement_s": 36.15,
+    "peak_ms": 180,
+    "depart_s": 35.97,
+    "gain_db": -12.0,
+    "url_source": "https://sfxmint.com/dl/short-video-whoosh-04.wav",
+    "license": "CC0",
+    "type_evenement": "transition",
+    "duree_s": 0.55
+   },
+   {
+    "slug": "ui-click-08",
+    "t_evenement_s": 37.0,
+    "peak_ms": 226,
+    "depart_s": 36.774,
+    "gain_db": -10.0,
+    "url_source": "https://sfxmint.com/dl/ui-click-08.wav",
+    "license": "CC0",
+    "type_evenement": "apparition",
+    "duree_s": 1.0
+   },
+   {
+    "slug": "feedback-success-51",
+    "t_evenement_s": 39.4,
+    "peak_ms": 162,
+    "depart_s": 39.238,
+    "gain_db": -9.0,
+    "url_source": "https://sfxmint.com/dl/feedback-success-51.wav",
+    "license": "CC0",
+    "type_evenement": "validation",
+    "duree_s": 2.0
+   }
+  ],
+  "mesures": {
+   "lufs_integre": -33.5,
+   "pic_dbfs": -17.2,
+   "sans_saturation": true
+  }
+ },
+ "etape4_audio": {
+  "medidas": "/workspace/github__elhassounimoha2-byte__cortex-business/quality-reports/promo-seo/iris-mix/medidas.json",
+  "constats": {
+   "saturation": 0,
+   "silences_anormaux": [
+    {
+     "inicio_s": 0.5,
+     "dur_s": 2.4
+    },
+    {
+     "inicio_s": 3.2,
+     "dur_s": 1.9
+    },
+    {
+     "inicio_s": 5.3,
+     "dur_s": 2.0
+    },
+    {
+     "inicio_s": 7.6,
+     "dur_s": 3.7
+    },
+    {
+     "inicio_s": 12.3,
+     "dur_s": 2.8
+    },
+    {
+     "inicio_s": 15.4,
+     "dur_s": 2.2
+    },
+    {
+     "inicio_s": 17.8,
+     "dur_s": 1.7
+    },
+    {
+     "inicio_s": 19.8,
+     "dur_s": 1.9
+    },
+    {
+     "inicio_s": 21.9,
+     "dur_s": 1.6
+    },
+    {
+     "inicio_s": 23.8,
+     "dur_s": 2.3
+    },
+    {
+     "inicio_s": 26.9,
+     "dur_s": 0.9
+    },
+    {
+     "inicio_s": 28.2,
+     "dur_s": 1.4
+    },
+    {
+     "inicio_s": 29.9,
+     "dur_s": 1.7
+    },
+    {
+     "inicio_s": 32.7,
+     "dur_s": 3.4
+    },
+    {
+     "inicio_s": 37.0,
+     "dur_s": 2.4
+    }
+   ],
+   "sauts_volume": [
+    {
+     "segundo": 10.4,
+     "de_lufs": -40.4,
+     "para_lufs": -47.4
+    },
+    {
+     "segundo": 31.1,
+     "de_lufs": -39.3,
+     "para_lufs": -45.6
+    },
+    {
+     "segundo": 32.6,
+     "de_lufs": -45.7,
+     "para_lufs": -36.9
+    },
+    {
+     "segundo": 39.2,
+     "de_lufs": -40.1,
+     "para_lufs": -46.3
+    }
+   ],
+   "lufs_integre": -33.5,
+   "pic_dbfs": -17.2
+  }
+ },
+ "etape5_av": {
+  "ok": true,
+  "erreurs": [],
+  "avertissements": [
+   "superposition sonore : 27.77s chevauche un son qui finit à 28.06s",
+   "répétition : « ui-click-08 » posé 5 fois (max 3) — varier les sons",
+   "répétition : « short-video-whoosh-04 » posé 11 fois (max 3) — varier les sons"
+  ]
+ },
+ "blocages": [],
+ "revisao": {
+  "nota": 9.0,
+  "resumo": "Motion design propre : les 10 scènes suivent le script, aucune anomalie visuelle confirmée en pleine résolution, vidéo volontairement silencieuse (habillage sonore à venir).",
+  "problemas": 1,
+  "refazer": []
+ }
+}

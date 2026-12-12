@@ -1,0 +1,203 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "Un client tape :",
+     "size": "M"
+    },
+    {
+     "t": "« cordonnier",
+     "size": "XL",
+     "hl": true
+    },
+    {
+     "t": "près de chez moi »",
+     "size": "M"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "pin"
+   },
+   "layout": "bottom",
+   "pulse": true,
+   "rings": true,
+   "voix": "Un client tape ton métier, suivi de près de chez moi."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "texts": [
+    {
+     "t": "Google répond sans toi.",
+     "size": "M"
+    }
+   ],
+   "visual": {
+    "kind": "list",
+    "items": [
+     "3 concurrents",
+     "des avis",
+     "des horaires"
+    ]
+   },
+   "layout": "top",
+   "voix": "Et Google répond à sa place, sans toi."
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "Ton site ?",
+     "size": "M"
+    },
+    {
+     "t": "Absent.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "cross"
+   },
+   "layout": "bottom",
+   "voix": "Ton site, lui, est totalement absent des résultats."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "texts": [
+    {
+     "t": "Pourtant, ton métier",
+     "size": "M"
+    },
+    {
+     "t": "répond mieux.",
+     "size": "L",
+     "hl": "mieux"
+    }
+   ],
+   "visual": {
+    "kind": "compare",
+    "left": {
+     "icon": "cross",
+     "title": "Eux",
+     "sub": "génériques"
+    },
+    "right": {
+     "icon": "check",
+     "title": "Toi",
+     "sub": "la vraie réponse"
+    }
+   },
+   "layout": "top",
+   "voix": "Pourtant, ton savoir-faire répond mieux que leurs pages."
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "Réponds aux vraies",
+     "size": "M"
+    },
+    {
+     "t": "questions.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "pills",
+    "items": [
+     "questions réelles",
+     "réponses utiles",
+     "mots-clés justes"
+    ]
+   },
+   "layout": "top",
+   "voix": "Réponds aux vraies questions que se posent tes clients."
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "texts": [
+    {
+     "t": "Et Google finit",
+     "size": "M"
+    },
+    {
+     "t": "par te montrer.",
+     "size": "L",
+     "hl": "te montrer"
+    }
+   ],
+   "visual": {
+    "kind": "grid",
+    "cols": 3,
+    "rows": 3,
+    "highlight": 0
+   },
+   "layout": "top",
+   "voix": "Et Google finit par te montrer aux bons clients."
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Référencer",
+     "size": "L"
+    },
+    {
+     "t": "son site",
+     "size": "L"
+    },
+    {
+     "t": "sur Google",
+     "size": "XL",
+     "hl": true
+    },
+    {
+     "t": "de A à Z · 7 modules",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "trophy"
+   },
+   "layout": "top",
+   "voix": "La formation Référencer son site sur Google de A à Z."
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG",
+   "voix": "Le lien est à l'écran."
+  }
+ ]
+}

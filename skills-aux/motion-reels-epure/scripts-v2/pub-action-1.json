@@ -1,0 +1,198 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "camera": 0,
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "ton idée vit dans",
+     "size": "M"
+    },
+    {
+     "t": "ta tête ?",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "lightbulb",
+    "bg": "brain"
+   },
+   "voix": "Ton idée reste dans ta tête, et elle ne rapporte rien."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "le",
+     "size": "M"
+    },
+    {
+     "t": "vrai risque.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "checklist",
+    "title": "Ce qui t'attend",
+    "items": [
+     "Zéro clients",
+     "Zéro revenus",
+     "Zéro preuve"
+    ]
+   },
+   "voix": "Le vrai risque, ce n'est pas d'échouer, c'est d'attendre."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "une méthode,",
+     "size": "M"
+    },
+    {
+     "t": "trois étapes.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "lightbulb",
+      "label": "Une idée"
+     },
+     {
+      "icon": "package",
+      "label": "Une offre"
+     },
+     {
+      "icon": "money",
+      "label": "Des ventes"
+     }
+    ]
+   },
+   "voix": "Une méthode simple : une idée, une offre, des ventes."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "ta première offre",
+     "size": "M"
+    },
+    {
+     "t": "en 30 jours.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "line",
+    "title": "Ta progression",
+    "data": [
+     1,
+     2,
+     3,
+     5,
+     8
+    ]
+   },
+   "voix": "En trente jours, ta première offre peut être en ligne."
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "layout": "top",
+   "texts": [
+    {
+     "t": "des ventes",
+     "size": "M"
+    },
+    {
+     "t": "visibles.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icons",
+    "items": [
+     {
+      "icon": "eye",
+      "label": "Vu"
+     },
+     {
+      "icon": "heart",
+      "label": "Aimé"
+     },
+     {
+      "icon": "money",
+      "label": "Acheté"
+     }
+    ]
+   },
+   "voix": "On te montre, on t'aime, on achète : le cercle complet."
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "pulse": true,
+   "layout": "bottom",
+   "rings": true,
+   "texts": [
+    {
+     "t": "prêt à",
+     "size": "M"
+    },
+    {
+     "t": "commencer.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "rocket-launch"
+   },
+   "voix": "Alors, prêt à commencer enfin ?"
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}

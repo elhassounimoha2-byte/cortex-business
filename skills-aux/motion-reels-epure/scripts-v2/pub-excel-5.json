@@ -1,0 +1,227 @@
+{
+ "brand": {
+  "word1": "CORTEX",
+  "word2": "BUSINESS"
+ },
+ "colors": {
+  "dark": "#0B121F",
+  "accent": "#9AE6DC"
+ },
+ "energy": "dynamique",
+ "sound": {
+  "mood": "energique",
+  "music": false,
+  "sfx": true
+ },
+ "scenes": [
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Ton rapport du lundi te coûte trois heures. Chaque semaine.",
+   "layout": "bottom",
+   "texts": [
+    {
+     "t": "Ton rapport, des",
+     "size": "M"
+    },
+    {
+     "t": "heures.",
+     "size": "XL",
+     "hl": true
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "clock"
+   },
+   "pulse": true,
+   "rings": true
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Copier, coller, recoller, prier pour ne pas se tromper.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Copier, coller,",
+     "size": "M"
+    },
+    {
+     "t": "revérifier.",
+     "size": "L",
+     "hl": "revérifier"
+    }
+   ],
+   "visual": {
+    "kind": "icons",
+    "items": [
+     {
+      "icon": "clock",
+      "label": "Heures"
+     },
+     {
+      "icon": "copy",
+      "label": "Coller"
+     },
+     {
+      "icon": "warning",
+      "label": "Erreurs"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "Le même rapport, produit en cinq minutes.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Le même rapport,",
+     "size": "M"
+    },
+    {
+     "t": "en 5 minutes.",
+     "size": "L",
+     "hl": "5 minutes"
+    }
+   ],
+   "visual": {
+    "kind": "compare",
+    "left": {
+     "icon": "x-circle",
+     "title": "Lundi",
+     "sub": "3 heures"
+    },
+    "right": {
+     "icon": "check-circle",
+     "title": "Après",
+     "sub": "5 minutes"
+    }
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Une formule bien posée remplace des heures.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Une formule,",
+     "size": "M"
+    },
+    {
+     "t": "pas des heures.",
+     "size": "L",
+     "hl": "formule"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "lightning"
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 4,
+   "voix": "L'outil travaille, toi tu vérifies.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "L'outil travaille,",
+     "size": "M"
+    },
+    {
+     "t": "tu vérifies.",
+     "size": "L",
+     "hl": "tu"
+    }
+   ],
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "database",
+      "label": "Données"
+     },
+     {
+      "icon": "lightning",
+      "label": "Formule"
+     },
+     {
+      "icon": "chart-line-up",
+      "label": "Rapport"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compose",
+   "dur": 3,
+   "voix": "Et ton lundi te revient, entièrement.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Ton lundi te",
+     "size": "M"
+    },
+    {
+     "t": "revient.",
+     "size": "L",
+     "hl": "revient"
+    }
+   ],
+   "visual": {
+    "kind": "curve",
+    "labels": [
+     "avant",
+     "aujourd'hui"
+    ],
+    "tag": "RAPPORT"
+   },
+   "pulse": true
+  },
+  {
+   "type": "compose",
+   "dur": 3.6,
+   "voix": "La formation Maîtriser Excel de A à Z t'apprend, par la pratique.",
+   "layout": "top",
+   "texts": [
+    {
+     "t": "Formation",
+     "size": "M"
+    },
+    {
+     "t": "Maîtriser Excel",
+     "size": "L",
+     "hl": "Excel"
+    },
+    {
+     "t": "de A a Z",
+     "size": "L"
+    },
+    {
+     "t": "20 chapitres · corrigés",
+     "size": "S"
+    }
+   ],
+   "visual": {
+    "kind": "icon",
+    "name": "medal"
+   }
+  },
+  {
+   "type": "cta",
+   "dur": 6,
+   "voix": "Le lien est à l'écran.",
+   "pulse": true,
+   "title": "Le Cortex Business",
+   "siteLabel": "SITE WEB",
+   "url": "le-cortex-business.netlify.app",
+   "socialLabel": "INSTAGRAM",
+   "handle": "@le_cortex_business",
+   "badge": "IG"
+  }
+ ]
+}
